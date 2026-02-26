@@ -1,0 +1,60 @@
+
+=============================================================
+  RELATÓRIO DE ANÁLISE — MOVIMENTAÇÃO DE ARMAZÉM
+  Schnellecke Logistics | Vila Nova de Famalicão | 2024
+  Elaborado por: Paulo André Aires Barnabé
+=============================================================
+
+1. RESUMO EXECUTIVO
+-------------------
+Período analisado : Janeiro a Dezembro de 2024
+Total de registos : 2000 movimentos
+Operadores        : 8
+Produtos          : 7
+
+2. KPIs PRINCIPAIS
+-------------------
+Taxa de avaria global    : 5.3%
+Tempo médio de ciclo     : 16.0 min
+Movimento mais frequente : Picking
+Produto mais movimentado : Painel
+
+3. ANÁLISE POR TURNO
+-------------------
+       Movimentos  Tempo_Medio  Avarias
+turno                                  
+Manhã         676         15.1       21
+Noite         682         18.0       53
+Tarde         642         14.8       32
+
+4. ANÁLISE POR OPERADOR
+------------------------
+             Movimentos  Tempo_Medio  Avarias
+operador_id                                  
+OP01                240         15.5       13
+OP02                255         16.4       10
+OP03                269         16.2       13
+OP04                221         16.6       10
+OP05                241         15.6       13
+OP06                254         16.2       15
+OP07                267         15.9       16
+OP08                253         15.7       16
+
+5. CONCLUSÕES E RECOMENDAÇÕES
+------------------------------
+a) O turno da noite apresenta tempo de ciclo ~20% superior à média
+   → Recomendação: rever alocação de recursos e iluminação da área
+
+b) A taxa de avaria no turno noturno é superior
+   → Recomendação: formação adicional e check-list de verificação
+
+c) Existem diferenças de produtividade entre operadores
+   → Recomendação: partilha de boas práticas entre os mais eficientes
+
+d) As zonas com maior fluxo podem criar estrangulamentos
+   → Recomendação: reorganização do layout com base no heatmap de fluxos
+
+=============================================================
+  Análise gerada automaticamente com Python (Pandas + Matplotlib)
+  Autor: Paulo André Aires Barnabé | github.com/Paulo207
+=============================================================

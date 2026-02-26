@@ -1,0 +1,2001 @@
+﻿data;mes;mes_num;turno;operador_id;tipo_movimento;palete_id;zona_origem;zona_destino;produto;tempo_ciclo_min;avaria
+2024-01-01;January;1;Tarde;OP04;Armazenagem;PLT00001;Zona A;Zona C;Amortecedor;13.3;0
+2024-01-01;January;1;Noite;OP08;Receção;PLT00002;Zona D;Doca 2;Caixa de Velocidades;37.7;1
+2024-01-01;January;1;Noite;OP04;Expedição;PLT00003;Zona C;Doca 1;Motor;27.1;0
+2024-01-01;January;1;Manhã;OP07;Armazenagem;PLT00004;Doca 2;Zona A;Caixa de Velocidades;16.3;0
+2024-01-02;January;1;Manhã;OP01;Armazenagem;PLT00005;Zona D;Zona A;Travão;10.5;0
+2024-01-02;January;1;Tarde;OP05;Expedição;PLT00006;Zona C;Zona A;Painel;13.1;0
+2024-01-02;January;1;Noite;OP02;Expedição;PLT00007;Doca 2;Zona C;Chassis;13.8;1
+2024-01-02;January;1;Noite;OP06;Expedição;PLT00008;Zona B;Doca 1;Travão;29.8;0
+2024-01-02;January;1;Manhã;OP03;Receção;PLT00009;Zona D;Zona A;Painel;24.5;0
+2024-01-02;January;1;Manhã;OP01;Armazenagem;PLT00010;Zona C;Doca 2;Amortecedor;17.7;0
+2024-01-03;January;1;Noite;OP08;Armazenagem;PLT00011;Doca 2;Zona B;Painel;10.4;0
+2024-01-03;January;1;Manhã;OP06;Armazenagem;PLT00012;Zona C;Doca 1;Amortecedor;21.2;0
+2024-01-04;January;1;Tarde;OP06;Transferência;PLT00013;Zona D;Doca 1;Painel;16.2;0
+2024-01-04;January;1;Noite;OP05;Expedição;PLT00014;Doca 2;Zona D;Motor;16.8;0
+2024-01-04;January;1;Manhã;OP05;Armazenagem;PLT00015;Zona A;Zona D;Travão;10.8;0
+2024-01-04;January;1;Tarde;OP07;Armazenagem;PLT00016;Zona D;Zona C;Amortecedor;10.8;0
+2024-01-04;January;1;Tarde;OP07;Armazenagem;PLT00017;Zona A;Zona B;Travão;12.4;0
+2024-01-04;January;1;Tarde;OP03;Transferência;PLT00018;Zona B;Doca 2;Travão;12.8;0
+2024-01-05;January;1;Manhã;OP03;Receção;PLT00019;Doca 2;Zona C;Painel;21.2;0
+2024-01-05;January;1;Noite;OP01;Picking;PLT00020;Doca 2;Zona D;Painel;9.8;0
+2024-01-05;January;1;Manhã;OP03;Picking;PLT00021;Zona D;Zona C;Travão;11.0;0
+2024-01-05;January;1;Manhã;OP01;Expedição;PLT00022;Zona D;Doca 2;Amortecedor;12.8;0
+2024-01-05;January;1;Manhã;OP05;Expedição;PLT00023;Doca 2;Zona D;Chassis;15.3;0
+2024-01-06;January;1;Tarde;OP08;Armazenagem;PLT00024;Zona B;Zona A;Amortecedor;13.2;0
+2024-01-06;January;1;Noite;OP08;Transferência;PLT00025;Doca 2;Zona C;Travão;14.4;0
+2024-01-07;January;1;Manhã;OP05;Expedição;PLT00026;Zona B;Zona C;Jante;23.5;0
+2024-01-07;January;1;Manhã;OP02;Transferência;PLT00027;Zona B;Zona C;Jante;9.2;0
+2024-01-08;January;1;Tarde;OP06;Picking;PLT00028;Doca 1;Zona B;Caixa de Velocidades;10.1;0
+2024-01-08;January;1;Manhã;OP05;Armazenagem;PLT00029;Doca 2;Zona D;Caixa de Velocidades;16.2;0
+2024-01-08;January;1;Tarde;OP02;Receção;PLT00030;Zona C;Zona A;Amortecedor;13.5;0
+2024-01-08;January;1;Noite;OP06;Receção;PLT00031;Doca 1;Doca 2;Chassis;29.6;0
+2024-01-08;January;1;Manhã;OP07;Picking;PLT00032;Zona A;Zona B;Caixa de Velocidades;7.1;0
+2024-01-08;January;1;Manhã;OP03;Armazenagem;PLT00033;Doca 2;Zona B;Painel;9.3;0
+2024-01-09;January;1;Noite;OP05;Expedição;PLT00034;Zona C;Zona B;Travão;31.4;0
+2024-01-09;January;1;Tarde;OP03;Picking;PLT00035;Doca 1;Doca 2;Motor;14.1;0
+2024-01-10;January;1;Manhã;OP03;Armazenagem;PLT00036;Doca 1;Doca 2;Painel;19.1;0
+2024-01-10;January;1;Noite;OP01;Expedição;PLT00037;Zona A;Zona B;Motor;18.6;0
+2024-01-10;January;1;Noite;OP05;Picking;PLT00038;Doca 1;Zona D;Caixa de Velocidades;7.8;0
+2024-01-10;January;1;Tarde;OP05;Picking;PLT00039;Zona C;Doca 1;Chassis;11.6;0
+2024-01-10;January;1;Noite;OP07;Armazenagem;PLT00040;Zona A;Zona B;Chassis;17.1;0
+2024-01-11;January;1;Tarde;OP08;Armazenagem;PLT00041;Doca 1;Zona B;Painel;10.0;0
+2024-01-11;January;1;Tarde;OP06;Transferência;PLT00042;Zona B;Zona D;Caixa de Velocidades;12.4;0
+2024-01-11;January;1;Tarde;OP04;Picking;PLT00043;Zona C;Doca 1;Chassis;5.9;0
+2024-01-11;January;1;Manhã;OP05;Transferência;PLT00044;Doca 1;Zona D;Chassis;17.0;0
+2024-01-11;January;1;Manhã;OP06;Transferência;PLT00045;Doca 2;Zona C;Chassis;9.8;0
+2024-01-11;January;1;Tarde;OP08;Picking;PLT00046;Zona C;Doca 1;Motor;11.4;0
+2024-01-12;January;1;Tarde;OP08;Transferência;PLT00047;Zona B;Doca 2;Painel;10.4;0
+2024-01-13;January;1;Tarde;OP08;Picking;PLT00048;Doca 2;Zona D;Painel;10.2;0
+2024-01-13;January;1;Manhã;OP07;Receção;PLT00049;Zona C;Zona D;Jante;23.4;0
+2024-01-13;January;1;Manhã;OP07;Receção;PLT00050;Doca 1;Zona B;Painel;16.3;0
+2024-01-13;January;1;Manhã;OP07;Picking;PLT00051;Doca 1;Zona C;Jante;14.1;0
+2024-01-13;January;1;Noite;OP02;Receção;PLT00052;Zona A;Doca 1;Painel;33.5;0
+2024-01-14;January;1;Tarde;OP06;Expedição;PLT00053;Zona B;Doca 2;Caixa de Velocidades;26.0;0
+2024-01-14;January;1;Manhã;OP01;Receção;PLT00054;Doca 2;Zona C;Jante;30.3;0
+2024-01-14;January;1;Tarde;OP03;Picking;PLT00055;Doca 1;Zona B;Painel;10.9;0
+2024-01-14;January;1;Tarde;OP03;Armazenagem;PLT00056;Doca 1;Zona C;Caixa de Velocidades;20.6;0
+2024-01-14;January;1;Noite;OP08;Expedição;PLT00057;Zona C;Doca 1;Jante;14.4;1
+2024-01-14;January;1;Tarde;OP02;Transferência;PLT00058;Doca 1;Zona C;Jante;9.2;0
+2024-01-14;January;1;Noite;OP01;Picking;PLT00059;Zona C;Doca 2;Caixa de Velocidades;7.2;0
+2024-01-14;January;1;Manhã;OP08;Armazenagem;PLT00060;Doca 2;Doca 1;Jante;12.7;0
+2024-01-15;January;1;Manhã;OP04;Receção;PLT00061;Doca 2;Zona A;Chassis;20.3;1
+2024-01-15;January;1;Tarde;OP07;Armazenagem;PLT00062;Doca 2;Zona B;Amortecedor;12.0;0
+2024-01-15;January;1;Noite;OP08;Expedição;PLT00063;Doca 2;Zona A;Travão;29.0;0
+2024-01-15;January;1;Manhã;OP06;Transferência;PLT00064;Zona D;Doca 2;Amortecedor;10.9;0
+2024-01-15;January;1;Manhã;OP08;Transferência;PLT00065;Zona C;Doca 2;Painel;10.1;0
+2024-01-15;January;1;Noite;OP05;Picking;PLT00066;Zona B;Zona C;Painel;12.5;0
+2024-01-15;January;1;Manhã;OP05;Expedição;PLT00067;Doca 2;Zona B;Travão;12.8;0
+2024-01-16;January;1;Tarde;OP08;Armazenagem;PLT00068;Doca 2;Zona C;Painel;19.0;0
+2024-01-16;January;1;Noite;OP07;Expedição;PLT00069;Zona D;Zona C;Jante;14.1;0
+2024-01-16;January;1;Tarde;OP01;Armazenagem;PLT00070;Doca 2;Zona A;Painel;21.4;0
+2024-01-16;January;1;Noite;OP05;Expedição;PLT00071;Zona B;Zona C;Jante;27.9;0
+2024-01-17;January;1;Noite;OP05;Receção;PLT00072;Doca 1;Doca 2;Chassis;19.8;0
+2024-01-17;January;1;Noite;OP04;Picking;PLT00073;Zona A;Zona B;Amortecedor;6.8;0
+2024-01-17;January;1;Tarde;OP02;Picking;PLT00074;Zona B;Zona A;Caixa de Velocidades;12.8;0
+2024-01-17;January;1;Manhã;OP07;Picking;PLT00075;Zona D;Doca 1;Travão;11.8;0
+2024-01-17;January;1;Tarde;OP06;Armazenagem;PLT00076;Zona A;Zona B;Travão;18.0;0
+2024-01-18;January;1;Noite;OP01;Transferência;PLT00077;Zona B;Doca 1;Jante;18.6;0
+2024-01-19;January;1;Manhã;OP07;Expedição;PLT00078;Zona B;Zona D;Motor;11.7;1
+2024-01-19;January;1;Noite;OP02;Transferência;PLT00079;Zona C;Zona D;Amortecedor;13.1;0
+2024-01-19;January;1;Noite;OP08;Expedição;PLT00080;Zona B;Doca 2;Amortecedor;14.9;0
+2024-01-19;January;1;Manhã;OP06;Armazenagem;PLT00081;Zona D;Zona C;Travão;19.8;0
+2024-01-20;January;1;Noite;OP06;Expedição;PLT00082;Doca 1;Zona B;Chassis;24.9;0
+2024-01-20;January;1;Noite;OP07;Expedição;PLT00083;Doca 1;Zona C;Motor;19.2;0
+2024-01-20;January;1;Manhã;OP03;Transferência;PLT00084;Zona D;Zona C;Chassis;7.7;1
+2024-01-20;January;1;Tarde;OP04;Picking;PLT00085;Zona C;Zona D;Painel;8.3;0
+2024-01-20;January;1;Noite;OP01;Armazenagem;PLT00086;Zona C;Zona B;Motor;15.2;0
+2024-01-20;January;1;Tarde;OP05;Armazenagem;PLT00087;Doca 2;Doca 1;Travão;18.0;0
+2024-01-21;January;1;Noite;OP02;Picking;PLT00088;Zona C;Zona D;Caixa de Velocidades;13.5;0
+2024-01-21;January;1;Manhã;OP08;Armazenagem;PLT00089;Doca 2;Doca 1;Painel;20.1;0
+2024-01-21;January;1;Noite;OP08;Expedição;PLT00090;Doca 2;Zona B;Jante;21.9;0
+2024-01-21;January;1;Noite;OP02;Picking;PLT00091;Doca 1;Zona C;Motor;8.0;0
+2024-01-21;January;1;Manhã;OP01;Expedição;PLT00092;Doca 1;Zona B;Caixa de Velocidades;22.3;0
+2024-01-21;January;1;Manhã;OP06;Expedição;PLT00093;Zona D;Zona A;Travão;23.1;0
+2024-01-21;January;1;Noite;OP08;Receção;PLT00094;Doca 1;Zona D;Jante;28.5;1
+2024-01-22;January;1;Manhã;OP07;Picking;PLT00095;Zona A;Doca 2;Amortecedor;12.4;0
+2024-01-22;January;1;Tarde;OP01;Armazenagem;PLT00096;Zona A;Zona C;Caixa de Velocidades;14.9;0
+2024-01-22;January;1;Tarde;OP06;Expedição;PLT00097;Doca 1;Zona A;Motor;19.1;0
+2024-01-22;January;1;Tarde;OP01;Armazenagem;PLT00098;Zona B;Zona C;Jante;14.0;0
+2024-01-23;January;1;Noite;OP07;Armazenagem;PLT00099;Zona D;Doca 1;Jante;10.5;0
+2024-01-23;January;1;Tarde;OP07;Receção;PLT00100;Doca 2;Doca 1;Chassis;14.7;0
+2024-01-23;January;1;Tarde;OP02;Armazenagem;PLT00101;Doca 1;Zona D;Caixa de Velocidades;8.8;0
+2024-01-23;January;1;Manhã;OP01;Expedição;PLT00102;Zona C;Doca 1;Travão;21.0;0
+2024-01-23;January;1;Tarde;OP07;Expedição;PLT00103;Zona B;Doca 1;Painel;15.7;0
+2024-01-23;January;1;Manhã;OP02;Receção;PLT00104;Doca 2;Zona D;Caixa de Velocidades;22.7;0
+2024-01-24;January;1;Manhã;OP04;Armazenagem;PLT00105;Zona A;Doca 2;Motor;20.4;0
+2024-01-24;January;1;Noite;OP01;Armazenagem;PLT00106;Zona A;Doca 1;Amortecedor;14.0;0
+2024-01-24;January;1;Manhã;OP01;Receção;PLT00107;Zona C;Zona B;Jante;20.7;0
+2024-01-24;January;1;Noite;OP06;Picking;PLT00108;Doca 2;Zona C;Chassis;14.7;0
+2024-01-24;January;1;Manhã;OP04;Picking;PLT00109;Zona C;Zona A;Caixa de Velocidades;7.6;0
+2024-01-24;January;1;Noite;OP03;Picking;PLT00110;Zona D;Doca 2;Amortecedor;7.5;1
+2024-01-25;January;1;Tarde;OP07;Expedição;PLT00111;Zona C;Doca 1;Amortecedor;15.3;0
+2024-01-26;January;1;Tarde;OP03;Expedição;PLT00112;Zona D;Zona B;Jante;13.2;0
+2024-01-26;January;1;Noite;OP03;Expedição;PLT00113;Zona A;Doca 2;Amortecedor;31.0;0
+2024-01-26;January;1;Noite;OP03;Armazenagem;PLT00114;Zona C;Zona B;Painel;22.9;0
+2024-01-26;January;1;Tarde;OP06;Receção;PLT00115;Doca 2;Zona B;Motor;25.1;0
+2024-01-26;January;1;Noite;OP01;Expedição;PLT00116;Zona B;Doca 2;Travão;29.9;0
+2024-01-26;January;1;Manhã;OP08;Armazenagem;PLT00117;Zona C;Zona D;Motor;19.0;0
+2024-01-26;January;1;Manhã;OP02;Expedição;PLT00118;Zona D;Zona B;Travão;13.6;0
+2024-01-27;January;1;Manhã;OP07;Transferência;PLT00119;Doca 1;Zona C;Jante;16.8;0
+2024-01-27;January;1;Tarde;OP06;Armazenagem;PLT00120;Zona C;Doca 2;Amortecedor;15.5;0
+2024-01-27;January;1;Noite;OP08;Expedição;PLT00121;Zona C;Zona B;Painel;28.6;0
+2024-01-27;January;1;Manhã;OP04;Expedição;PLT00122;Zona A;Zona D;Caixa de Velocidades;25.3;0
+2024-01-27;January;1;Noite;OP07;Armazenagem;PLT00123;Zona B;Zona D;Chassis;15.1;0
+2024-01-27;January;1;Manhã;OP08;Picking;PLT00124;Doca 2;Zona C;Painel;6.6;0
+2024-01-27;January;1;Tarde;OP08;Picking;PLT00125;Doca 2;Zona C;Chassis;7.6;0
+2024-01-27;January;1;Noite;OP08;Armazenagem;PLT00126;Doca 1;Zona A;Caixa de Velocidades;16.8;1
+2024-01-27;January;1;Manhã;OP01;Expedição;PLT00127;Zona D;Zona B;Jante;24.0;0
+2024-01-28;January;1;Manhã;OP03;Receção;PLT00128;Doca 1;Zona D;Painel;29.6;0
+2024-01-28;January;1;Noite;OP08;Picking;PLT00129;Zona A;Zona B;Caixa de Velocidades;6.8;0
+2024-01-28;January;1;Manhã;OP01;Picking;PLT00130;Zona C;Doca 2;Painel;10.1;1
+2024-01-28;January;1;Noite;OP07;Expedição;PLT00131;Zona B;Zona A;Motor;20.9;0
+2024-01-28;January;1;Manhã;OP04;Picking;PLT00132;Zona C;Zona D;Painel;7.6;0
+2024-01-29;January;1;Manhã;OP06;Transferência;PLT00133;Zona D;Doca 2;Chassis;8.3;0
+2024-01-29;January;1;Manhã;OP05;Picking;PLT00134;Zona A;Zona B;Motor;8.6;0
+2024-01-29;January;1;Tarde;OP08;Receção;PLT00135;Zona A;Zona C;Motor;31.3;0
+2024-01-29;January;1;Tarde;OP06;Picking;PLT00136;Zona A;Doca 2;Motor;8.4;0
+2024-01-30;January;1;Noite;OP08;Armazenagem;PLT00137;Zona A;Zona D;Caixa de Velocidades;18.3;0
+2024-01-30;January;1;Manhã;OP03;Transferência;PLT00138;Zona C;Zona A;Chassis;14.7;0
+2024-01-30;January;1;Noite;OP07;Transferência;PLT00139;Zona C;Zona B;Caixa de Velocidades;13.2;0
+2024-01-30;January;1;Tarde;OP06;Armazenagem;PLT00140;Doca 2;Zona B;Jante;21.2;0
+2024-01-30;January;1;Noite;OP02;Picking;PLT00141;Zona C;Zona A;Motor;16.9;0
+2024-01-31;January;1;Manhã;OP06;Picking;PLT00142;Doca 1;Doca 2;Amortecedor;7.8;0
+2024-01-31;January;1;Tarde;OP01;Picking;PLT00143;Zona D;Doca 1;Chassis;10.0;0
+2024-01-31;January;1;Tarde;OP07;Armazenagem;PLT00144;Doca 1;Zona D;Motor;12.4;0
+2024-01-31;January;1;Tarde;OP04;Expedição;PLT00145;Zona A;Zona D;Chassis;15.2;0
+2024-01-31;January;1;Noite;OP03;Expedição;PLT00146;Zona C;Zona D;Motor;13.3;0
+2024-02-01;February;2;Tarde;OP08;Armazenagem;PLT00147;Zona C;Zona A;Chassis;16.4;0
+2024-02-01;February;2;Tarde;OP08;Picking;PLT00148;Doca 1;Zona D;Motor;10.0;1
+2024-02-01;February;2;Tarde;OP02;Picking;PLT00149;Zona C;Doca 1;Motor;6.1;0
+2024-02-01;February;2;Tarde;OP02;Expedição;PLT00150;Doca 1;Zona B;Caixa de Velocidades;15.1;0
+2024-02-01;February;2;Noite;OP07;Armazenagem;PLT00151;Zona C;Zona D;Painel;24.5;0
+2024-02-01;February;2;Manhã;OP03;Picking;PLT00152;Zona D;Zona C;Amortecedor;7.7;0
+2024-02-02;February;2;Tarde;OP05;Transferência;PLT00153;Doca 2;Zona D;Caixa de Velocidades;8.6;0
+2024-02-02;February;2;Tarde;OP02;Receção;PLT00154;Zona A;Doca 1;Painel;22.3;0
+2024-02-02;February;2;Tarde;OP06;Picking;PLT00155;Zona D;Doca 2;Chassis;14.3;0
+2024-02-02;February;2;Noite;OP04;Picking;PLT00156;Zona B;Doca 1;Painel;9.3;0
+2024-02-02;February;2;Noite;OP08;Transferência;PLT00157;Zona B;Zona D;Amortecedor;17.3;0
+2024-02-03;February;2;Tarde;OP06;Receção;PLT00158;Doca 1;Zona B;Caixa de Velocidades;27.7;0
+2024-02-03;February;2;Manhã;OP01;Transferência;PLT00159;Zona D;Zona B;Amortecedor;9.6;0
+2024-02-03;February;2;Noite;OP02;Expedição;PLT00160;Zona D;Doca 1;Chassis;27.0;0
+2024-02-03;February;2;Manhã;OP05;Picking;PLT00161;Doca 2;Zona D;Jante;8.8;0
+2024-02-04;February;2;Tarde;OP08;Picking;PLT00162;Doca 1;Doca 2;Jante;11.2;0
+2024-02-04;February;2;Noite;OP01;Expedição;PLT00163;Zona C;Doca 2;Caixa de Velocidades;25.1;0
+2024-02-04;February;2;Manhã;OP02;Expedição;PLT00164;Doca 2;Zona C;Chassis;19.3;0
+2024-02-04;February;2;Manhã;OP07;Transferência;PLT00165;Zona C;Doca 1;Motor;8.0;1
+2024-02-05;February;2;Tarde;OP04;Picking;PLT00166;Doca 1;Doca 2;Caixa de Velocidades;13.0;0
+2024-02-05;February;2;Manhã;OP08;Armazenagem;PLT00167;Zona D;Doca 2;Travão;12.6;0
+2024-02-05;February;2;Tarde;OP01;Picking;PLT00168;Zona C;Doca 1;Motor;7.2;0
+2024-02-05;February;2;Noite;OP03;Armazenagem;PLT00169;Zona C;Doca 1;Jante;10.7;0
+2024-02-05;February;2;Tarde;OP06;Picking;PLT00170;Zona D;Doca 1;Painel;10.8;0
+2024-02-05;February;2;Manhã;OP02;Receção;PLT00171;Zona C;Zona A;Travão;26.0;0
+2024-02-05;February;2;Noite;OP04;Picking;PLT00172;Doca 1;Zona B;Painel;6.9;0
+2024-02-05;February;2;Tarde;OP04;Expedição;PLT00173;Doca 2;Zona B;Chassis;18.9;0
+2024-02-05;February;2;Tarde;OP07;Receção;PLT00174;Doca 1;Zona B;Amortecedor;17.1;0
+2024-02-05;February;2;Tarde;OP01;Expedição;PLT00175;Zona B;Zona D;Jante;21.1;0
+2024-02-05;February;2;Manhã;OP02;Expedição;PLT00176;Doca 1;Zona B;Painel;13.4;0
+2024-02-05;February;2;Tarde;OP02;Armazenagem;PLT00177;Zona D;Doca 2;Travão;17.5;0
+2024-02-06;February;2;Tarde;OP07;Picking;PLT00178;Zona C;Zona D;Jante;9.0;0
+2024-02-06;February;2;Manhã;OP05;Transferência;PLT00179;Doca 1;Zona A;Travão;17.3;0
+2024-02-06;February;2;Manhã;OP04;Armazenagem;PLT00180;Zona B;Zona D;Travão;10.2;0
+2024-02-06;February;2;Tarde;OP07;Picking;PLT00181;Doca 1;Zona D;Amortecedor;8.6;0
+2024-02-06;February;2;Noite;OP03;Picking;PLT00182;Zona D;Zona C;Chassis;7.9;0
+2024-02-06;February;2;Tarde;OP01;Expedição;PLT00183;Zona A;Doca 1;Chassis;25.8;0
+2024-02-07;February;2;Tarde;OP08;Picking;PLT00184;Zona D;Doca 1;Travão;13.3;0
+2024-02-07;February;2;Tarde;OP03;Receção;PLT00185;Zona A;Zona C;Painel;17.7;1
+2024-02-07;February;2;Manhã;OP05;Armazenagem;PLT00186;Zona D;Doca 2;Travão;17.1;0
+2024-02-07;February;2;Tarde;OP02;Picking;PLT00187;Zona C;Doca 2;Jante;12.8;0
+2024-02-07;February;2;Noite;OP01;Expedição;PLT00188;Zona D;Doca 2;Chassis;23.6;0
+2024-02-07;February;2;Manhã;OP04;Armazenagem;PLT00189;Zona A;Doca 1;Painel;15.4;0
+2024-02-07;February;2;Manhã;OP08;Expedição;PLT00190;Zona A;Zona C;Chassis;14.5;0
+2024-02-08;February;2;Noite;OP06;Expedição;PLT00191;Doca 1;Zona D;Chassis;14.4;0
+2024-02-08;February;2;Manhã;OP04;Expedição;PLT00192;Doca 1;Zona C;Caixa de Velocidades;25.3;0
+2024-02-08;February;2;Noite;OP03;Armazenagem;PLT00193;Doca 2;Zona C;Painel;24.3;0
+2024-02-08;February;2;Noite;OP02;Receção;PLT00194;Zona D;Zona A;Painel;30.2;0
+2024-02-08;February;2;Manhã;OP03;Armazenagem;PLT00195;Doca 2;Zona C;Jante;12.9;0
+2024-02-08;February;2;Noite;OP07;Picking;PLT00196;Doca 1;Zona C;Travão;10.4;0
+2024-02-08;February;2;Tarde;OP02;Picking;PLT00197;Zona A;Doca 1;Caixa de Velocidades;12.0;0
+2024-02-09;February;2;Noite;OP06;Picking;PLT00198;Zona D;Zona C;Caixa de Velocidades;16.2;1
+2024-02-09;February;2;Noite;OP02;Expedição;PLT00199;Zona D;Zona C;Jante;30.2;1
+2024-02-09;February;2;Noite;OP07;Armazenagem;PLT00200;Zona D;Zona B;Amortecedor;22.4;0
+2024-02-09;February;2;Tarde;OP06;Picking;PLT00201;Zona B;Doca 2;Jante;11.2;0
+2024-02-09;February;2;Tarde;OP01;Receção;PLT00202;Doca 2;Zona D;Motor;14.3;0
+2024-02-10;February;2;Manhã;OP08;Picking;PLT00203;Zona D;Zona B;Travão;7.0;0
+2024-02-10;February;2;Noite;OP05;Armazenagem;PLT00204;Zona C;Zona A;Travão;24.3;0
+2024-02-10;February;2;Manhã;OP06;Picking;PLT00205;Doca 2;Zona B;Motor;10.9;0
+2024-02-10;February;2;Tarde;OP04;Picking;PLT00206;Zona A;Zona B;Motor;5.7;0
+2024-02-10;February;2;Manhã;OP03;Picking;PLT00207;Doca 1;Zona D;Motor;6.5;1
+2024-02-10;February;2;Tarde;OP02;Transferência;PLT00208;Zona D;Zona B;Amortecedor;14.3;0
+2024-02-11;February;2;Tarde;OP02;Expedição;PLT00209;Zona A;Zona B;Painel;10.6;0
+2024-02-11;February;2;Tarde;OP03;Armazenagem;PLT00210;Zona B;Zona C;Motor;10.5;0
+2024-02-11;February;2;Manhã;OP03;Picking;PLT00211;Doca 2;Zona B;Travão;10.4;0
+2024-02-11;February;2;Tarde;OP08;Expedição;PLT00212;Zona A;Zona B;Chassis;21.9;0
+2024-02-11;February;2;Noite;OP07;Armazenagem;PLT00213;Zona D;Zona C;Jante;20.4;0
+2024-02-11;February;2;Tarde;OP02;Armazenagem;PLT00214;Doca 1;Doca 2;Travão;11.4;0
+2024-02-11;February;2;Noite;OP01;Expedição;PLT00215;Doca 2;Zona C;Chassis;26.7;0
+2024-02-11;February;2;Noite;OP04;Expedição;PLT00216;Zona C;Zona A;Jante;17.3;0
+2024-02-11;February;2;Manhã;OP08;Armazenagem;PLT00217;Zona B;Doca 1;Travão;12.7;0
+2024-02-11;February;2;Noite;OP01;Transferência;PLT00218;Zona C;Zona B;Amortecedor;18.3;0
+2024-02-11;February;2;Noite;OP07;Armazenagem;PLT00219;Doca 2;Zona B;Jante;20.4;0
+2024-02-12;February;2;Manhã;OP01;Picking;PLT00220;Zona A;Zona D;Chassis;13.1;1
+2024-02-12;February;2;Manhã;OP07;Picking;PLT00221;Doca 2;Doca 1;Jante;11.4;0
+2024-02-13;February;2;Noite;OP07;Receção;PLT00222;Doca 1;Doca 2;Caixa de Velocidades;28.6;0
+2024-02-13;February;2;Manhã;OP05;Receção;PLT00223;Zona B;Zona C;Caixa de Velocidades;14.5;0
+2024-02-13;February;2;Noite;OP02;Armazenagem;PLT00224;Zona D;Zona B;Motor;15.9;0
+2024-02-13;February;2;Tarde;OP02;Picking;PLT00225;Doca 1;Zona A;Painel;7.9;0
+2024-02-13;February;2;Noite;OP03;Receção;PLT00226;Doca 2;Zona B;Travão;20.9;1
+2024-02-13;February;2;Tarde;OP06;Picking;PLT00227;Doca 2;Zona C;Chassis;14.2;0
+2024-02-13;February;2;Noite;OP05;Expedição;PLT00228;Zona A;Zona B;Painel;20.4;0
+2024-02-13;February;2;Tarde;OP02;Armazenagem;PLT00229;Doca 1;Zona A;Amortecedor;20.2;0
+2024-02-14;February;2;Tarde;OP01;Picking;PLT00230;Doca 1;Zona B;Painel;11.2;0
+2024-02-14;February;2;Manhã;OP02;Armazenagem;PLT00231;Doca 1;Zona A;Motor;18.9;0
+2024-02-15;February;2;Manhã;OP04;Receção;PLT00232;Zona C;Doca 1;Chassis;22.6;0
+2024-02-15;February;2;Manhã;OP07;Armazenagem;PLT00233;Zona B;Doca 1;Travão;16.0;0
+2024-02-16;February;2;Manhã;OP06;Receção;PLT00234;Doca 2;Zona A;Chassis;22.4;0
+2024-02-16;February;2;Noite;OP01;Transferência;PLT00235;Zona A;Doca 1;Jante;11.0;0
+2024-02-16;February;2;Tarde;OP06;Receção;PLT00236;Zona D;Zona A;Painel;26.9;0
+2024-02-16;February;2;Noite;OP05;Expedição;PLT00237;Zona B;Doca 1;Painel;18.2;0
+2024-02-16;February;2;Tarde;OP04;Expedição;PLT00238;Doca 1;Zona B;Chassis;10.9;1
+2024-02-16;February;2;Tarde;OP01;Armazenagem;PLT00239;Zona C;Zona A;Painel;16.9;1
+2024-02-16;February;2;Noite;OP07;Expedição;PLT00240;Doca 2;Zona C;Motor;16.1;0
+2024-02-16;February;2;Manhã;OP07;Picking;PLT00241;Zona A;Zona C;Travão;13.9;0
+2024-02-16;February;2;Manhã;OP04;Expedição;PLT00242;Doca 1;Zona D;Travão;26.2;0
+2024-02-16;February;2;Tarde;OP02;Picking;PLT00243;Doca 1;Zona B;Travão;13.7;0
+2024-02-16;February;2;Manhã;OP01;Picking;PLT00244;Zona B;Zona C;Painel;8.9;0
+2024-02-17;February;2;Tarde;OP07;Expedição;PLT00245;Doca 2;Zona C;Painel;10.8;0
+2024-02-17;February;2;Manhã;OP02;Transferência;PLT00246;Zona B;Doca 2;Motor;17.2;0
+2024-02-17;February;2;Manhã;OP08;Picking;PLT00247;Zona D;Zona A;Caixa de Velocidades;9.4;0
+2024-02-17;February;2;Manhã;OP08;Armazenagem;PLT00248;Zona C;Zona A;Motor;21.2;0
+2024-02-17;February;2;Noite;OP05;Expedição;PLT00249;Doca 2;Doca 1;Motor;31.7;0
+2024-02-17;February;2;Tarde;OP03;Receção;PLT00250;Zona B;Zona D;Amortecedor;29.5;0
+2024-02-17;February;2;Noite;OP05;Armazenagem;PLT00251;Zona B;Zona A;Amortecedor;14.7;0
+2024-02-17;February;2;Noite;OP04;Receção;PLT00252;Zona A;Zona C;Motor;24.3;1
+2024-02-17;February;2;Manhã;OP03;Armazenagem;PLT00253;Zona D;Zona C;Travão;19.6;0
+2024-02-18;February;2;Noite;OP02;Picking;PLT00254;Zona C;Zona A;Motor;10.1;0
+2024-02-18;February;2;Manhã;OP08;Expedição;PLT00255;Zona A;Zona D;Motor;13.3;0
+2024-02-18;February;2;Tarde;OP01;Armazenagem;PLT00256;Doca 1;Zona D;Jante;15.7;0
+2024-02-19;February;2;Tarde;OP01;Armazenagem;PLT00257;Zona D;Zona B;Painel;20.8;0
+2024-02-19;February;2;Manhã;OP05;Armazenagem;PLT00258;Zona B;Zona A;Caixa de Velocidades;17.6;0
+2024-02-19;February;2;Manhã;OP05;Picking;PLT00259;Doca 1;Zona D;Motor;10.6;0
+2024-02-19;February;2;Tarde;OP03;Picking;PLT00260;Doca 2;Doca 1;Chassis;6.5;0
+2024-02-19;February;2;Noite;OP01;Transferência;PLT00261;Doca 2;Zona C;Amortecedor;16.5;0
+2024-02-20;February;2;Tarde;OP06;Transferência;PLT00262;Doca 1;Zona C;Amortecedor;17.9;0
+2024-02-20;February;2;Manhã;OP06;Picking;PLT00263;Zona A;Zona D;Motor;6.8;0
+2024-02-20;February;2;Tarde;OP06;Expedição;PLT00264;Zona B;Zona C;Motor;19.1;0
+2024-02-20;February;2;Manhã;OP05;Picking;PLT00265;Doca 2;Zona A;Jante;13.3;0
+2024-02-20;February;2;Manhã;OP07;Armazenagem;PLT00266;Zona B;Zona C;Chassis;18.2;0
+2024-02-20;February;2;Noite;OP06;Transferência;PLT00267;Zona A;Zona D;Caixa de Velocidades;17.6;0
+2024-02-20;February;2;Noite;OP04;Expedição;PLT00268;Zona D;Doca 2;Painel;26.5;0
+2024-02-20;February;2;Manhã;OP02;Receção;PLT00269;Doca 1;Zona B;Motor;19.7;0
+2024-02-21;February;2;Manhã;OP06;Transferência;PLT00270;Zona B;Zona C;Painel;10.2;0
+2024-02-21;February;2;Tarde;OP01;Receção;PLT00271;Doca 1;Zona B;Jante;28.6;0
+2024-02-21;February;2;Noite;OP06;Transferência;PLT00272;Zona C;Doca 1;Caixa de Velocidades;19.1;0
+2024-02-21;February;2;Tarde;OP06;Receção;PLT00273;Zona B;Doca 1;Jante;29.8;0
+2024-02-21;February;2;Tarde;OP06;Armazenagem;PLT00274;Doca 1;Doca 2;Jante;20.5;0
+2024-02-21;February;2;Noite;OP03;Armazenagem;PLT00275;Doca 2;Zona C;Chassis;18.2;0
+2024-02-21;February;2;Manhã;OP07;Expedição;PLT00276;Doca 1;Zona A;Chassis;18.8;0
+2024-02-22;February;2;Noite;OP04;Picking;PLT00277;Zona A;Doca 1;Chassis;15.1;0
+2024-02-22;February;2;Manhã;OP04;Armazenagem;PLT00278;Zona C;Zona B;Travão;17.0;0
+2024-02-22;February;2;Manhã;OP06;Picking;PLT00279;Zona C;Zona B;Chassis;11.8;0
+2024-02-22;February;2;Tarde;OP05;Expedição;PLT00280;Doca 2;Zona A;Motor;23.6;0
+2024-02-22;February;2;Noite;OP07;Transferência;PLT00281;Zona D;Doca 1;Amortecedor;20.1;0
+2024-02-22;February;2;Tarde;OP02;Expedição;PLT00282;Doca 1;Zona B;Chassis;16.1;0
+2024-02-22;February;2;Manhã;OP05;Receção;PLT00283;Zona C;Zona A;Motor;20.0;0
+2024-02-22;February;2;Tarde;OP03;Expedição;PLT00284;Doca 1;Zona A;Painel;12.1;0
+2024-02-23;February;2;Noite;OP08;Expedição;PLT00285;Zona D;Zona B;Caixa de Velocidades;24.0;0
+2024-02-23;February;2;Manhã;OP01;Receção;PLT00286;Zona B;Zona C;Amortecedor;13.3;0
+2024-02-23;February;2;Noite;OP05;Picking;PLT00287;Zona C;Zona B;Motor;11.6;1
+2024-02-24;February;2;Noite;OP08;Armazenagem;PLT00288;Zona C;Zona A;Amortecedor;18.7;0
+2024-02-24;February;2;Noite;OP08;Armazenagem;PLT00289;Zona A;Zona C;Chassis;14.6;0
+2024-02-24;February;2;Manhã;OP08;Expedição;PLT00290;Zona C;Doca 1;Amortecedor;20.2;0
+2024-02-24;February;2;Noite;OP05;Receção;PLT00291;Doca 1;Zona D;Chassis;15.8;0
+2024-02-24;February;2;Tarde;OP06;Armazenagem;PLT00292;Zona A;Zona D;Amortecedor;8.9;0
+2024-02-24;February;2;Manhã;OP05;Picking;PLT00293;Zona B;Zona A;Motor;12.8;0
+2024-02-25;February;2;Noite;OP07;Transferência;PLT00294;Doca 1;Zona B;Caixa de Velocidades;13.2;1
+2024-02-25;February;2;Tarde;OP07;Transferência;PLT00295;Doca 2;Zona D;Caixa de Velocidades;8.4;0
+2024-02-25;February;2;Tarde;OP05;Receção;PLT00296;Doca 2;Zona A;Caixa de Velocidades;22.9;0
+2024-02-25;February;2;Noite;OP03;Receção;PLT00297;Zona D;Zona B;Chassis;33.4;0
+2024-02-25;February;2;Manhã;OP03;Receção;PLT00298;Zona A;Doca 1;Chassis;16.9;0
+2024-02-25;February;2;Noite;OP03;Expedição;PLT00299;Zona C;Zona D;Travão;24.9;0
+2024-02-25;February;2;Manhã;OP02;Armazenagem;PLT00300;Zona D;Doca 2;Painel;9.5;0
+2024-02-25;February;2;Noite;OP08;Transferência;PLT00301;Zona A;Doca 2;Caixa de Velocidades;9.1;0
+2024-02-26;February;2;Tarde;OP02;Picking;PLT00302;Zona B;Doca 2;Caixa de Velocidades;10.3;0
+2024-02-26;February;2;Manhã;OP02;Picking;PLT00303;Zona A;Zona D;Jante;10.4;0
+2024-02-26;February;2;Tarde;OP07;Armazenagem;PLT00304;Doca 2;Zona D;Caixa de Velocidades;16.8;0
+2024-02-26;February;2;Manhã;OP03;Armazenagem;PLT00305;Zona B;Doca 2;Caixa de Velocidades;18.0;0
+2024-02-27;February;2;Tarde;OP01;Armazenagem;PLT00306;Zona C;Zona B;Motor;21.3;0
+2024-02-27;February;2;Tarde;OP06;Receção;PLT00307;Zona C;Zona D;Painel;22.8;0
+2024-02-27;February;2;Noite;OP02;Transferência;PLT00308;Zona B;Zona C;Painel;12.7;0
+2024-02-27;February;2;Tarde;OP06;Armazenagem;PLT00309;Zona D;Doca 2;Travão;18.9;0
+2024-02-28;February;2;Tarde;OP04;Transferência;PLT00310;Zona D;Doca 1;Jante;10.0;0
+2024-02-28;February;2;Tarde;OP01;Picking;PLT00311;Zona B;Zona A;Painel;9.5;0
+2024-02-28;February;2;Tarde;OP03;Expedição;PLT00312;Doca 1;Doca 2;Motor;11.8;0
+2024-02-28;February;2;Manhã;OP01;Armazenagem;PLT00313;Zona D;Zona A;Painel;8.7;0
+2024-02-28;February;2;Tarde;OP06;Expedição;PLT00314;Doca 1;Zona D;Travão;26.4;0
+2024-02-28;February;2;Noite;OP01;Armazenagem;PLT00315;Zona D;Doca 2;Amortecedor;23.3;0
+2024-02-28;February;2;Tarde;OP06;Armazenagem;PLT00316;Zona C;Zona A;Painel;17.6;1
+2024-02-28;February;2;Manhã;OP03;Expedição;PLT00317;Zona B;Zona C;Travão;17.2;0
+2024-02-28;February;2;Manhã;OP05;Picking;PLT00318;Doca 1;Zona A;Jante;7.1;0
+2024-02-28;February;2;Noite;OP01;Picking;PLT00319;Zona B;Zona C;Caixa de Velocidades;8.4;0
+2024-02-28;February;2;Manhã;OP05;Picking;PLT00320;Zona C;Zona D;Amortecedor;7.8;0
+2024-02-28;February;2;Tarde;OP08;Armazenagem;PLT00321;Zona D;Zona C;Travão;15.6;0
+2024-02-28;February;2;Noite;OP07;Picking;PLT00322;Zona A;Doca 2;Travão;14.3;0
+2024-02-29;February;2;Tarde;OP05;Armazenagem;PLT00323;Zona A;Doca 1;Motor;17.1;0
+2024-02-29;February;2;Tarde;OP06;Expedição;PLT00324;Zona C;Zona D;Chassis;15.1;0
+2024-02-29;February;2;Manhã;OP01;Expedição;PLT00325;Doca 1;Zona D;Travão;26.3;0
+2024-02-29;February;2;Manhã;OP01;Picking;PLT00326;Zona C;Zona D;Amortecedor;12.1;0
+2024-02-29;February;2;Noite;OP01;Picking;PLT00327;Doca 1;Zona B;Painel;12.6;0
+2024-02-29;February;2;Manhã;OP08;Transferência;PLT00328;Doca 2;Zona C;Caixa de Velocidades;13.7;0
+2024-03-01;March;3;Manhã;OP03;Armazenagem;PLT00329;Zona D;Zona B;Travão;13.9;0
+2024-03-01;March;3;Noite;OP03;Transferência;PLT00330;Zona C;Zona A;Chassis;11.7;0
+2024-03-02;March;3;Noite;OP05;Picking;PLT00331;Zona C;Zona D;Painel;10.5;0
+2024-03-02;March;3;Tarde;OP02;Picking;PLT00332;Doca 2;Doca 1;Caixa de Velocidades;12.3;0
+2024-03-02;March;3;Manhã;OP08;Expedição;PLT00333;Doca 1;Zona A;Jante;10.7;0
+2024-03-02;March;3;Noite;OP05;Picking;PLT00334;Zona B;Zona C;Chassis;7.9;0
+2024-03-02;March;3;Noite;OP08;Receção;PLT00335;Doca 2;Zona B;Jante;16.2;0
+2024-03-02;March;3;Tarde;OP03;Armazenagem;PLT00336;Zona A;Zona B;Amortecedor;8.9;0
+2024-03-03;March;3;Manhã;OP03;Picking;PLT00337;Zona A;Zona C;Caixa de Velocidades;13.1;0
+2024-03-03;March;3;Tarde;OP07;Picking;PLT00338;Zona D;Doca 1;Motor;11.8;1
+2024-03-03;March;3;Manhã;OP06;Transferência;PLT00339;Zona C;Doca 2;Chassis;12.2;1
+2024-03-03;March;3;Manhã;OP04;Armazenagem;PLT00340;Zona C;Zona D;Chassis;9.7;0
+2024-03-04;March;3;Noite;OP05;Armazenagem;PLT00341;Zona A;Zona D;Painel;17.9;0
+2024-03-04;March;3;Noite;OP06;Picking;PLT00342;Doca 2;Zona B;Painel;11.7;0
+2024-03-04;March;3;Tarde;OP06;Expedição;PLT00343;Zona B;Doca 1;Motor;13.4;0
+2024-03-04;March;3;Noite;OP03;Armazenagem;PLT00344;Zona A;Doca 2;Caixa de Velocidades;17.0;0
+2024-03-04;March;3;Tarde;OP01;Armazenagem;PLT00345;Doca 2;Zona C;Jante;13.7;0
+2024-03-05;March;3;Manhã;OP01;Picking;PLT00346;Doca 2;Zona A;Motor;11.0;0
+2024-03-05;March;3;Tarde;OP08;Armazenagem;PLT00347;Doca 1;Zona C;Amortecedor;16.8;0
+2024-03-05;March;3;Manhã;OP01;Armazenagem;PLT00348;Doca 2;Zona A;Travão;9.0;0
+2024-03-05;March;3;Noite;OP03;Picking;PLT00349;Zona A;Doca 2;Travão;10.7;0
+2024-03-05;March;3;Tarde;OP02;Expedição;PLT00350;Zona D;Zona B;Caixa de Velocidades;20.8;0
+2024-03-05;March;3;Tarde;OP04;Armazenagem;PLT00351;Zona D;Zona C;Chassis;15.0;1
+2024-03-05;March;3;Tarde;OP04;Picking;PLT00352;Zona D;Zona C;Chassis;13.1;1
+2024-03-05;March;3;Noite;OP02;Transferência;PLT00353;Doca 1;Zona D;Chassis;17.1;0
+2024-03-06;March;3;Noite;OP02;Expedição;PLT00354;Zona A;Zona D;Travão;15.8;0
+2024-03-06;March;3;Tarde;OP05;Picking;PLT00355;Zona A;Zona C;Jante;6.2;1
+2024-03-06;March;3;Tarde;OP06;Expedição;PLT00356;Zona C;Doca 1;Travão;21.1;0
+2024-03-06;March;3;Manhã;OP01;Expedição;PLT00357;Doca 2;Zona B;Painel;10.9;0
+2024-03-06;March;3;Tarde;OP05;Expedição;PLT00358;Zona A;Zona D;Jante;20.2;0
+2024-03-07;March;3;Manhã;OP07;Picking;PLT00359;Zona D;Zona C;Jante;13.9;0
+2024-03-07;March;3;Tarde;OP07;Picking;PLT00360;Zona B;Zona A;Chassis;10.7;0
+2024-03-07;March;3;Manhã;OP03;Receção;PLT00361;Doca 1;Zona D;Jante;20.3;0
+2024-03-07;March;3;Tarde;OP03;Picking;PLT00362;Zona C;Doca 2;Motor;11.3;0
+2024-03-07;March;3;Noite;OP03;Picking;PLT00363;Zona D;Zona A;Amortecedor;11.6;0
+2024-03-08;March;3;Manhã;OP05;Picking;PLT00364;Zona A;Doca 2;Jante;10.4;0
+2024-03-08;March;3;Noite;OP04;Transferência;PLT00365;Doca 2;Zona C;Caixa de Velocidades;20.8;0
+2024-03-08;March;3;Noite;OP02;Picking;PLT00366;Doca 2;Zona B;Amortecedor;10.8;0
+2024-03-08;March;3;Noite;OP07;Receção;PLT00367;Doca 1;Doca 2;Motor;38.0;1
+2024-03-08;March;3;Manhã;OP08;Expedição;PLT00368;Zona B;Zona A;Jante;25.4;0
+2024-03-08;March;3;Manhã;OP06;Transferência;PLT00369;Zona A;Doca 2;Chassis;9.2;0
+2024-03-08;March;3;Tarde;OP07;Expedição;PLT00370;Zona A;Doca 1;Amortecedor;11.6;0
+2024-03-08;March;3;Tarde;OP02;Expedição;PLT00371;Zona D;Zona C;Motor;12.2;0
+2024-03-09;March;3;Noite;OP01;Receção;PLT00372;Zona D;Zona A;Caixa de Velocidades;15.6;0
+2024-03-09;March;3;Manhã;OP05;Expedição;PLT00373;Doca 1;Zona B;Travão;12.1;0
+2024-03-10;March;3;Tarde;OP06;Expedição;PLT00374;Zona B;Doca 1;Painel;21.8;0
+2024-03-10;March;3;Noite;OP08;Expedição;PLT00375;Zona C;Doca 1;Motor;14.0;0
+2024-03-10;March;3;Noite;OP04;Receção;PLT00376;Zona C;Zona D;Caixa de Velocidades;22.7;0
+2024-03-11;March;3;Noite;OP02;Receção;PLT00377;Zona B;Doca 1;Chassis;35.2;0
+2024-03-11;March;3;Noite;OP07;Receção;PLT00378;Doca 1;Zona B;Chassis;15.7;0
+2024-03-11;March;3;Tarde;OP04;Picking;PLT00379;Zona B;Zona D;Motor;12.8;0
+2024-03-11;March;3;Manhã;OP02;Expedição;PLT00380;Zona D;Doca 1;Travão;15.2;0
+2024-03-11;March;3;Noite;OP03;Transferência;PLT00381;Zona A;Doca 2;Travão;10.0;1
+2024-03-11;March;3;Tarde;OP08;Transferência;PLT00382;Zona B;Doca 2;Chassis;14.7;0
+2024-03-11;March;3;Manhã;OP02;Armazenagem;PLT00383;Doca 1;Doca 2;Painel;16.7;0
+2024-03-12;March;3;Tarde;OP07;Transferência;PLT00384;Doca 2;Zona B;Painel;16.7;0
+2024-03-12;March;3;Tarde;OP05;Picking;PLT00385;Zona B;Zona C;Amortecedor;12.1;0
+2024-03-12;March;3;Noite;OP05;Expedição;PLT00386;Doca 1;Zona C;Travão;28.5;0
+2024-03-12;March;3;Noite;OP04;Armazenagem;PLT00387;Doca 1;Zona C;Travão;14.5;0
+2024-03-12;March;3;Noite;OP03;Transferência;PLT00388;Doca 2;Zona B;Caixa de Velocidades;10.7;0
+2024-03-13;March;3;Noite;OP06;Expedição;PLT00389;Zona C;Doca 2;Amortecedor;27.5;0
+2024-03-13;March;3;Noite;OP07;Picking;PLT00390;Doca 1;Zona C;Jante;15.2;0
+2024-03-13;March;3;Manhã;OP02;Receção;PLT00391;Zona B;Zona A;Travão;32.2;0
+2024-03-13;March;3;Tarde;OP03;Transferência;PLT00392;Doca 2;Zona C;Chassis;11.5;0
+2024-03-14;March;3;Noite;OP05;Armazenagem;PLT00393;Doca 1;Zona A;Painel;16.0;0
+2024-03-14;March;3;Manhã;OP04;Expedição;PLT00394;Doca 1;Zona D;Chassis;23.3;0
+2024-03-14;March;3;Noite;OP05;Picking;PLT00395;Zona A;Doca 1;Amortecedor;10.3;0
+2024-03-14;March;3;Noite;OP06;Transferência;PLT00396;Zona A;Zona B;Travão;20.7;0
+2024-03-15;March;3;Noite;OP08;Expedição;PLT00397;Doca 2;Zona C;Jante;29.6;0
+2024-03-15;March;3;Noite;OP04;Expedição;PLT00398;Zona B;Zona D;Amortecedor;21.1;0
+2024-03-15;March;3;Noite;OP02;Armazenagem;PLT00399;Zona B;Doca 2;Motor;22.0;0
+2024-03-15;March;3;Tarde;OP05;Picking;PLT00400;Zona B;Zona C;Caixa de Velocidades;12.2;0
+2024-03-15;March;3;Manhã;OP06;Picking;PLT00401;Zona B;Zona A;Chassis;6.5;0
+2024-03-16;March;3;Noite;OP01;Expedição;PLT00402;Doca 2;Doca 1;Jante;30.5;0
+2024-03-16;March;3;Tarde;OP06;Receção;PLT00403;Doca 2;Zona C;Caixa de Velocidades;22.6;0
+2024-03-16;March;3;Manhã;OP02;Expedição;PLT00404;Zona B;Doca 1;Caixa de Velocidades;24.1;0
+2024-03-16;March;3;Manhã;OP06;Armazenagem;PLT00405;Zona B;Zona D;Painel;12.6;0
+2024-03-16;March;3;Manhã;OP08;Transferência;PLT00406;Doca 2;Zona A;Motor;16.9;0
+2024-03-16;March;3;Tarde;OP04;Transferência;PLT00407;Doca 1;Doca 2;Chassis;11.3;0
+2024-03-16;March;3;Noite;OP06;Armazenagem;PLT00408;Zona A;Doca 1;Painel;10.3;0
+2024-03-17;March;3;Tarde;OP01;Transferência;PLT00409;Zona C;Doca 2;Jante;17.0;0
+2024-03-17;March;3;Tarde;OP01;Armazenagem;PLT00410;Doca 2;Zona B;Painel;9.6;0
+2024-03-17;March;3;Manhã;OP03;Transferência;PLT00411;Doca 1;Doca 2;Motor;10.5;0
+2024-03-17;March;3;Manhã;OP04;Expedição;PLT00412;Zona D;Zona A;Chassis;26.2;0
+2024-03-17;March;3;Noite;OP07;Picking;PLT00413;Zona A;Zona C;Motor;16.8;0
+2024-03-17;March;3;Tarde;OP01;Receção;PLT00414;Zona A;Zona C;Jante;24.0;0
+2024-03-18;March;3;Manhã;OP04;Transferência;PLT00415;Zona D;Doca 1;Amortecedor;14.0;0
+2024-03-18;March;3;Tarde;OP06;Receção;PLT00416;Doca 2;Zona A;Caixa de Velocidades;21.5;1
+2024-03-18;March;3;Noite;OP02;Expedição;PLT00417;Doca 1;Zona A;Travão;18.4;0
+2024-03-18;March;3;Tarde;OP02;Armazenagem;PLT00418;Doca 2;Zona C;Caixa de Velocidades;12.7;0
+2024-03-18;March;3;Tarde;OP07;Armazenagem;PLT00419;Doca 2;Zona A;Amortecedor;17.3;0
+2024-03-19;March;3;Manhã;OP03;Expedição;PLT00420;Doca 1;Zona C;Travão;22.9;0
+2024-03-19;March;3;Noite;OP06;Transferência;PLT00421;Zona A;Doca 2;Jante;18.8;0
+2024-03-19;March;3;Manhã;OP01;Receção;PLT00422;Doca 1;Zona D;Caixa de Velocidades;28.2;0
+2024-03-19;March;3;Manhã;OP05;Armazenagem;PLT00423;Doca 2;Zona C;Chassis;9.6;0
+2024-03-19;March;3;Noite;OP03;Armazenagem;PLT00424;Zona B;Doca 2;Jante;17.9;0
+2024-03-19;March;3;Manhã;OP03;Picking;PLT00425;Doca 1;Zona A;Jante;6.1;0
+2024-03-19;March;3;Noite;OP08;Picking;PLT00426;Zona A;Zona D;Travão;12.5;1
+2024-03-19;March;3;Manhã;OP04;Expedição;PLT00427;Zona D;Zona C;Painel;17.8;0
+2024-03-19;March;3;Noite;OP04;Receção;PLT00428;Doca 1;Zona A;Chassis;36.2;0
+2024-03-20;March;3;Tarde;OP06;Picking;PLT00429;Zona C;Doca 2;Chassis;8.7;0
+2024-03-20;March;3;Tarde;OP06;Transferência;PLT00430;Zona B;Zona A;Painel;8.3;0
+2024-03-20;March;3;Manhã;OP07;Armazenagem;PLT00431;Zona C;Zona B;Travão;10.3;0
+2024-03-20;March;3;Tarde;OP08;Picking;PLT00432;Zona C;Doca 1;Caixa de Velocidades;12.3;0
+2024-03-20;March;3;Noite;OP02;Expedição;PLT00433;Zona B;Doca 2;Chassis;24.8;0
+2024-03-20;March;3;Noite;OP02;Expedição;PLT00434;Zona A;Doca 2;Travão;14.6;1
+2024-03-20;March;3;Noite;OP07;Expedição;PLT00435;Zona B;Zona A;Caixa de Velocidades;14.3;0
+2024-03-20;March;3;Noite;OP08;Picking;PLT00436;Zona B;Zona D;Amortecedor;14.1;0
+2024-03-20;March;3;Noite;OP05;Receção;PLT00437;Doca 1;Doca 2;Motor;16.8;0
+2024-03-21;March;3;Noite;OP01;Picking;PLT00438;Doca 1;Zona B;Jante;15.4;0
+2024-03-21;March;3;Tarde;OP03;Armazenagem;PLT00439;Doca 1;Zona B;Travão;17.7;0
+2024-03-21;March;3;Tarde;OP01;Armazenagem;PLT00440;Zona D;Zona B;Motor;9.5;0
+2024-03-21;March;3;Manhã;OP01;Picking;PLT00441;Doca 1;Zona C;Amortecedor;6.3;0
+2024-03-21;March;3;Tarde;OP01;Receção;PLT00442;Doca 2;Zona C;Motor;32.1;0
+2024-03-21;March;3;Noite;OP05;Expedição;PLT00443;Zona C;Doca 2;Caixa de Velocidades;20.0;0
+2024-03-21;March;3;Tarde;OP07;Armazenagem;PLT00444;Doca 2;Zona A;Caixa de Velocidades;13.3;0
+2024-03-21;March;3;Manhã;OP07;Armazenagem;PLT00445;Zona C;Doca 1;Jante;19.1;0
+2024-03-22;March;3;Noite;OP01;Picking;PLT00446;Zona B;Doca 1;Chassis;16.7;0
+2024-03-22;March;3;Noite;OP05;Armazenagem;PLT00447;Zona B;Zona C;Painel;25.7;0
+2024-03-22;March;3;Manhã;OP04;Picking;PLT00448;Zona C;Zona A;Amortecedor;12.2;0
+2024-03-22;March;3;Tarde;OP04;Picking;PLT00449;Doca 2;Zona D;Motor;8.9;0
+2024-03-22;March;3;Manhã;OP03;Receção;PLT00450;Doca 1;Zona A;Caixa de Velocidades;14.3;0
+2024-03-22;March;3;Manhã;OP05;Transferência;PLT00451;Doca 1;Zona D;Caixa de Velocidades;15.5;0
+2024-03-23;March;3;Noite;OP01;Expedição;PLT00452;Doca 2;Zona C;Motor;23.7;0
+2024-03-23;March;3;Noite;OP08;Expedição;PLT00453;Zona B;Zona C;Jante;21.0;0
+2024-03-23;March;3;Manhã;OP03;Picking;PLT00454;Doca 1;Zona C;Chassis;13.6;0
+2024-03-23;March;3;Tarde;OP08;Picking;PLT00455;Zona A;Zona C;Amortecedor;6.6;0
+2024-03-23;March;3;Manhã;OP01;Armazenagem;PLT00456;Doca 1;Zona D;Jante;14.9;0
+2024-03-24;March;3;Manhã;OP03;Picking;PLT00457;Doca 1;Doca 2;Motor;5.7;0
+2024-03-24;March;3;Noite;OP02;Receção;PLT00458;Doca 2;Zona B;Caixa de Velocidades;26.3;0
+2024-03-24;March;3;Manhã;OP07;Picking;PLT00459;Zona C;Zona A;Travão;6.1;0
+2024-03-24;March;3;Manhã;OP08;Expedição;PLT00460;Zona D;Zona C;Caixa de Velocidades;12.5;0
+2024-03-24;March;3;Noite;OP02;Picking;PLT00461;Zona C;Doca 1;Jante;8.0;0
+2024-03-25;March;3;Manhã;OP05;Picking;PLT00462;Doca 1;Zona D;Painel;11.3;0
+2024-03-25;March;3;Noite;OP01;Picking;PLT00463;Zona A;Doca 2;Motor;14.6;0
+2024-03-25;March;3;Manhã;OP06;Picking;PLT00464;Zona A;Zona C;Amortecedor;10.7;0
+2024-03-25;March;3;Tarde;OP05;Expedição;PLT00465;Zona D;Doca 2;Painel;26.4;0
+2024-03-25;March;3;Noite;OP07;Expedição;PLT00466;Zona D;Doca 2;Jante;20.0;0
+2024-03-25;March;3;Manhã;OP06;Picking;PLT00467;Zona D;Zona C;Painel;8.1;0
+2024-03-26;March;3;Noite;OP07;Expedição;PLT00468;Doca 2;Zona A;Travão;29.8;0
+2024-03-26;March;3;Noite;OP03;Receção;PLT00469;Doca 1;Zona D;Jante;20.4;0
+2024-03-26;March;3;Noite;OP01;Armazenagem;PLT00470;Doca 2;Zona A;Jante;25.3;0
+2024-03-27;March;3;Manhã;OP08;Transferência;PLT00471;Zona D;Zona A;Motor;7.1;0
+2024-03-27;March;3;Tarde;OP02;Picking;PLT00472;Doca 2;Zona D;Amortecedor;14.1;0
+2024-03-28;March;3;Noite;OP05;Expedição;PLT00473;Doca 1;Zona A;Jante;13.5;0
+2024-03-28;March;3;Noite;OP08;Picking;PLT00474;Zona B;Doca 2;Painel;16.1;0
+2024-03-28;March;3;Noite;OP04;Picking;PLT00475;Doca 2;Zona A;Painel;12.3;0
+2024-03-29;March;3;Manhã;OP03;Receção;PLT00476;Zona C;Doca 1;Painel;32.3;0
+2024-03-29;March;3;Tarde;OP04;Picking;PLT00477;Doca 2;Zona A;Motor;6.2;0
+2024-03-29;March;3;Noite;OP06;Armazenagem;PLT00478;Zona C;Zona B;Caixa de Velocidades;18.9;0
+2024-03-30;March;3;Tarde;OP07;Picking;PLT00479;Zona C;Zona B;Amortecedor;14.1;0
+2024-03-30;March;3;Noite;OP02;Picking;PLT00480;Zona C;Zona A;Jante;12.2;0
+2024-03-30;March;3;Tarde;OP05;Picking;PLT00481;Zona D;Doca 2;Amortecedor;11.1;0
+2024-03-30;March;3;Tarde;OP08;Picking;PLT00482;Doca 1;Zona A;Amortecedor;11.7;0
+2024-03-30;March;3;Manhã;OP07;Picking;PLT00483;Zona B;Zona C;Jante;9.6;0
+2024-03-30;March;3;Tarde;OP01;Expedição;PLT00484;Zona C;Zona B;Painel;20.9;0
+2024-03-30;March;3;Noite;OP06;Receção;PLT00485;Zona B;Doca 1;Painel;29.0;0
+2024-03-31;March;3;Noite;OP05;Armazenagem;PLT00486;Doca 2;Zona B;Amortecedor;24.4;0
+2024-03-31;March;3;Manhã;OP04;Expedição;PLT00487;Zona B;Zona C;Chassis;11.2;0
+2024-03-31;March;3;Noite;OP06;Armazenagem;PLT00488;Zona A;Zona B;Motor;14.5;0
+2024-03-31;March;3;Noite;OP08;Picking;PLT00489;Doca 1;Zona A;Jante;16.8;0
+2024-04-01;April;4;Noite;OP06;Picking;PLT00490;Doca 1;Zona C;Amortecedor;16.1;0
+2024-04-01;April;4;Noite;OP05;Armazenagem;PLT00491;Doca 1;Zona B;Motor;17.3;0
+2024-04-01;April;4;Tarde;OP08;Transferência;PLT00492;Zona A;Doca 2;Painel;13.8;0
+2024-04-01;April;4;Noite;OP03;Picking;PLT00493;Zona A;Doca 2;Amortecedor;9.6;0
+2024-04-02;April;4;Manhã;OP01;Picking;PLT00494;Zona D;Doca 2;Motor;7.3;0
+2024-04-02;April;4;Noite;OP05;Armazenagem;PLT00495;Zona C;Zona B;Painel;17.4;0
+2024-04-02;April;4;Noite;OP06;Armazenagem;PLT00496;Zona D;Doca 1;Chassis;15.7;0
+2024-04-02;April;4;Tarde;OP06;Expedição;PLT00497;Zona C;Doca 1;Chassis;20.1;0
+2024-04-02;April;4;Noite;OP04;Expedição;PLT00498;Doca 2;Zona C;Jante;14.1;0
+2024-04-02;April;4;Tarde;OP07;Armazenagem;PLT00499;Doca 2;Zona B;Amortecedor;21.3;0
+2024-04-03;April;4;Manhã;OP07;Picking;PLT00500;Doca 2;Doca 1;Caixa de Velocidades;14.3;0
+2024-04-03;April;4;Tarde;OP05;Armazenagem;PLT00501;Doca 1;Zona A;Amortecedor;17.6;0
+2024-04-03;April;4;Manhã;OP01;Armazenagem;PLT00502;Zona C;Doca 1;Jante;15.5;0
+2024-04-04;April;4;Tarde;OP06;Armazenagem;PLT00503;Zona C;Doca 2;Caixa de Velocidades;12.5;0
+2024-04-04;April;4;Tarde;OP06;Receção;PLT00504;Zona A;Zona D;Jante;28.7;0
+2024-04-05;April;4;Noite;OP04;Picking;PLT00505;Doca 2;Doca 1;Chassis;14.0;0
+2024-04-06;April;4;Tarde;OP06;Armazenagem;PLT00506;Doca 1;Zona D;Jante;10.5;0
+2024-04-06;April;4;Manhã;OP07;Picking;PLT00507;Zona D;Zona B;Jante;13.6;0
+2024-04-06;April;4;Tarde;OP07;Picking;PLT00508;Doca 1;Zona D;Jante;12.8;0
+2024-04-07;April;4;Manhã;OP03;Armazenagem;PLT00509;Zona C;Zona D;Travão;20.9;0
+2024-04-07;April;4;Tarde;OP07;Armazenagem;PLT00510;Zona D;Zona C;Travão;18.0;0
+2024-04-07;April;4;Tarde;OP07;Armazenagem;PLT00511;Zona A;Zona C;Travão;16.5;0
+2024-04-07;April;4;Tarde;OP02;Armazenagem;PLT00512;Zona D;Zona A;Motor;13.9;0
+2024-04-07;April;4;Tarde;OP01;Receção;PLT00513;Zona D;Doca 2;Jante;31.1;0
+2024-04-07;April;4;Manhã;OP05;Picking;PLT00514;Zona A;Doca 1;Painel;13.2;0
+2024-04-07;April;4;Noite;OP05;Picking;PLT00515;Zona B;Zona C;Caixa de Velocidades;7.2;0
+2024-04-07;April;4;Manhã;OP01;Picking;PLT00516;Zona C;Doca 1;Amortecedor;5.8;0
+2024-04-08;April;4;Noite;OP05;Picking;PLT00517;Zona B;Doca 2;Chassis;10.7;0
+2024-04-08;April;4;Tarde;OP07;Picking;PLT00518;Doca 2;Doca 1;Painel;12.7;0
+2024-04-08;April;4;Tarde;OP04;Expedição;PLT00519;Zona D;Zona C;Painel;26.8;0
+2024-04-08;April;4;Manhã;OP05;Receção;PLT00520;Doca 1;Zona B;Painel;15.6;0
+2024-04-08;April;4;Noite;OP01;Picking;PLT00521;Zona D;Doca 1;Painel;13.0;1
+2024-04-08;April;4;Tarde;OP05;Picking;PLT00522;Zona A;Doca 2;Painel;9.0;0
+2024-04-08;April;4;Noite;OP07;Armazenagem;PLT00523;Zona B;Doca 1;Jante;25.4;0
+2024-04-09;April;4;Tarde;OP02;Picking;PLT00524;Zona B;Doca 2;Jante;13.0;0
+2024-04-09;April;4;Noite;OP05;Armazenagem;PLT00525;Doca 2;Doca 1;Jante;23.4;0
+2024-04-09;April;4;Manhã;OP02;Armazenagem;PLT00526;Zona C;Zona A;Travão;14.6;0
+2024-04-09;April;4;Tarde;OP05;Expedição;PLT00527;Zona D;Zona B;Painel;17.3;1
+2024-04-10;April;4;Manhã;OP01;Armazenagem;PLT00528;Zona A;Zona D;Painel;12.0;0
+2024-04-11;April;4;Tarde;OP01;Armazenagem;PLT00529;Zona B;Zona A;Amortecedor;9.1;0
+2024-04-11;April;4;Tarde;OP05;Expedição;PLT00530;Zona D;Zona C;Amortecedor;24.8;0
+2024-04-11;April;4;Manhã;OP06;Receção;PLT00531;Zona B;Zona A;Painel;28.7;0
+2024-04-11;April;4;Manhã;OP08;Armazenagem;PLT00532;Zona C;Doca 1;Jante;21.6;1
+2024-04-11;April;4;Noite;OP04;Armazenagem;PLT00533;Zona D;Zona B;Travão;25.9;0
+2024-04-11;April;4;Manhã;OP08;Expedição;PLT00534;Zona A;Doca 2;Travão;19.7;0
+2024-04-11;April;4;Tarde;OP07;Picking;PLT00535;Zona C;Zona D;Chassis;12.4;0
+2024-04-12;April;4;Manhã;OP02;Armazenagem;PLT00536;Doca 2;Zona C;Chassis;20.9;0
+2024-04-12;April;4;Manhã;OP04;Transferência;PLT00537;Zona B;Doca 1;Painel;16.3;1
+2024-04-12;April;4;Tarde;OP02;Armazenagem;PLT00538;Zona B;Zona A;Motor;11.7;0
+2024-04-12;April;4;Noite;OP08;Picking;PLT00539;Zona B;Zona D;Jante;11.5;0
+2024-04-12;April;4;Manhã;OP08;Receção;PLT00540;Doca 1;Zona C;Jante;15.2;0
+2024-04-14;April;4;Manhã;OP06;Picking;PLT00541;Doca 2;Doca 1;Jante;14.0;0
+2024-04-14;April;4;Tarde;OP04;Armazenagem;PLT00542;Doca 1;Zona C;Jante;16.4;0
+2024-04-14;April;4;Noite;OP04;Receção;PLT00543;Zona D;Zona C;Travão;20.6;0
+2024-04-14;April;4;Manhã;OP08;Expedição;PLT00544;Doca 1;Zona C;Caixa de Velocidades;21.6;0
+2024-04-15;April;4;Manhã;OP03;Picking;PLT00545;Zona C;Doca 1;Painel;11.0;0
+2024-04-15;April;4;Noite;OP03;Receção;PLT00546;Zona B;Doca 1;Painel;23.6;0
+2024-04-16;April;4;Noite;OP06;Picking;PLT00547;Doca 2;Doca 1;Amortecedor;7.9;0
+2024-04-16;April;4;Manhã;OP06;Expedição;PLT00548;Zona B;Zona D;Travão;21.6;0
+2024-04-17;April;4;Noite;OP07;Armazenagem;PLT00549;Doca 2;Zona D;Jante;18.3;0
+2024-04-17;April;4;Noite;OP05;Armazenagem;PLT00550;Doca 2;Zona C;Motor;22.3;0
+2024-04-17;April;4;Noite;OP02;Receção;PLT00551;Zona B;Zona C;Jante;27.5;1
+2024-04-17;April;4;Manhã;OP08;Armazenagem;PLT00552;Zona A;Doca 2;Travão;19.6;0
+2024-04-18;April;4;Noite;OP08;Picking;PLT00553;Doca 2;Doca 1;Painel;12.5;1
+2024-04-18;April;4;Manhã;OP02;Receção;PLT00554;Zona B;Doca 1;Jante;23.7;0
+2024-04-18;April;4;Noite;OP01;Armazenagem;PLT00555;Doca 2;Zona D;Jante;24.0;0
+2024-04-18;April;4;Noite;OP01;Expedição;PLT00556;Zona C;Doca 2;Motor;20.6;0
+2024-04-18;April;4;Tarde;OP02;Transferência;PLT00557;Doca 1;Zona A;Motor;8.5;0
+2024-04-18;April;4;Noite;OP07;Armazenagem;PLT00558;Doca 1;Zona B;Caixa de Velocidades;10.5;0
+2024-04-18;April;4;Manhã;OP07;Expedição;PLT00559;Doca 2;Doca 1;Painel;23.0;0
+2024-04-18;April;4;Noite;OP07;Expedição;PLT00560;Zona B;Zona C;Caixa de Velocidades;24.9;0
+2024-04-18;April;4;Tarde;OP03;Picking;PLT00561;Doca 1;Zona D;Painel;11.8;0
+2024-04-19;April;4;Noite;OP06;Expedição;PLT00562;Zona D;Doca 1;Jante;16.8;0
+2024-04-19;April;4;Noite;OP04;Picking;PLT00563;Zona B;Doca 1;Jante;8.2;0
+2024-04-19;April;4;Noite;OP05;Armazenagem;PLT00564;Zona D;Doca 1;Amortecedor;10.3;1
+2024-04-19;April;4;Manhã;OP05;Picking;PLT00565;Doca 1;Zona B;Painel;8.7;1
+2024-04-19;April;4;Manhã;OP04;Expedição;PLT00566;Zona A;Zona D;Caixa de Velocidades;20.2;0
+2024-04-19;April;4;Noite;OP03;Receção;PLT00567;Zona D;Zona C;Chassis;24.4;0
+2024-04-20;April;4;Tarde;OP04;Armazenagem;PLT00568;Zona C;Zona A;Caixa de Velocidades;14.2;0
+2024-04-20;April;4;Manhã;OP02;Expedição;PLT00569;Zona D;Zona B;Amortecedor;25.4;0
+2024-04-20;April;4;Noite;OP02;Picking;PLT00570;Zona C;Zona A;Travão;10.4;0
+2024-04-20;April;4;Tarde;OP02;Expedição;PLT00571;Zona C;Zona D;Jante;19.0;0
+2024-04-20;April;4;Manhã;OP04;Expedição;PLT00572;Doca 1;Zona A;Travão;23.4;0
+2024-04-20;April;4;Tarde;OP01;Armazenagem;PLT00573;Zona A;Zona D;Caixa de Velocidades;13.6;0
+2024-04-20;April;4;Tarde;OP04;Armazenagem;PLT00574;Doca 2;Zona D;Amortecedor;16.6;0
+2024-04-21;April;4;Noite;OP02;Armazenagem;PLT00575;Zona C;Doca 1;Chassis;23.7;0
+2024-04-21;April;4;Manhã;OP08;Picking;PLT00576;Zona A;Doca 2;Amortecedor;14.0;0
+2024-04-21;April;4;Tarde;OP07;Expedição;PLT00577;Zona B;Zona C;Amortecedor;12.9;0
+2024-04-21;April;4;Tarde;OP07;Picking;PLT00578;Zona B;Doca 2;Caixa de Velocidades;13.8;0
+2024-04-22;April;4;Noite;OP04;Armazenagem;PLT00579;Zona C;Doca 1;Painel;17.9;0
+2024-04-22;April;4;Noite;OP02;Receção;PLT00580;Zona D;Doca 1;Painel;21.3;0
+2024-04-22;April;4;Tarde;OP06;Picking;PLT00581;Zona A;Zona D;Chassis;9.6;0
+2024-04-22;April;4;Noite;OP08;Picking;PLT00582;Zona D;Zona A;Jante;17.1;0
+2024-04-22;April;4;Noite;OP06;Armazenagem;PLT00583;Doca 2;Zona A;Motor;17.9;0
+2024-04-22;April;4;Manhã;OP03;Expedição;PLT00584;Zona C;Zona A;Painel;15.9;0
+2024-04-22;April;4;Manhã;OP05;Picking;PLT00585;Zona A;Zona D;Chassis;11.2;0
+2024-04-22;April;4;Manhã;OP04;Picking;PLT00586;Zona C;Doca 2;Amortecedor;7.7;0
+2024-04-22;April;4;Manhã;OP01;Armazenagem;PLT00587;Doca 2;Doca 1;Motor;9.4;0
+2024-04-23;April;4;Manhã;OP05;Armazenagem;PLT00588;Doca 2;Doca 1;Painel;10.1;0
+2024-04-23;April;4;Noite;OP01;Receção;PLT00589;Doca 2;Zona C;Travão;18.2;0
+2024-04-23;April;4;Noite;OP06;Expedição;PLT00590;Zona A;Zona D;Jante;15.6;0
+2024-04-23;April;4;Tarde;OP04;Transferência;PLT00591;Doca 1;Zona A;Painel;8.5;0
+2024-04-23;April;4;Noite;OP02;Armazenagem;PLT00592;Doca 1;Zona D;Caixa de Velocidades;20.2;0
+2024-04-23;April;4;Manhã;OP01;Armazenagem;PLT00593;Doca 1;Zona C;Painel;10.8;0
+2024-04-24;April;4;Noite;OP03;Receção;PLT00594;Doca 2;Zona C;Painel;23.3;0
+2024-04-24;April;4;Manhã;OP05;Expedição;PLT00595;Doca 2;Zona C;Amortecedor;25.3;0
+2024-04-24;April;4;Manhã;OP05;Armazenagem;PLT00596;Zona C;Doca 1;Travão;14.7;0
+2024-04-24;April;4;Noite;OP07;Picking;PLT00597;Doca 2;Doca 1;Jante;13.8;0
+2024-04-24;April;4;Manhã;OP07;Armazenagem;PLT00598;Zona B;Doca 1;Painel;10.7;0
+2024-04-25;April;4;Tarde;OP08;Picking;PLT00599;Zona B;Zona C;Caixa de Velocidades;7.3;0
+2024-04-25;April;4;Manhã;OP03;Armazenagem;PLT00600;Doca 2;Doca 1;Chassis;8.9;0
+2024-04-25;April;4;Manhã;OP03;Armazenagem;PLT00601;Doca 1;Doca 2;Travão;10.6;0
+2024-04-25;April;4;Tarde;OP03;Expedição;PLT00602;Zona C;Doca 1;Amortecedor;15.1;0
+2024-04-25;April;4;Noite;OP05;Armazenagem;PLT00603;Zona B;Zona A;Chassis;12.9;0
+2024-04-25;April;4;Noite;OP05;Picking;PLT00604;Doca 1;Zona B;Caixa de Velocidades;7.7;0
+2024-04-25;April;4;Noite;OP01;Armazenagem;PLT00605;Doca 2;Zona D;Chassis;12.0;0
+2024-04-25;April;4;Noite;OP08;Expedição;PLT00606;Zona C;Zona B;Jante;21.7;0
+2024-04-26;April;4;Tarde;OP03;Armazenagem;PLT00607;Zona B;Zona A;Amortecedor;11.1;0
+2024-04-26;April;4;Manhã;OP05;Transferência;PLT00608;Zona B;Zona C;Jante;11.0;0
+2024-04-26;April;4;Manhã;OP08;Expedição;PLT00609;Zona D;Zona C;Jante;18.8;0
+2024-04-26;April;4;Manhã;OP07;Picking;PLT00610;Zona A;Doca 2;Travão;11.7;0
+2024-04-26;April;4;Noite;OP06;Armazenagem;PLT00611;Doca 2;Doca 1;Caixa de Velocidades;10.7;0
+2024-04-27;April;4;Noite;OP01;Picking;PLT00612;Zona D;Doca 1;Jante;15.2;0
+2024-04-27;April;4;Manhã;OP07;Transferência;PLT00613;Zona A;Doca 2;Amortecedor;13.9;0
+2024-04-27;April;4;Noite;OP01;Armazenagem;PLT00614;Zona D;Doca 1;Painel;11.4;0
+2024-04-27;April;4;Tarde;OP08;Armazenagem;PLT00615;Zona C;Doca 2;Motor;19.9;0
+2024-04-27;April;4;Manhã;OP08;Expedição;PLT00616;Zona D;Zona A;Travão;25.7;0
+2024-04-27;April;4;Manhã;OP03;Armazenagem;PLT00617;Zona C;Doca 1;Motor;9.2;0
+2024-04-28;April;4;Noite;OP04;Expedição;PLT00618;Zona A;Zona D;Painel;18.1;0
+2024-04-28;April;4;Noite;OP03;Expedição;PLT00619;Zona A;Zona B;Motor;28.6;0
+2024-04-28;April;4;Noite;OP06;Receção;PLT00620;Doca 2;Zona D;Travão;32.9;0
+2024-04-28;April;4;Noite;OP03;Armazenagem;PLT00621;Zona D;Zona A;Jante;13.0;0
+2024-04-29;April;4;Tarde;OP03;Armazenagem;PLT00622;Zona B;Zona C;Jante;11.2;0
+2024-04-29;April;4;Tarde;OP05;Armazenagem;PLT00623;Zona D;Zona C;Travão;13.3;0
+2024-04-29;April;4;Manhã;OP04;Receção;PLT00624;Zona C;Zona A;Amortecedor;22.2;0
+2024-04-29;April;4;Tarde;OP01;Picking;PLT00625;Zona D;Zona B;Chassis;11.0;0
+2024-04-29;April;4;Tarde;OP08;Picking;PLT00626;Zona A;Doca 2;Caixa de Velocidades;8.8;1
+2024-04-29;April;4;Noite;OP05;Picking;PLT00627;Doca 1;Zona B;Motor;11.6;0
+2024-04-29;April;4;Manhã;OP06;Receção;PLT00628;Zona A;Doca 2;Jante;27.4;0
+2024-04-30;April;4;Tarde;OP02;Receção;PLT00629;Zona D;Zona B;Chassis;13.3;0
+2024-04-30;April;4;Noite;OP03;Transferência;PLT00630;Doca 2;Doca 1;Painel;11.7;0
+2024-04-30;April;4;Manhã;OP05;Armazenagem;PLT00631;Zona D;Zona A;Jante;17.8;0
+2024-04-30;April;4;Noite;OP02;Armazenagem;PLT00632;Zona B;Zona A;Travão;24.3;0
+2024-04-30;April;4;Tarde;OP07;Picking;PLT00633;Doca 2;Zona B;Caixa de Velocidades;10.1;0
+2024-04-30;April;4;Noite;OP02;Picking;PLT00634;Doca 2;Doca 1;Jante;12.3;0
+2024-04-30;April;4;Tarde;OP07;Picking;PLT00635;Zona C;Zona D;Caixa de Velocidades;6.5;0
+2024-04-30;April;4;Noite;OP06;Transferência;PLT00636;Doca 1;Doca 2;Amortecedor;14.3;0
+2024-05-01;May;5;Noite;OP08;Picking;PLT00637;Zona B;Doca 2;Chassis;12.3;0
+2024-05-01;May;5;Manhã;OP01;Receção;PLT00638;Zona D;Zona A;Travão;17.4;0
+2024-05-01;May;5;Noite;OP07;Picking;PLT00639;Zona C;Zona D;Caixa de Velocidades;9.6;0
+2024-05-01;May;5;Manhã;OP01;Picking;PLT00640;Doca 2;Zona C;Painel;8.9;0
+2024-05-01;May;5;Tarde;OP05;Picking;PLT00641;Zona C;Zona A;Motor;5.8;0
+2024-05-01;May;5;Tarde;OP07;Expedição;PLT00642;Doca 1;Zona A;Jante;15.8;0
+2024-05-02;May;5;Tarde;OP06;Transferência;PLT00643;Zona D;Doca 1;Jante;9.3;1
+2024-05-02;May;5;Manhã;OP08;Armazenagem;PLT00644;Zona D;Doca 2;Painel;12.7;0
+2024-05-02;May;5;Tarde;OP01;Expedição;PLT00645;Zona C;Doca 2;Travão;12.5;0
+2024-05-02;May;5;Noite;OP01;Armazenagem;PLT00646;Doca 2;Zona C;Jante;24.2;0
+2024-05-02;May;5;Tarde;OP02;Transferência;PLT00647;Zona C;Zona A;Painel;13.5;0
+2024-05-02;May;5;Noite;OP03;Picking;PLT00648;Zona D;Zona B;Caixa de Velocidades;13.9;0
+2024-05-02;May;5;Tarde;OP06;Expedição;PLT00649;Zona C;Doca 1;Motor;23.5;0
+2024-05-02;May;5;Manhã;OP06;Picking;PLT00650;Zona C;Zona B;Caixa de Velocidades;10.0;0
+2024-05-03;May;5;Manhã;OP06;Expedição;PLT00651;Zona B;Zona A;Amortecedor;11.9;0
+2024-05-03;May;5;Tarde;OP03;Armazenagem;PLT00652;Zona D;Doca 2;Painel;15.5;0
+2024-05-03;May;5;Manhã;OP02;Expedição;PLT00653;Doca 1;Zona B;Chassis;20.2;0
+2024-05-03;May;5;Tarde;OP07;Expedição;PLT00654;Doca 1;Zona A;Motor;22.8;0
+2024-05-04;May;5;Manhã;OP02;Armazenagem;PLT00655;Zona A;Zona B;Caixa de Velocidades;14.1;0
+2024-05-04;May;5;Noite;OP05;Receção;PLT00656;Zona C;Zona B;Painel;18.2;0
+2024-05-04;May;5;Tarde;OP05;Picking;PLT00657;Zona D;Zona A;Painel;8.1;0
+2024-05-04;May;5;Tarde;OP02;Receção;PLT00658;Doca 1;Doca 2;Caixa de Velocidades;19.8;0
+2024-05-04;May;5;Noite;OP06;Picking;PLT00659;Zona C;Zona B;Travão;13.5;0
+2024-05-04;May;5;Noite;OP04;Armazenagem;PLT00660;Zona C;Doca 2;Painel;19.1;0
+2024-05-04;May;5;Manhã;OP03;Receção;PLT00661;Doca 2;Zona A;Motor;19.7;0
+2024-05-04;May;5;Manhã;OP07;Armazenagem;PLT00662;Doca 2;Doca 1;Caixa de Velocidades;21.4;0
+2024-05-05;May;5;Noite;OP08;Picking;PLT00663;Zona C;Zona D;Jante;13.1;0
+2024-05-05;May;5;Noite;OP02;Transferência;PLT00664;Zona D;Doca 2;Chassis;11.5;0
+2024-05-05;May;5;Noite;OP08;Receção;PLT00665;Zona C;Doca 1;Amortecedor;17.5;0
+2024-05-05;May;5;Manhã;OP03;Expedição;PLT00666;Doca 1;Zona C;Painel;13.0;0
+2024-05-05;May;5;Noite;OP06;Expedição;PLT00667;Zona C;Doca 1;Amortecedor;17.5;1
+2024-05-05;May;5;Tarde;OP02;Armazenagem;PLT00668;Zona D;Zona B;Painel;10.5;0
+2024-05-06;May;5;Noite;OP03;Picking;PLT00669;Zona D;Zona A;Painel;8.7;0
+2024-05-06;May;5;Manhã;OP05;Picking;PLT00670;Zona D;Doca 2;Amortecedor;8.1;0
+2024-05-06;May;5;Manhã;OP03;Transferência;PLT00671;Zona D;Zona A;Painel;8.9;0
+2024-05-06;May;5;Noite;OP07;Expedição;PLT00672;Zona D;Doca 2;Jante;30.4;0
+2024-05-06;May;5;Noite;OP04;Armazenagem;PLT00673;Doca 2;Zona A;Travão;11.4;0
+2024-05-06;May;5;Noite;OP08;Receção;PLT00674;Doca 1;Zona D;Painel;27.6;0
+2024-05-07;May;5;Tarde;OP03;Armazenagem;PLT00675;Zona D;Zona A;Caixa de Velocidades;13.8;0
+2024-05-07;May;5;Noite;OP07;Armazenagem;PLT00676;Doca 2;Zona A;Motor;25.6;0
+2024-05-07;May;5;Manhã;OP01;Expedição;PLT00677;Doca 2;Zona B;Amortecedor;12.3;0
+2024-05-07;May;5;Tarde;OP08;Armazenagem;PLT00678;Doca 2;Zona C;Painel;13.7;0
+2024-05-07;May;5;Noite;OP05;Transferência;PLT00679;Zona D;Zona C;Motor;21.2;0
+2024-05-07;May;5;Noite;OP07;Expedição;PLT00680;Zona C;Zona A;Painel;29.7;0
+2024-05-08;May;5;Manhã;OP01;Expedição;PLT00681;Zona C;Zona A;Jante;24.0;0
+2024-05-08;May;5;Manhã;OP04;Picking;PLT00682;Doca 1;Zona D;Travão;7.9;0
+2024-05-08;May;5;Tarde;OP07;Armazenagem;PLT00683;Doca 1;Zona B;Travão;10.7;0
+2024-05-08;May;5;Manhã;OP04;Picking;PLT00684;Zona C;Doca 1;Chassis;11.5;0
+2024-05-08;May;5;Noite;OP03;Receção;PLT00685;Zona A;Zona B;Chassis;37.2;0
+2024-05-08;May;5;Tarde;OP07;Transferência;PLT00686;Zona B;Zona A;Chassis;13.1;0
+2024-05-08;May;5;Tarde;OP08;Expedição;PLT00687;Doca 2;Doca 1;Amortecedor;19.9;0
+2024-05-08;May;5;Tarde;OP07;Picking;PLT00688;Zona D;Doca 1;Painel;8.1;0
+2024-05-09;May;5;Tarde;OP01;Picking;PLT00689;Doca 2;Zona B;Travão;12.4;0
+2024-05-09;May;5;Tarde;OP06;Receção;PLT00690;Zona A;Doca 2;Amortecedor;16.3;0
+2024-05-09;May;5;Manhã;OP08;Transferência;PLT00691;Zona A;Zona C;Travão;10.6;0
+2024-05-09;May;5;Tarde;OP08;Picking;PLT00692;Doca 1;Doca 2;Motor;9.3;0
+2024-05-10;May;5;Noite;OP02;Picking;PLT00693;Doca 1;Doca 2;Painel;12.1;0
+2024-05-10;May;5;Tarde;OP01;Picking;PLT00694;Doca 1;Zona D;Caixa de Velocidades;7.7;0
+2024-05-10;May;5;Tarde;OP06;Transferência;PLT00695;Zona C;Zona D;Chassis;8.3;1
+2024-05-10;May;5;Noite;OP05;Expedição;PLT00696;Doca 1;Zona C;Motor;24.7;0
+2024-05-10;May;5;Noite;OP03;Picking;PLT00697;Doca 2;Zona C;Jante;9.8;0
+2024-05-11;May;5;Manhã;OP05;Picking;PLT00698;Zona B;Doca 2;Motor;10.7;0
+2024-05-11;May;5;Tarde;OP05;Receção;PLT00699;Zona C;Zona D;Jante;15.7;0
+2024-05-11;May;5;Noite;OP02;Picking;PLT00700;Doca 1;Zona B;Travão;11.8;0
+2024-05-11;May;5;Manhã;OP05;Expedição;PLT00701;Zona B;Doca 1;Chassis;19.3;0
+2024-05-12;May;5;Manhã;OP06;Transferência;PLT00702;Zona B;Doca 2;Jante;7.6;0
+2024-05-12;May;5;Tarde;OP07;Expedição;PLT00703;Zona B;Doca 1;Travão;16.1;0
+2024-05-13;May;5;Manhã;OP06;Receção;PLT00704;Zona C;Zona A;Motor;15.3;0
+2024-05-13;May;5;Tarde;OP08;Armazenagem;PLT00705;Doca 2;Doca 1;Chassis;9.2;0
+2024-05-13;May;5;Noite;OP07;Picking;PLT00706;Zona B;Doca 2;Jante;17.2;0
+2024-05-14;May;5;Tarde;OP08;Armazenagem;PLT00707;Zona C;Doca 2;Travão;12.7;0
+2024-05-14;May;5;Manhã;OP06;Transferência;PLT00708;Zona D;Doca 2;Travão;15.9;0
+2024-05-14;May;5;Tarde;OP05;Armazenagem;PLT00709;Zona A;Zona D;Travão;11.8;0
+2024-05-14;May;5;Tarde;OP04;Expedição;PLT00710;Doca 1;Zona B;Caixa de Velocidades;21.7;0
+2024-05-15;May;5;Noite;OP03;Armazenagem;PLT00711;Zona A;Zona B;Jante;22.1;1
+2024-05-15;May;5;Tarde;OP02;Picking;PLT00712;Doca 2;Zona D;Painel;10.8;0
+2024-05-15;May;5;Tarde;OP05;Armazenagem;PLT00713;Zona A;Doca 2;Motor;14.6;0
+2024-05-15;May;5;Noite;OP04;Transferência;PLT00714;Doca 2;Zona A;Travão;13.8;0
+2024-05-15;May;5;Manhã;OP03;Armazenagem;PLT00715;Doca 2;Doca 1;Jante;13.0;0
+2024-05-15;May;5;Manhã;OP03;Armazenagem;PLT00716;Zona D;Zona A;Travão;20.7;0
+2024-05-15;May;5;Tarde;OP07;Picking;PLT00717;Doca 2;Zona C;Painel;12.9;0
+2024-05-15;May;5;Manhã;OP05;Expedição;PLT00718;Zona D;Doca 1;Painel;26.4;0
+2024-05-15;May;5;Tarde;OP05;Armazenagem;PLT00719;Zona A;Doca 1;Chassis;10.0;0
+2024-05-15;May;5;Manhã;OP08;Receção;PLT00720;Doca 1;Zona D;Chassis;27.1;0
+2024-05-15;May;5;Manhã;OP08;Expedição;PLT00721;Zona A;Zona B;Motor;26.0;0
+2024-05-15;May;5;Noite;OP05;Expedição;PLT00722;Zona A;Doca 1;Chassis;16.2;0
+2024-05-15;May;5;Manhã;OP01;Picking;PLT00723;Zona C;Zona B;Travão;6.2;0
+2024-05-15;May;5;Tarde;OP01;Picking;PLT00724;Zona D;Doca 1;Amortecedor;12.1;0
+2024-05-16;May;5;Noite;OP02;Picking;PLT00725;Zona A;Doca 1;Travão;12.8;0
+2024-05-16;May;5;Tarde;OP02;Picking;PLT00726;Zona C;Zona D;Travão;13.0;0
+2024-05-16;May;5;Manhã;OP02;Armazenagem;PLT00727;Zona C;Zona A;Jante;10.2;0
+2024-05-16;May;5;Tarde;OP04;Armazenagem;PLT00728;Zona A;Doca 1;Travão;18.9;0
+2024-05-16;May;5;Noite;OP07;Expedição;PLT00729;Doca 2;Zona C;Amortecedor;16.6;0
+2024-05-16;May;5;Noite;OP08;Expedição;PLT00730;Zona B;Zona A;Chassis;15.8;1
+2024-05-16;May;5;Noite;OP04;Picking;PLT00731;Zona A;Doca 2;Travão;8.5;0
+2024-05-17;May;5;Noite;OP08;Transferência;PLT00732;Zona A;Zona B;Painel;19.2;1
+2024-05-17;May;5;Noite;OP01;Picking;PLT00733;Zona B;Doca 2;Amortecedor;13.7;0
+2024-05-17;May;5;Noite;OP03;Expedição;PLT00734;Zona B;Zona A;Motor;23.0;0
+2024-05-18;May;5;Tarde;OP01;Picking;PLT00735;Doca 1;Zona A;Chassis;8.8;0
+2024-05-18;May;5;Manhã;OP01;Armazenagem;PLT00736;Zona A;Zona D;Jante;20.0;0
+2024-05-18;May;5;Tarde;OP03;Expedição;PLT00737;Zona A;Zona B;Motor;17.0;0
+2024-05-19;May;5;Noite;OP04;Receção;PLT00738;Zona B;Doca 1;Painel;34.5;0
+2024-05-19;May;5;Noite;OP07;Armazenagem;PLT00739;Doca 2;Doca 1;Caixa de Velocidades;17.0;0
+2024-05-19;May;5;Manhã;OP01;Picking;PLT00740;Zona C;Zona A;Motor;8.9;0
+2024-05-19;May;5;Tarde;OP03;Picking;PLT00741;Doca 1;Zona B;Amortecedor;9.7;0
+2024-05-19;May;5;Noite;OP01;Receção;PLT00742;Doca 2;Doca 1;Amortecedor;22.3;0
+2024-05-19;May;5;Manhã;OP08;Receção;PLT00743;Zona A;Zona C;Motor;27.4;0
+2024-05-19;May;5;Noite;OP05;Picking;PLT00744;Zona D;Zona B;Chassis;12.0;0
+2024-05-19;May;5;Tarde;OP08;Picking;PLT00745;Zona B;Doca 2;Travão;7.6;1
+2024-05-19;May;5;Manhã;OP08;Picking;PLT00746;Zona A;Zona D;Painel;13.5;0
+2024-05-19;May;5;Noite;OP04;Armazenagem;PLT00747;Doca 1;Zona A;Caixa de Velocidades;16.2;0
+2024-05-20;May;5;Noite;OP04;Picking;PLT00748;Doca 2;Zona B;Painel;12.5;1
+2024-05-20;May;5;Manhã;OP03;Picking;PLT00749;Zona D;Doca 1;Chassis;13.6;0
+2024-05-20;May;5;Manhã;OP01;Picking;PLT00750;Zona C;Zona B;Amortecedor;11.1;0
+2024-05-20;May;5;Noite;OP08;Receção;PLT00751;Doca 2;Zona A;Caixa de Velocidades;17.9;0
+2024-05-20;May;5;Manhã;OP08;Picking;PLT00752;Zona A;Zona C;Travão;13.9;0
+2024-05-20;May;5;Noite;OP06;Picking;PLT00753;Doca 2;Zona C;Chassis;13.3;0
+2024-05-21;May;5;Tarde;OP04;Receção;PLT00754;Doca 2;Zona D;Jante;19.2;0
+2024-05-21;May;5;Manhã;OP02;Picking;PLT00755;Zona D;Zona A;Amortecedor;6.8;0
+2024-05-21;May;5;Noite;OP08;Armazenagem;PLT00756;Zona C;Zona B;Amortecedor;22.7;0
+2024-05-21;May;5;Noite;OP06;Transferência;PLT00757;Zona B;Zona D;Chassis;16.6;1
+2024-05-21;May;5;Noite;OP01;Armazenagem;PLT00758;Zona A;Doca 1;Amortecedor;18.5;0
+2024-05-21;May;5;Tarde;OP04;Expedição;PLT00759;Doca 1;Zona B;Jante;25.2;0
+2024-05-21;May;5;Noite;OP03;Picking;PLT00760;Doca 1;Zona B;Motor;15.0;0
+2024-05-22;May;5;Noite;OP08;Expedição;PLT00761;Zona B;Doca 2;Amortecedor;15.6;0
+2024-05-22;May;5;Tarde;OP01;Expedição;PLT00762;Doca 2;Zona B;Chassis;15.6;0
+2024-05-22;May;5;Noite;OP04;Expedição;PLT00763;Doca 1;Zona B;Caixa de Velocidades;17.5;0
+2024-05-22;May;5;Tarde;OP01;Receção;PLT00764;Zona D;Doca 2;Motor;27.3;0
+2024-05-22;May;5;Tarde;OP08;Expedição;PLT00765;Doca 2;Zona A;Amortecedor;11.1;0
+2024-05-22;May;5;Manhã;OP01;Picking;PLT00766;Zona D;Zona B;Chassis;10.6;0
+2024-05-22;May;5;Manhã;OP02;Receção;PLT00767;Doca 2;Zona C;Chassis;27.7;0
+2024-05-22;May;5;Noite;OP01;Transferência;PLT00768;Zona D;Zona B;Jante;20.0;0
+2024-05-22;May;5;Manhã;OP06;Picking;PLT00769;Doca 2;Zona A;Jante;8.6;0
+2024-05-22;May;5;Tarde;OP06;Picking;PLT00770;Zona C;Doca 1;Jante;12.8;0
+2024-05-22;May;5;Noite;OP04;Expedição;PLT00771;Zona A;Doca 2;Painel;14.8;0
+2024-05-23;May;5;Manhã;OP06;Expedição;PLT00772;Zona A;Doca 1;Painel;24.5;0
+2024-05-23;May;5;Manhã;OP06;Armazenagem;PLT00773;Doca 2;Doca 1;Travão;10.1;0
+2024-05-24;May;5;Noite;OP04;Receção;PLT00774;Zona C;Zona B;Caixa de Velocidades;24.6;0
+2024-05-24;May;5;Tarde;OP04;Expedição;PLT00775;Zona B;Zona D;Painel;23.7;0
+2024-05-24;May;5;Noite;OP07;Armazenagem;PLT00776;Zona A;Zona D;Painel;12.5;0
+2024-05-24;May;5;Noite;OP02;Picking;PLT00777;Doca 1;Doca 2;Painel;9.1;0
+2024-05-24;May;5;Tarde;OP02;Armazenagem;PLT00778;Zona D;Zona A;Motor;17.9;0
+2024-05-24;May;5;Manhã;OP05;Transferência;PLT00779;Zona A;Zona B;Chassis;14.9;0
+2024-05-25;May;5;Noite;OP03;Picking;PLT00780;Zona B;Doca 2;Travão;13.5;1
+2024-05-25;May;5;Tarde;OP03;Picking;PLT00781;Zona D;Doca 1;Travão;11.7;0
+2024-05-25;May;5;Tarde;OP04;Receção;PLT00782;Zona B;Doca 2;Travão;23.3;0
+2024-05-25;May;5;Noite;OP06;Picking;PLT00783;Zona C;Doca 1;Caixa de Velocidades;9.4;0
+2024-05-25;May;5;Noite;OP08;Picking;PLT00784;Doca 1;Zona B;Jante;10.4;0
+2024-05-25;May;5;Tarde;OP04;Picking;PLT00785;Zona C;Zona A;Chassis;7.2;0
+2024-05-25;May;5;Tarde;OP03;Picking;PLT00786;Zona B;Doca 2;Painel;13.6;0
+2024-05-26;May;5;Manhã;OP03;Armazenagem;PLT00787;Zona A;Zona B;Painel;16.1;0
+2024-05-26;May;5;Tarde;OP05;Armazenagem;PLT00788;Zona B;Doca 2;Travão;13.7;1
+2024-05-26;May;5;Tarde;OP06;Receção;PLT00789;Zona D;Doca 2;Chassis;21.7;0
+2024-05-26;May;5;Manhã;OP01;Picking;PLT00790;Zona D;Zona B;Amortecedor;13.9;0
+2024-05-26;May;5;Manhã;OP01;Transferência;PLT00791;Doca 1;Doca 2;Painel;8.7;0
+2024-05-26;May;5;Tarde;OP08;Expedição;PLT00792;Doca 1;Zona B;Jante;20.2;0
+2024-05-27;May;5;Tarde;OP06;Picking;PLT00793;Doca 2;Zona D;Motor;10.1;0
+2024-05-27;May;5;Noite;OP02;Armazenagem;PLT00794;Zona D;Doca 2;Jante;19.8;0
+2024-05-27;May;5;Tarde;OP02;Armazenagem;PLT00795;Doca 1;Zona B;Caixa de Velocidades;8.6;0
+2024-05-27;May;5;Tarde;OP04;Receção;PLT00796;Doca 1;Zona D;Travão;29.9;0
+2024-05-27;May;5;Manhã;OP07;Armazenagem;PLT00797;Zona C;Doca 2;Caixa de Velocidades;20.7;0
+2024-05-27;May;5;Manhã;OP06;Armazenagem;PLT00798;Doca 2;Zona D;Painel;15.9;0
+2024-05-27;May;5;Manhã;OP05;Armazenagem;PLT00799;Zona C;Doca 1;Jante;17.6;0
+2024-05-28;May;5;Manhã;OP08;Expedição;PLT00800;Zona D;Doca 1;Painel;25.7;0
+2024-05-28;May;5;Noite;OP07;Expedição;PLT00801;Zona D;Zona B;Jante;26.6;0
+2024-05-28;May;5;Manhã;OP03;Armazenagem;PLT00802;Zona D;Doca 2;Painel;10.4;0
+2024-05-29;May;5;Noite;OP07;Receção;PLT00803;Zona D;Zona C;Amortecedor;28.8;0
+2024-05-29;May;5;Tarde;OP03;Armazenagem;PLT00804;Zona D;Zona C;Caixa de Velocidades;16.4;0
+2024-05-29;May;5;Tarde;OP05;Picking;PLT00805;Doca 2;Zona D;Chassis;9.3;1
+2024-05-30;May;5;Manhã;OP03;Armazenagem;PLT00806;Doca 2;Zona D;Motor;18.1;0
+2024-05-30;May;5;Tarde;OP07;Armazenagem;PLT00807;Doca 2;Zona B;Motor;20.7;0
+2024-05-30;May;5;Tarde;OP08;Transferência;PLT00808;Zona A;Doca 2;Travão;17.2;0
+2024-05-30;May;5;Tarde;OP07;Expedição;PLT00809;Doca 2;Zona D;Travão;17.9;0
+2024-05-30;May;5;Tarde;OP01;Expedição;PLT00810;Zona B;Doca 2;Motor;12.4;0
+2024-05-31;May;5;Tarde;OP03;Armazenagem;PLT00811;Zona A;Zona D;Painel;21.4;0
+2024-05-31;May;5;Tarde;OP01;Armazenagem;PLT00812;Doca 1;Zona A;Caixa de Velocidades;19.5;0
+2024-05-31;May;5;Noite;OP03;Expedição;PLT00813;Doca 1;Zona B;Caixa de Velocidades;15.1;0
+2024-05-31;May;5;Tarde;OP05;Armazenagem;PLT00814;Doca 2;Zona C;Motor;20.6;0
+2024-05-31;May;5;Tarde;OP03;Receção;PLT00815;Doca 1;Zona C;Painel;29.8;0
+2024-05-31;May;5;Tarde;OP06;Transferência;PLT00816;Zona B;Zona A;Chassis;12.7;0
+2024-05-31;May;5;Manhã;OP04;Expedição;PLT00817;Doca 1;Doca 2;Travão;20.3;0
+2024-05-31;May;5;Noite;OP02;Picking;PLT00818;Zona A;Zona B;Jante;10.9;0
+2024-06-01;June;6;Manhã;OP08;Armazenagem;PLT00819;Doca 2;Zona C;Chassis;9.1;0
+2024-06-01;June;6;Noite;OP06;Armazenagem;PLT00820;Zona C;Zona A;Travão;15.4;0
+2024-06-01;June;6;Manhã;OP03;Expedição;PLT00821;Zona B;Zona C;Painel;23.7;0
+2024-06-01;June;6;Manhã;OP02;Picking;PLT00822;Zona A;Zona B;Motor;5.6;0
+2024-06-02;June;6;Tarde;OP01;Armazenagem;PLT00823;Zona A;Doca 2;Caixa de Velocidades;12.8;0
+2024-06-02;June;6;Manhã;OP05;Receção;PLT00824;Zona C;Zona A;Jante;20.5;0
+2024-06-02;June;6;Manhã;OP04;Picking;PLT00825;Zona B;Zona C;Travão;10.3;0
+2024-06-02;June;6;Manhã;OP03;Expedição;PLT00826;Zona C;Doca 2;Painel;25.7;0
+2024-06-02;June;6;Noite;OP04;Picking;PLT00827;Zona A;Zona B;Jante;10.4;0
+2024-06-03;June;6;Manhã;OP04;Expedição;PLT00828;Zona C;Zona B;Jante;16.2;0
+2024-06-03;June;6;Noite;OP02;Transferência;PLT00829;Doca 1;Zona D;Painel;18.1;0
+2024-06-03;June;6;Manhã;OP08;Picking;PLT00830;Zona A;Zona C;Jante;9.6;0
+2024-06-03;June;6;Tarde;OP07;Armazenagem;PLT00831;Zona B;Doca 1;Motor;11.4;0
+2024-06-03;June;6;Tarde;OP02;Picking;PLT00832;Doca 1;Zona B;Amortecedor;9.6;0
+2024-06-03;June;6;Noite;OP05;Picking;PLT00833;Zona A;Zona B;Painel;8.2;0
+2024-06-03;June;6;Tarde;OP05;Picking;PLT00834;Doca 2;Zona C;Travão;7.2;0
+2024-06-03;June;6;Tarde;OP04;Picking;PLT00835;Zona C;Doca 1;Chassis;10.0;0
+2024-06-04;June;6;Tarde;OP06;Armazenagem;PLT00836;Doca 2;Zona D;Travão;13.9;0
+2024-06-04;June;6;Tarde;OP02;Receção;PLT00837;Zona D;Doca 1;Travão;30.7;0
+2024-06-04;June;6;Manhã;OP03;Receção;PLT00838;Zona B;Zona D;Chassis;19.8;0
+2024-06-04;June;6;Tarde;OP02;Armazenagem;PLT00839;Zona D;Doca 1;Painel;16.1;0
+2024-06-04;June;6;Noite;OP05;Expedição;PLT00840;Doca 2;Zona D;Painel;25.1;0
+2024-06-05;June;6;Noite;OP07;Transferência;PLT00841;Doca 1;Zona C;Chassis;8.6;0
+2024-06-05;June;6;Manhã;OP02;Armazenagem;PLT00842;Zona D;Zona B;Travão;17.2;0
+2024-06-05;June;6;Manhã;OP02;Expedição;PLT00843;Zona A;Doca 1;Travão;13.4;1
+2024-06-05;June;6;Manhã;OP07;Picking;PLT00844;Zona C;Zona B;Painel;14.1;0
+2024-06-06;June;6;Manhã;OP02;Picking;PLT00845;Doca 1;Zona D;Jante;6.9;0
+2024-06-06;June;6;Tarde;OP08;Picking;PLT00846;Zona C;Doca 2;Painel;9.2;0
+2024-06-06;June;6;Noite;OP01;Transferência;PLT00847;Zona A;Doca 1;Motor;9.5;0
+2024-06-06;June;6;Tarde;OP07;Picking;PLT00848;Zona A;Zona B;Chassis;14.4;0
+2024-06-07;June;6;Tarde;OP03;Picking;PLT00849;Zona B;Zona D;Travão;10.0;0
+2024-06-07;June;6;Manhã;OP08;Picking;PLT00850;Doca 2;Doca 1;Caixa de Velocidades;10.8;0
+2024-06-07;June;6;Noite;OP03;Picking;PLT00851;Zona D;Zona C;Amortecedor;7.4;0
+2024-06-07;June;6;Tarde;OP06;Expedição;PLT00852;Zona C;Zona D;Motor;22.9;1
+2024-06-07;June;6;Manhã;OP03;Expedição;PLT00853;Zona C;Doca 2;Motor;14.0;0
+2024-06-07;June;6;Noite;OP06;Armazenagem;PLT00854;Zona D;Zona C;Painel;24.3;0
+2024-06-07;June;6;Manhã;OP04;Armazenagem;PLT00855;Doca 2;Zona C;Caixa de Velocidades;11.1;0
+2024-06-07;June;6;Noite;OP02;Expedição;PLT00856;Zona A;Zona D;Chassis;16.4;1
+2024-06-07;June;6;Tarde;OP01;Picking;PLT00857;Zona D;Doca 2;Caixa de Velocidades;5.9;0
+2024-06-07;June;6;Tarde;OP01;Picking;PLT00858;Doca 1;Zona A;Painel;9.8;0
+2024-06-08;June;6;Tarde;OP06;Picking;PLT00859;Zona D;Zona A;Travão;10.6;0
+2024-06-08;June;6;Tarde;OP08;Picking;PLT00860;Doca 2;Zona C;Chassis;6.2;0
+2024-06-08;June;6;Tarde;OP07;Armazenagem;PLT00861;Doca 2;Zona A;Jante;18.6;0
+2024-06-08;June;6;Manhã;OP05;Armazenagem;PLT00862;Zona C;Doca 2;Amortecedor;14.4;0
+2024-06-08;June;6;Noite;OP02;Expedição;PLT00863;Doca 1;Zona A;Caixa de Velocidades;23.0;0
+2024-06-08;June;6;Manhã;OP08;Picking;PLT00864;Zona C;Zona A;Travão;9.5;0
+2024-06-09;June;6;Noite;OP05;Picking;PLT00865;Doca 1;Zona C;Chassis;11.0;0
+2024-06-09;June;6;Tarde;OP08;Picking;PLT00866;Doca 1;Zona B;Motor;10.5;0
+2024-06-09;June;6;Noite;OP03;Picking;PLT00867;Zona B;Doca 1;Painel;8.4;0
+2024-06-09;June;6;Noite;OP07;Transferência;PLT00868;Doca 2;Zona A;Caixa de Velocidades;10.8;0
+2024-06-09;June;6;Tarde;OP03;Armazenagem;PLT00869;Doca 2;Zona C;Jante;19.8;0
+2024-06-09;June;6;Tarde;OP02;Picking;PLT00870;Zona D;Zona C;Jante;13.9;0
+2024-06-09;June;6;Manhã;OP05;Picking;PLT00871;Zona B;Doca 1;Chassis;8.9;0
+2024-06-10;June;6;Manhã;OP01;Armazenagem;PLT00872;Zona C;Doca 1;Amortecedor;12.0;0
+2024-06-10;June;6;Tarde;OP07;Picking;PLT00873;Zona A;Zona C;Chassis;11.3;0
+2024-06-10;June;6;Manhã;OP05;Expedição;PLT00874;Zona C;Doca 2;Chassis;17.2;0
+2024-06-10;June;6;Manhã;OP08;Expedição;PLT00875;Zona A;Zona B;Painel;10.9;0
+2024-06-10;June;6;Manhã;OP07;Expedição;PLT00876;Doca 2;Zona A;Amortecedor;13.1;0
+2024-06-10;June;6;Noite;OP03;Armazenagem;PLT00877;Doca 1;Doca 2;Motor;21.4;0
+2024-06-10;June;6;Noite;OP05;Picking;PLT00878;Zona A;Zona C;Caixa de Velocidades;13.7;0
+2024-06-11;June;6;Tarde;OP06;Expedição;PLT00879;Doca 2;Zona D;Jante;10.9;0
+2024-06-11;June;6;Manhã;OP07;Armazenagem;PLT00880;Zona A;Zona C;Chassis;11.3;0
+2024-06-11;June;6;Tarde;OP07;Armazenagem;PLT00881;Doca 1;Zona A;Amortecedor;11.5;0
+2024-06-12;June;6;Noite;OP02;Armazenagem;PLT00882;Zona D;Doca 1;Travão;20.7;0
+2024-06-12;June;6;Tarde;OP03;Armazenagem;PLT00883;Doca 2;Zona C;Jante;8.7;0
+2024-06-13;June;6;Noite;OP01;Expedição;PLT00884;Doca 2;Zona A;Travão;14.7;0
+2024-06-13;June;6;Noite;OP04;Armazenagem;PLT00885;Zona D;Zona C;Travão;22.8;0
+2024-06-13;June;6;Tarde;OP02;Picking;PLT00886;Zona B;Doca 1;Amortecedor;7.2;1
+2024-06-13;June;6;Tarde;OP05;Armazenagem;PLT00887;Zona B;Zona D;Chassis;17.0;0
+2024-06-13;June;6;Manhã;OP08;Picking;PLT00888;Doca 2;Zona D;Jante;7.7;1
+2024-06-14;June;6;Manhã;OP08;Picking;PLT00889;Zona D;Zona C;Travão;6.5;0
+2024-06-14;June;6;Manhã;OP03;Picking;PLT00890;Doca 1;Zona A;Painel;7.7;0
+2024-06-14;June;6;Noite;OP06;Picking;PLT00891;Zona A;Zona B;Travão;14.3;0
+2024-06-14;June;6;Noite;OP08;Expedição;PLT00892;Zona B;Zona A;Amortecedor;29.5;0
+2024-06-14;June;6;Tarde;OP06;Picking;PLT00893;Zona A;Zona C;Chassis;12.9;0
+2024-06-14;June;6;Noite;OP03;Expedição;PLT00894;Doca 2;Zona D;Jante;20.5;0
+2024-06-15;June;6;Tarde;OP08;Expedição;PLT00895;Zona B;Zona D;Chassis;21.5;0
+2024-06-15;June;6;Tarde;OP05;Armazenagem;PLT00896;Zona D;Zona C;Chassis;11.1;0
+2024-06-15;June;6;Tarde;OP04;Receção;PLT00897;Zona A;Doca 2;Travão;18.4;0
+2024-06-15;June;6;Manhã;OP02;Transferência;PLT00898;Zona B;Zona D;Travão;16.9;0
+2024-06-15;June;6;Manhã;OP07;Picking;PLT00899;Doca 1;Zona C;Chassis;5.7;0
+2024-06-15;June;6;Tarde;OP03;Transferência;PLT00900;Zona A;Zona B;Travão;7.9;0
+2024-06-16;June;6;Tarde;OP08;Receção;PLT00901;Doca 2;Zona B;Chassis;16.7;0
+2024-06-16;June;6;Tarde;OP05;Expedição;PLT00902;Zona D;Zona B;Amortecedor;10.9;0
+2024-06-16;June;6;Noite;OP04;Transferência;PLT00903;Zona C;Zona B;Amortecedor;10.8;0
+2024-06-16;June;6;Manhã;OP01;Armazenagem;PLT00904;Zona C;Zona B;Caixa de Velocidades;16.1;0
+2024-06-16;June;6;Manhã;OP06;Picking;PLT00905;Doca 2;Zona D;Motor;9.3;1
+2024-06-16;June;6;Manhã;OP06;Transferência;PLT00906;Zona D;Zona B;Travão;16.8;0
+2024-06-17;June;6;Tarde;OP05;Receção;PLT00907;Doca 1;Zona A;Motor;28.8;0
+2024-06-17;June;6;Manhã;OP08;Transferência;PLT00908;Doca 1;Doca 2;Travão;10.8;0
+2024-06-17;June;6;Manhã;OP01;Armazenagem;PLT00909;Doca 1;Zona D;Painel;11.8;0
+2024-06-17;June;6;Noite;OP06;Receção;PLT00910;Doca 1;Zona A;Caixa de Velocidades;24.1;0
+2024-06-17;June;6;Manhã;OP08;Transferência;PLT00911;Zona D;Zona B;Motor;13.5;0
+2024-06-17;June;6;Noite;OP07;Receção;PLT00912;Zona A;Zona D;Motor;21.5;0
+2024-06-17;June;6;Tarde;OP05;Expedição;PLT00913;Zona D;Zona C;Painel;20.8;0
+2024-06-18;June;6;Tarde;OP06;Picking;PLT00914;Zona B;Zona D;Travão;9.2;0
+2024-06-18;June;6;Manhã;OP08;Receção;PLT00915;Zona B;Zona A;Chassis;23.5;0
+2024-06-18;June;6;Tarde;OP05;Armazenagem;PLT00916;Zona D;Doca 1;Motor;14.2;0
+2024-06-18;June;6;Tarde;OP01;Picking;PLT00917;Doca 2;Doca 1;Amortecedor;8.2;0
+2024-06-18;June;6;Manhã;OP03;Receção;PLT00918;Zona A;Zona C;Jante;31.4;0
+2024-06-18;June;6;Manhã;OP05;Picking;PLT00919;Doca 2;Doca 1;Chassis;12.3;0
+2024-06-19;June;6;Manhã;OP03;Picking;PLT00920;Zona A;Zona C;Jante;6.8;0
+2024-06-19;June;6;Manhã;OP06;Receção;PLT00921;Doca 2;Zona A;Amortecedor;29.8;0
+2024-06-19;June;6;Manhã;OP06;Armazenagem;PLT00922;Zona A;Doca 1;Jante;14.8;0
+2024-06-19;June;6;Tarde;OP08;Picking;PLT00923;Zona C;Doca 2;Travão;13.5;1
+2024-06-19;June;6;Manhã;OP08;Armazenagem;PLT00924;Doca 2;Doca 1;Chassis;19.0;0
+2024-06-19;June;6;Manhã;OP05;Armazenagem;PLT00925;Zona A;Zona B;Caixa de Velocidades;14.0;0
+2024-06-19;June;6;Tarde;OP02;Armazenagem;PLT00926;Zona B;Zona C;Jante;8.7;0
+2024-06-20;June;6;Manhã;OP01;Expedição;PLT00927;Zona B;Doca 1;Jante;14.9;0
+2024-06-20;June;6;Noite;OP03;Receção;PLT00928;Zona D;Doca 1;Travão;28.0;0
+2024-06-20;June;6;Tarde;OP03;Armazenagem;PLT00929;Zona A;Zona D;Caixa de Velocidades;16.8;0
+2024-06-20;June;6;Tarde;OP07;Picking;PLT00930;Doca 1;Doca 2;Amortecedor;7.9;0
+2024-06-21;June;6;Tarde;OP06;Picking;PLT00931;Zona D;Doca 1;Motor;6.8;0
+2024-06-21;June;6;Tarde;OP08;Picking;PLT00932;Doca 2;Zona B;Amortecedor;12.9;0
+2024-06-21;June;6;Noite;OP02;Armazenagem;PLT00933;Zona D;Zona A;Jante;25.7;0
+2024-06-21;June;6;Manhã;OP03;Picking;PLT00934;Zona C;Zona B;Caixa de Velocidades;10.2;0
+2024-06-21;June;6;Noite;OP01;Picking;PLT00935;Zona A;Doca 2;Motor;8.5;0
+2024-06-22;June;6;Tarde;OP02;Picking;PLT00936;Doca 2;Doca 1;Jante;8.0;0
+2024-06-22;June;6;Tarde;OP02;Expedição;PLT00937;Zona A;Zona B;Travão;10.8;0
+2024-06-22;June;6;Manhã;OP03;Expedição;PLT00938;Zona A;Zona B;Amortecedor;25.6;0
+2024-06-22;June;6;Tarde;OP06;Picking;PLT00939;Zona D;Doca 1;Caixa de Velocidades;6.6;0
+2024-06-22;June;6;Tarde;OP03;Armazenagem;PLT00940;Zona A;Doca 2;Painel;16.0;0
+2024-06-22;June;6;Manhã;OP07;Picking;PLT00941;Zona A;Doca 1;Motor;8.0;1
+2024-06-22;June;6;Noite;OP08;Picking;PLT00942;Zona D;Doca 2;Travão;12.6;0
+2024-06-22;June;6;Noite;OP06;Picking;PLT00943;Doca 2;Zona D;Jante;13.6;0
+2024-06-23;June;6;Manhã;OP03;Receção;PLT00944;Zona A;Zona B;Travão;29.0;0
+2024-06-23;June;6;Manhã;OP04;Picking;PLT00945;Zona B;Zona C;Amortecedor;7.4;0
+2024-06-23;June;6;Noite;OP04;Receção;PLT00946;Zona D;Zona B;Amortecedor;15.4;0
+2024-06-23;June;6;Manhã;OP03;Transferência;PLT00947;Doca 2;Zona D;Amortecedor;8.5;0
+2024-06-23;June;6;Tarde;OP04;Armazenagem;PLT00948;Doca 1;Zona D;Motor;20.3;0
+2024-06-23;June;6;Manhã;OP07;Transferência;PLT00949;Zona D;Doca 2;Caixa de Velocidades;16.6;0
+2024-06-23;June;6;Tarde;OP01;Picking;PLT00950;Zona D;Doca 2;Caixa de Velocidades;10.9;0
+2024-06-23;June;6;Noite;OP08;Armazenagem;PLT00951;Zona A;Doca 2;Motor;19.6;0
+2024-06-24;June;6;Tarde;OP02;Armazenagem;PLT00952;Doca 2;Zona D;Amortecedor;17.2;0
+2024-06-24;June;6;Noite;OP06;Picking;PLT00953;Zona D;Zona A;Chassis;8.6;0
+2024-06-25;June;6;Manhã;OP08;Armazenagem;PLT00954;Zona B;Doca 2;Chassis;20.5;0
+2024-06-25;June;6;Noite;OP06;Transferência;PLT00955;Doca 2;Zona D;Chassis;13.9;0
+2024-06-25;June;6;Noite;OP07;Transferência;PLT00956;Doca 2;Zona C;Jante;13.5;0
+2024-06-25;June;6;Manhã;OP04;Armazenagem;PLT00957;Doca 2;Zona A;Travão;15.2;0
+2024-06-25;June;6;Manhã;OP04;Armazenagem;PLT00958;Zona D;Zona A;Jante;9.0;0
+2024-06-25;June;6;Tarde;OP05;Armazenagem;PLT00959;Doca 1;Zona A;Motor;10.6;0
+2024-06-26;June;6;Tarde;OP06;Picking;PLT00960;Zona B;Doca 2;Motor;12.1;0
+2024-06-27;June;6;Tarde;OP07;Receção;PLT00961;Zona B;Zona A;Caixa de Velocidades;14.2;0
+2024-06-27;June;6;Tarde;OP06;Expedição;PLT00962;Zona A;Doca 2;Painel;20.5;0
+2024-06-27;June;6;Noite;OP02;Expedição;PLT00963;Zona D;Doca 1;Jante;17.5;0
+2024-06-27;June;6;Manhã;OP02;Expedição;PLT00964;Zona A;Doca 2;Motor;16.9;0
+2024-06-28;June;6;Manhã;OP04;Transferência;PLT00965;Zona B;Zona D;Travão;10.2;0
+2024-06-28;June;6;Noite;OP08;Expedição;PLT00966;Zona A;Zona C;Travão;19.6;0
+2024-06-28;June;6;Manhã;OP02;Expedição;PLT00967;Zona D;Doca 1;Jante;22.4;0
+2024-06-28;June;6;Manhã;OP08;Armazenagem;PLT00968;Doca 1;Zona B;Motor;12.3;0
+2024-06-28;June;6;Noite;OP07;Armazenagem;PLT00969;Doca 2;Zona B;Chassis;19.1;0
+2024-06-28;June;6;Noite;OP07;Expedição;PLT00970;Zona B;Doca 1;Amortecedor;22.0;0
+2024-06-28;June;6;Tarde;OP06;Transferência;PLT00971;Zona D;Zona B;Jante;14.3;1
+2024-06-29;June;6;Noite;OP02;Receção;PLT00972;Zona C;Doca 1;Jante;37.4;0
+2024-06-29;June;6;Manhã;OP07;Expedição;PLT00973;Doca 2;Zona B;Caixa de Velocidades;22.6;0
+2024-06-29;June;6;Noite;OP05;Picking;PLT00974;Doca 2;Doca 1;Jante;9.0;0
+2024-06-29;June;6;Noite;OP06;Transferência;PLT00975;Zona A;Zona D;Caixa de Velocidades;8.8;0
+2024-06-29;June;6;Manhã;OP07;Picking;PLT00976;Zona B;Doca 2;Caixa de Velocidades;7.9;0
+2024-06-30;June;6;Noite;OP08;Picking;PLT00977;Doca 2;Zona D;Jante;13.0;0
+2024-06-30;June;6;Tarde;OP02;Receção;PLT00978;Zona C;Doca 1;Travão;13.6;0
+2024-06-30;June;6;Manhã;OP05;Armazenagem;PLT00979;Doca 1;Doca 2;Painel;15.0;0
+2024-06-30;June;6;Noite;OP03;Receção;PLT00980;Doca 1;Doca 2;Painel;29.3;0
+2024-06-30;June;6;Tarde;OP07;Transferência;PLT00981;Zona A;Zona B;Jante;10.7;0
+2024-06-30;June;6;Noite;OP06;Receção;PLT00982;Doca 2;Zona A;Amortecedor;33.4;0
+2024-07-02;July;7;Noite;OP01;Picking;PLT00983;Zona B;Doca 2;Caixa de Velocidades;7.8;0
+2024-07-02;July;7;Noite;OP04;Armazenagem;PLT00984;Zona C;Doca 2;Travão;11.3;0
+2024-07-02;July;7;Tarde;OP04;Receção;PLT00985;Doca 1;Doca 2;Chassis;27.0;0
+2024-07-02;July;7;Tarde;OP08;Receção;PLT00986;Doca 2;Zona D;Jante;22.4;0
+2024-07-02;July;7;Manhã;OP01;Picking;PLT00987;Zona B;Doca 1;Chassis;11.7;0
+2024-07-02;July;7;Tarde;OP07;Picking;PLT00988;Doca 1;Zona D;Jante;9.4;0
+2024-07-03;July;7;Tarde;OP07;Transferência;PLT00989;Doca 2;Zona D;Travão;9.7;0
+2024-07-04;July;7;Manhã;OP03;Picking;PLT00990;Zona D;Doca 1;Chassis;12.8;0
+2024-07-04;July;7;Noite;OP02;Picking;PLT00991;Zona D;Doca 1;Motor;15.2;0
+2024-07-04;July;7;Noite;OP06;Transferência;PLT00992;Zona A;Doca 2;Jante;17.6;0
+2024-07-04;July;7;Manhã;OP06;Picking;PLT00993;Zona A;Doca 2;Chassis;8.0;0
+2024-07-04;July;7;Tarde;OP06;Armazenagem;PLT00994;Zona D;Zona A;Jante;16.2;0
+2024-07-04;July;7;Noite;OP07;Receção;PLT00995;Zona C;Zona D;Chassis;23.7;0
+2024-07-04;July;7;Noite;OP08;Receção;PLT00996;Doca 1;Zona C;Motor;17.3;0
+2024-07-04;July;7;Tarde;OP08;Picking;PLT00997;Doca 1;Zona D;Painel;13.7;0
+2024-07-04;July;7;Tarde;OP03;Expedição;PLT00998;Doca 1;Zona D;Jante;12.8;0
+2024-07-04;July;7;Tarde;OP03;Expedição;PLT00999;Zona C;Zona A;Jante;26.2;0
+2024-07-05;July;7;Noite;OP07;Armazenagem;PLT01000;Zona D;Zona C;Caixa de Velocidades;17.1;1
+2024-07-05;July;7;Noite;OP08;Expedição;PLT01001;Doca 2;Zona A;Jante;16.3;0
+2024-07-05;July;7;Manhã;OP05;Picking;PLT01002;Zona A;Doca 2;Motor;10.4;0
+2024-07-05;July;7;Noite;OP01;Transferência;PLT01003;Doca 1;Zona B;Jante;19.9;0
+2024-07-05;July;7;Manhã;OP02;Picking;PLT01004;Doca 1;Zona B;Motor;12.0;0
+2024-07-05;July;7;Manhã;OP04;Expedição;PLT01005;Doca 1;Zona D;Motor;23.8;0
+2024-07-06;July;7;Noite;OP06;Picking;PLT01006;Zona A;Doca 1;Jante;13.7;0
+2024-07-06;July;7;Tarde;OP07;Armazenagem;PLT01007;Zona A;Doca 2;Painel;17.5;0
+2024-07-07;July;7;Manhã;OP02;Transferência;PLT01008;Doca 1;Zona B;Painel;16.3;0
+2024-07-07;July;7;Tarde;OP02;Armazenagem;PLT01009;Zona D;Zona B;Motor;11.7;0
+2024-07-07;July;7;Tarde;OP03;Receção;PLT01010;Zona A;Zona D;Amortecedor;22.3;0
+2024-07-07;July;7;Manhã;OP07;Expedição;PLT01011;Zona C;Doca 1;Jante;14.1;0
+2024-07-07;July;7;Manhã;OP04;Armazenagem;PLT01012;Doca 1;Doca 2;Chassis;21.4;0
+2024-07-07;July;7;Noite;OP07;Transferência;PLT01013;Zona C;Zona A;Painel;20.9;0
+2024-07-07;July;7;Tarde;OP02;Picking;PLT01014;Zona D;Zona B;Motor;5.9;0
+2024-07-08;July;7;Noite;OP02;Armazenagem;PLT01015;Doca 1;Zona B;Painel;21.3;0
+2024-07-08;July;7;Tarde;OP02;Expedição;PLT01016;Doca 1;Zona B;Jante;25.8;0
+2024-07-08;July;7;Tarde;OP03;Expedição;PLT01017;Doca 1;Zona D;Caixa de Velocidades;13.5;0
+2024-07-08;July;7;Manhã;OP08;Transferência;PLT01018;Doca 1;Zona C;Travão;13.2;0
+2024-07-08;July;7;Manhã;OP01;Transferência;PLT01019;Zona D;Zona C;Caixa de Velocidades;17.1;0
+2024-07-08;July;7;Noite;OP07;Transferência;PLT01020;Doca 2;Zona B;Caixa de Velocidades;8.8;0
+2024-07-08;July;7;Tarde;OP01;Armazenagem;PLT01021;Doca 1;Doca 2;Motor;17.6;0
+2024-07-09;July;7;Tarde;OP02;Expedição;PLT01022;Doca 2;Doca 1;Painel;15.4;0
+2024-07-09;July;7;Manhã;OP06;Expedição;PLT01023;Zona C;Zona D;Jante;25.8;0
+2024-07-09;July;7;Tarde;OP04;Picking;PLT01024;Zona C;Zona D;Chassis;14.1;0
+2024-07-09;July;7;Noite;OP06;Receção;PLT01025;Doca 2;Zona B;Travão;37.6;0
+2024-07-10;July;7;Noite;OP08;Receção;PLT01026;Zona A;Zona C;Amortecedor;26.4;0
+2024-07-10;July;7;Noite;OP08;Expedição;PLT01027;Doca 1;Zona A;Jante;29.7;0
+2024-07-10;July;7;Noite;OP02;Picking;PLT01028;Doca 2;Zona D;Travão;15.6;0
+2024-07-10;July;7;Tarde;OP06;Armazenagem;PLT01029;Doca 2;Zona A;Motor;12.6;0
+2024-07-10;July;7;Manhã;OP08;Receção;PLT01030;Doca 2;Zona A;Jante;29.0;0
+2024-07-10;July;7;Noite;OP06;Armazenagem;PLT01031;Doca 1;Zona C;Jante;10.7;0
+2024-07-11;July;7;Manhã;OP08;Transferência;PLT01032;Zona A;Zona D;Amortecedor;13.6;0
+2024-07-11;July;7;Noite;OP04;Receção;PLT01033;Doca 2;Zona D;Motor;20.6;0
+2024-07-11;July;7;Noite;OP08;Armazenagem;PLT01034;Zona B;Doca 2;Travão;12.0;0
+2024-07-11;July;7;Noite;OP03;Receção;PLT01035;Zona B;Zona A;Chassis;16.9;0
+2024-07-12;July;7;Noite;OP04;Expedição;PLT01036;Doca 2;Zona C;Chassis;26.4;0
+2024-07-12;July;7;Manhã;OP05;Picking;PLT01037;Zona D;Zona A;Amortecedor;8.6;0
+2024-07-13;July;7;Noite;OP01;Expedição;PLT01038;Zona C;Doca 1;Jante;27.0;0
+2024-07-13;July;7;Tarde;OP02;Picking;PLT01039;Zona D;Doca 1;Painel;6.2;0
+2024-07-13;July;7;Manhã;OP04;Receção;PLT01040;Zona D;Doca 2;Amortecedor;18.8;0
+2024-07-13;July;7;Tarde;OP04;Armazenagem;PLT01041;Doca 1;Zona A;Travão;15.5;0
+2024-07-13;July;7;Noite;OP07;Transferência;PLT01042;Zona B;Zona C;Chassis;18.8;0
+2024-07-13;July;7;Manhã;OP02;Receção;PLT01043;Zona D;Zona A;Caixa de Velocidades;18.9;0
+2024-07-13;July;7;Tarde;OP05;Armazenagem;PLT01044;Zona D;Zona B;Painel;16.7;0
+2024-07-13;July;7;Tarde;OP04;Transferência;PLT01045;Doca 1;Doca 2;Amortecedor;16.7;0
+2024-07-13;July;7;Noite;OP08;Picking;PLT01046;Zona A;Zona B;Motor;13.2;0
+2024-07-13;July;7;Noite;OP02;Expedição;PLT01047;Zona A;Doca 1;Motor;17.2;0
+2024-07-13;July;7;Noite;OP07;Receção;PLT01048;Doca 2;Zona A;Caixa de Velocidades;15.7;1
+2024-07-13;July;7;Tarde;OP07;Receção;PLT01049;Zona D;Zona B;Jante;29.8;0
+2024-07-14;July;7;Noite;OP01;Picking;PLT01050;Zona D;Doca 1;Caixa de Velocidades;6.9;0
+2024-07-14;July;7;Tarde;OP01;Picking;PLT01051;Zona C;Doca 2;Chassis;13.3;0
+2024-07-14;July;7;Manhã;OP02;Picking;PLT01052;Zona B;Doca 2;Chassis;10.3;0
+2024-07-14;July;7;Tarde;OP06;Picking;PLT01053;Doca 2;Doca 1;Amortecedor;13.9;0
+2024-07-14;July;7;Manhã;OP01;Receção;PLT01054;Zona C;Doca 2;Amortecedor;28.4;0
+2024-07-14;July;7;Noite;OP06;Armazenagem;PLT01055;Doca 1;Zona B;Chassis;25.9;0
+2024-07-14;July;7;Noite;OP06;Armazenagem;PLT01056;Zona A;Doca 2;Caixa de Velocidades;15.6;0
+2024-07-14;July;7;Manhã;OP01;Armazenagem;PLT01057;Doca 1;Zona A;Amortecedor;18.5;0
+2024-07-15;July;7;Manhã;OP04;Expedição;PLT01058;Zona C;Zona B;Travão;17.1;0
+2024-07-15;July;7;Noite;OP08;Picking;PLT01059;Zona C;Doca 2;Caixa de Velocidades;11.8;0
+2024-07-15;July;7;Noite;OP05;Picking;PLT01060;Zona B;Zona A;Amortecedor;13.3;0
+2024-07-15;July;7;Manhã;OP08;Armazenagem;PLT01061;Zona A;Zona C;Travão;19.9;0
+2024-07-15;July;7;Noite;OP04;Armazenagem;PLT01062;Doca 2;Zona C;Jante;25.7;0
+2024-07-15;July;7;Manhã;OP07;Armazenagem;PLT01063;Zona A;Zona D;Motor;18.5;0
+2024-07-16;July;7;Manhã;OP02;Receção;PLT01064;Zona D;Zona B;Travão;20.9;0
+2024-07-16;July;7;Tarde;OP01;Transferência;PLT01065;Zona B;Zona C;Painel;11.6;0
+2024-07-16;July;7;Tarde;OP03;Armazenagem;PLT01066;Doca 1;Zona B;Chassis;18.1;0
+2024-07-16;July;7;Manhã;OP05;Transferência;PLT01067;Zona A;Zona C;Amortecedor;9.6;0
+2024-07-16;July;7;Manhã;OP06;Transferência;PLT01068;Zona C;Doca 1;Chassis;8.2;0
+2024-07-17;July;7;Tarde;OP03;Transferência;PLT01069;Doca 1;Zona D;Travão;10.9;0
+2024-07-17;July;7;Manhã;OP03;Expedição;PLT01070;Zona B;Doca 2;Amortecedor;15.2;0
+2024-07-18;July;7;Tarde;OP07;Transferência;PLT01071;Zona B;Zona A;Jante;10.3;0
+2024-07-18;July;7;Manhã;OP05;Expedição;PLT01072;Zona C;Zona B;Motor;14.4;0
+2024-07-18;July;7;Tarde;OP03;Expedição;PLT01073;Doca 1;Zona D;Chassis;11.2;0
+2024-07-18;July;7;Tarde;OP02;Armazenagem;PLT01074;Zona D;Doca 2;Painel;8.6;0
+2024-07-19;July;7;Tarde;OP03;Armazenagem;PLT01075;Zona C;Doca 2;Travão;21.4;0
+2024-07-20;July;7;Tarde;OP08;Armazenagem;PLT01076;Zona D;Doca 2;Travão;14.0;1
+2024-07-21;July;7;Manhã;OP04;Picking;PLT01077;Zona B;Doca 1;Chassis;9.0;0
+2024-07-21;July;7;Tarde;OP03;Transferência;PLT01078;Zona C;Zona D;Caixa de Velocidades;14.5;0
+2024-07-21;July;7;Manhã;OP05;Picking;PLT01079;Zona C;Zona B;Caixa de Velocidades;7.5;0
+2024-07-21;July;7;Noite;OP06;Picking;PLT01080;Zona D;Doca 1;Amortecedor;16.8;0
+2024-07-21;July;7;Tarde;OP06;Armazenagem;PLT01081;Zona A;Zona C;Amortecedor;18.8;0
+2024-07-21;July;7;Noite;OP02;Armazenagem;PLT01082;Zona A;Zona D;Jante;11.5;0
+2024-07-21;July;7;Noite;OP02;Expedição;PLT01083;Zona B;Zona A;Motor;20.9;0
+2024-07-22;July;7;Manhã;OP04;Armazenagem;PLT01084;Doca 2;Zona C;Painel;20.0;0
+2024-07-22;July;7;Noite;OP05;Armazenagem;PLT01085;Doca 1;Zona B;Jante;25.0;0
+2024-07-22;July;7;Noite;OP05;Receção;PLT01086;Zona C;Zona D;Jante;26.2;0
+2024-07-22;July;7;Tarde;OP07;Expedição;PLT01087;Doca 2;Zona A;Amortecedor;20.6;0
+2024-07-22;July;7;Manhã;OP07;Armazenagem;PLT01088;Doca 2;Zona B;Amortecedor;10.6;0
+2024-07-23;July;7;Noite;OP08;Expedição;PLT01089;Zona D;Zona C;Jante;32.2;0
+2024-07-23;July;7;Manhã;OP07;Expedição;PLT01090;Doca 2;Zona D;Chassis;14.3;0
+2024-07-23;July;7;Noite;OP01;Armazenagem;PLT01091;Doca 1;Zona B;Painel;25.0;0
+2024-07-23;July;7;Manhã;OP08;Expedição;PLT01092;Zona C;Zona D;Chassis;21.2;0
+2024-07-23;July;7;Noite;OP07;Expedição;PLT01093;Doca 2;Doca 1;Painel;24.6;0
+2024-07-23;July;7;Manhã;OP01;Transferência;PLT01094;Zona B;Zona D;Caixa de Velocidades;12.6;0
+2024-07-24;July;7;Noite;OP07;Transferência;PLT01095;Zona B;Doca 1;Motor;11.4;0
+2024-07-24;July;7;Manhã;OP08;Receção;PLT01096;Doca 1;Zona D;Travão;16.1;0
+2024-07-24;July;7;Manhã;OP03;Receção;PLT01097;Doca 1;Zona B;Motor;17.0;0
+2024-07-24;July;7;Noite;OP08;Receção;PLT01098;Zona B;Zona A;Amortecedor;19.5;0
+2024-07-24;July;7;Manhã;OP05;Picking;PLT01099;Zona A;Doca 1;Motor;12.5;0
+2024-07-24;July;7;Manhã;OP03;Armazenagem;PLT01100;Zona D;Doca 1;Chassis;13.0;0
+2024-07-24;July;7;Manhã;OP07;Picking;PLT01101;Zona A;Doca 1;Jante;6.1;0
+2024-07-25;July;7;Manhã;OP05;Picking;PLT01102;Doca 2;Zona D;Chassis;14.1;0
+2024-07-25;July;7;Tarde;OP04;Picking;PLT01103;Doca 2;Zona D;Painel;13.4;0
+2024-07-25;July;7;Manhã;OP08;Receção;PLT01104;Zona D;Doca 2;Jante;31.0;0
+2024-07-25;July;7;Tarde;OP08;Picking;PLT01105;Doca 1;Zona A;Travão;14.4;0
+2024-07-25;July;7;Noite;OP08;Armazenagem;PLT01106;Doca 2;Zona C;Amortecedor;12.8;0
+2024-07-26;July;7;Manhã;OP07;Armazenagem;PLT01107;Doca 1;Zona D;Amortecedor;13.6;0
+2024-07-26;July;7;Noite;OP03;Picking;PLT01108;Zona A;Doca 1;Travão;14.7;0
+2024-07-26;July;7;Manhã;OP03;Armazenagem;PLT01109;Doca 2;Doca 1;Painel;17.6;0
+2024-07-26;July;7;Manhã;OP04;Transferência;PLT01110;Zona D;Doca 2;Motor;8.7;0
+2024-07-26;July;7;Manhã;OP02;Picking;PLT01111;Zona C;Doca 1;Amortecedor;12.8;0
+2024-07-27;July;7;Manhã;OP01;Picking;PLT01112;Zona A;Doca 1;Amortecedor;7.6;0
+2024-07-27;July;7;Tarde;OP04;Armazenagem;PLT01113;Zona A;Zona D;Motor;11.4;0
+2024-07-27;July;7;Manhã;OP06;Picking;PLT01114;Zona D;Doca 1;Amortecedor;10.3;0
+2024-07-27;July;7;Noite;OP04;Expedição;PLT01115;Zona D;Zona B;Amortecedor;24.3;0
+2024-07-27;July;7;Manhã;OP03;Expedição;PLT01116;Doca 1;Zona A;Chassis;20.1;0
+2024-07-27;July;7;Noite;OP07;Armazenagem;PLT01117;Doca 2;Zona A;Travão;11.5;0
+2024-07-27;July;7;Tarde;OP06;Armazenagem;PLT01118;Doca 2;Zona A;Travão;20.0;0
+2024-07-28;July;7;Tarde;OP01;Expedição;PLT01119;Doca 1;Zona A;Amortecedor;14.9;0
+2024-07-28;July;7;Tarde;OP01;Picking;PLT01120;Zona A;Doca 1;Jante;6.7;0
+2024-07-28;July;7;Manhã;OP06;Transferência;PLT01121;Zona B;Zona A;Motor;16.8;0
+2024-07-28;July;7;Manhã;OP06;Expedição;PLT01122;Doca 2;Zona A;Chassis;26.3;0
+2024-07-28;July;7;Manhã;OP03;Expedição;PLT01123;Zona A;Doca 1;Caixa de Velocidades;24.7;0
+2024-07-28;July;7;Tarde;OP06;Picking;PLT01124;Zona B;Doca 2;Chassis;12.7;0
+2024-07-29;July;7;Tarde;OP07;Receção;PLT01125;Zona B;Zona A;Painel;25.6;0
+2024-07-29;July;7;Manhã;OP07;Picking;PLT01126;Zona A;Doca 1;Chassis;10.4;0
+2024-07-29;July;7;Manhã;OP05;Picking;PLT01127;Zona C;Zona A;Motor;6.4;0
+2024-07-29;July;7;Tarde;OP05;Expedição;PLT01128;Zona D;Zona A;Travão;17.2;0
+2024-07-29;July;7;Noite;OP03;Armazenagem;PLT01129;Zona A;Doca 2;Painel;16.0;0
+2024-07-29;July;7;Noite;OP07;Picking;PLT01130;Doca 2;Zona B;Painel;9.5;0
+2024-07-29;July;7;Noite;OP06;Transferência;PLT01131;Doca 2;Zona D;Motor;17.9;0
+2024-07-30;July;7;Noite;OP08;Armazenagem;PLT01132;Doca 2;Zona B;Caixa de Velocidades;17.9;0
+2024-07-30;July;7;Manhã;OP04;Receção;PLT01133;Zona A;Zona D;Chassis;14.2;0
+2024-07-30;July;7;Manhã;OP02;Receção;PLT01134;Zona C;Doca 1;Painel;17.0;0
+2024-07-31;July;7;Tarde;OP04;Picking;PLT01135;Zona B;Doca 2;Amortecedor;11.6;0
+2024-07-31;July;7;Tarde;OP03;Armazenagem;PLT01136;Doca 2;Zona A;Caixa de Velocidades;9.4;0
+2024-07-31;July;7;Tarde;OP05;Expedição;PLT01137;Zona B;Zona D;Painel;24.5;0
+2024-07-31;July;7;Noite;OP01;Transferência;PLT01138;Doca 2;Zona B;Jante;14.9;0
+2024-07-31;July;7;Noite;OP04;Picking;PLT01139;Zona D;Doca 2;Painel;11.8;0
+2024-07-31;July;7;Noite;OP01;Receção;PLT01140;Zona D;Zona A;Chassis;29.2;1
+2024-07-31;July;7;Manhã;OP04;Receção;PLT01141;Zona B;Doca 2;Caixa de Velocidades;28.9;0
+2024-07-31;July;7;Manhã;OP04;Picking;PLT01142;Zona D;Doca 1;Painel;8.7;0
+2024-07-31;July;7;Manhã;OP04;Picking;PLT01143;Doca 1;Zona B;Painel;11.6;0
+2024-07-31;July;7;Tarde;OP04;Armazenagem;PLT01144;Zona D;Zona A;Painel;15.9;0
+2024-08-01;August;8;Manhã;OP08;Picking;PLT01145;Doca 1;Doca 2;Travão;7.9;0
+2024-08-01;August;8;Manhã;OP08;Receção;PLT01146;Zona D;Doca 1;Jante;30.0;0
+2024-08-02;August;8;Tarde;OP03;Picking;PLT01147;Zona B;Zona D;Amortecedor;12.6;0
+2024-08-02;August;8;Tarde;OP05;Armazenagem;PLT01148;Doca 1;Zona D;Motor;17.1;0
+2024-08-02;August;8;Noite;OP08;Armazenagem;PLT01149;Zona B;Zona A;Motor;23.6;0
+2024-08-02;August;8;Noite;OP06;Picking;PLT01150;Zona D;Doca 1;Travão;15.9;0
+2024-08-02;August;8;Tarde;OP05;Picking;PLT01151;Doca 1;Zona A;Amortecedor;11.8;0
+2024-08-02;August;8;Manhã;OP07;Transferência;PLT01152;Zona B;Zona C;Jante;16.2;0
+2024-08-03;August;8;Tarde;OP06;Picking;PLT01153;Zona D;Zona C;Travão;11.7;0
+2024-08-03;August;8;Tarde;OP07;Expedição;PLT01154;Zona B;Doca 1;Motor;21.7;0
+2024-08-03;August;8;Tarde;OP01;Picking;PLT01155;Doca 2;Zona B;Painel;11.0;0
+2024-08-03;August;8;Noite;OP03;Armazenagem;PLT01156;Doca 1;Doca 2;Travão;22.0;0
+2024-08-03;August;8;Manhã;OP02;Expedição;PLT01157;Doca 2;Zona D;Amortecedor;13.1;0
+2024-08-04;August;8;Manhã;OP04;Expedição;PLT01158;Zona B;Doca 1;Painel;25.0;0
+2024-08-04;August;8;Noite;OP07;Picking;PLT01159;Doca 2;Zona D;Jante;15.9;0
+2024-08-04;August;8;Noite;OP02;Receção;PLT01160;Doca 1;Zona C;Jante;15.8;0
+2024-08-04;August;8;Noite;OP04;Transferência;PLT01161;Zona D;Zona C;Motor;19.3;0
+2024-08-04;August;8;Tarde;OP01;Receção;PLT01162;Doca 2;Zona D;Caixa de Velocidades;15.2;0
+2024-08-04;August;8;Tarde;OP07;Armazenagem;PLT01163;Zona C;Zona B;Travão;12.8;0
+2024-08-04;August;8;Tarde;OP03;Picking;PLT01164;Zona A;Doca 1;Caixa de Velocidades;12.1;0
+2024-08-04;August;8;Manhã;OP04;Receção;PLT01165;Zona B;Zona C;Painel;15.8;0
+2024-08-04;August;8;Tarde;OP08;Picking;PLT01166;Doca 1;Zona A;Jante;12.8;0
+2024-08-04;August;8;Manhã;OP05;Receção;PLT01167;Zona A;Zona D;Motor;29.1;0
+2024-08-04;August;8;Noite;OP04;Picking;PLT01168;Doca 2;Zona A;Motor;12.1;1
+2024-08-05;August;8;Manhã;OP01;Receção;PLT01169;Doca 1;Zona A;Amortecedor;12.7;0
+2024-08-05;August;8;Tarde;OP08;Picking;PLT01170;Zona C;Doca 2;Amortecedor;8.1;0
+2024-08-05;August;8;Noite;OP06;Transferência;PLT01171;Zona B;Zona D;Travão;16.5;0
+2024-08-05;August;8;Noite;OP01;Transferência;PLT01172;Zona C;Zona A;Motor;21.4;0
+2024-08-05;August;8;Noite;OP07;Expedição;PLT01173;Zona B;Zona A;Caixa de Velocidades;25.1;0
+2024-08-06;August;8;Noite;OP05;Transferência;PLT01174;Zona B;Zona D;Amortecedor;11.8;0
+2024-08-06;August;8;Noite;OP08;Picking;PLT01175;Doca 2;Zona B;Motor;13.4;0
+2024-08-06;August;8;Tarde;OP01;Picking;PLT01176;Zona A;Zona D;Travão;10.4;0
+2024-08-06;August;8;Noite;OP08;Picking;PLT01177;Doca 1;Zona A;Painel;15.0;0
+2024-08-07;August;8;Tarde;OP02;Expedição;PLT01178;Zona C;Doca 2;Chassis;12.3;0
+2024-08-07;August;8;Noite;OP01;Receção;PLT01179;Zona A;Zona D;Jante;33.2;0
+2024-08-07;August;8;Noite;OP08;Armazenagem;PLT01180;Zona D;Zona A;Amortecedor;18.7;0
+2024-08-07;August;8;Manhã;OP04;Armazenagem;PLT01181;Doca 2;Zona A;Motor;21.1;0
+2024-08-07;August;8;Noite;OP01;Armazenagem;PLT01182;Zona C;Doca 1;Jante;15.5;0
+2024-08-07;August;8;Noite;OP05;Picking;PLT01183;Doca 2;Zona A;Travão;13.4;0
+2024-08-08;August;8;Noite;OP08;Receção;PLT01184;Doca 2;Zona C;Jante;37.3;0
+2024-08-08;August;8;Noite;OP02;Picking;PLT01185;Zona D;Doca 1;Travão;7.8;0
+2024-08-08;August;8;Noite;OP07;Expedição;PLT01186;Zona B;Zona D;Motor;31.2;0
+2024-08-08;August;8;Manhã;OP02;Armazenagem;PLT01187;Doca 1;Zona B;Travão;17.5;0
+2024-08-08;August;8;Noite;OP06;Receção;PLT01188;Zona C;Doca 1;Caixa de Velocidades;16.7;0
+2024-08-08;August;8;Tarde;OP01;Picking;PLT01189;Zona B;Doca 1;Amortecedor;8.2;0
+2024-08-08;August;8;Tarde;OP03;Picking;PLT01190;Doca 1;Doca 2;Chassis;11.8;0
+2024-08-08;August;8;Manhã;OP08;Armazenagem;PLT01191;Zona C;Zona B;Amortecedor;9.3;0
+2024-08-08;August;8;Manhã;OP05;Receção;PLT01192;Doca 2;Zona A;Caixa de Velocidades;24.1;0
+2024-08-09;August;8;Noite;OP02;Armazenagem;PLT01193;Doca 2;Doca 1;Amortecedor;15.6;0
+2024-08-09;August;8;Manhã;OP08;Armazenagem;PLT01194;Zona D;Zona A;Jante;16.6;0
+2024-08-09;August;8;Noite;OP04;Expedição;PLT01195;Zona B;Zona A;Jante;13.5;0
+2024-08-10;August;8;Tarde;OP07;Armazenagem;PLT01196;Doca 2;Zona B;Motor;19.9;0
+2024-08-10;August;8;Tarde;OP07;Picking;PLT01197;Zona C;Doca 1;Amortecedor;14.2;0
+2024-08-10;August;8;Noite;OP05;Armazenagem;PLT01198;Zona B;Doca 2;Amortecedor;25.4;0
+2024-08-10;August;8;Tarde;OP01;Expedição;PLT01199;Doca 2;Zona C;Amortecedor;22.9;0
+2024-08-11;August;8;Noite;OP03;Picking;PLT01200;Zona D;Zona C;Chassis;8.1;0
+2024-08-11;August;8;Noite;OP04;Expedição;PLT01201;Zona A;Zona D;Travão;27.6;0
+2024-08-11;August;8;Manhã;OP03;Armazenagem;PLT01202;Zona D;Zona B;Motor;8.7;0
+2024-08-11;August;8;Tarde;OP03;Transferência;PLT01203;Zona A;Doca 2;Travão;7.2;0
+2024-08-11;August;8;Tarde;OP03;Picking;PLT01204;Zona D;Zona B;Motor;8.4;0
+2024-08-11;August;8;Tarde;OP08;Armazenagem;PLT01205;Doca 1;Zona B;Travão;14.9;0
+2024-08-11;August;8;Noite;OP02;Expedição;PLT01206;Doca 2;Zona D;Painel;27.9;0
+2024-08-11;August;8;Tarde;OP06;Receção;PLT01207;Zona A;Zona B;Motor;26.1;0
+2024-08-11;August;8;Noite;OP04;Receção;PLT01208;Doca 1;Doca 2;Amortecedor;25.7;0
+2024-08-12;August;8;Noite;OP02;Expedição;PLT01209;Zona B;Doca 1;Amortecedor;18.0;0
+2024-08-12;August;8;Noite;OP07;Armazenagem;PLT01210;Zona B;Zona A;Painel;25.9;1
+2024-08-12;August;8;Noite;OP03;Picking;PLT01211;Doca 2;Zona A;Amortecedor;11.2;0
+2024-08-12;August;8;Noite;OP08;Receção;PLT01212;Doca 1;Doca 2;Travão;25.8;0
+2024-08-12;August;8;Noite;OP02;Expedição;PLT01213;Zona B;Zona A;Chassis;15.8;0
+2024-08-12;August;8;Noite;OP03;Receção;PLT01214;Zona D;Zona C;Motor;34.0;1
+2024-08-12;August;8;Noite;OP04;Picking;PLT01215;Zona A;Doca 2;Painel;14.0;0
+2024-08-12;August;8;Manhã;OP02;Transferência;PLT01216;Doca 1;Zona C;Painel;9.4;0
+2024-08-13;August;8;Manhã;OP07;Transferência;PLT01217;Doca 2;Zona A;Chassis;7.9;0
+2024-08-13;August;8;Noite;OP05;Picking;PLT01218;Zona D;Zona B;Caixa de Velocidades;13.9;0
+2024-08-13;August;8;Tarde;OP06;Picking;PLT01219;Doca 1;Zona B;Travão;11.4;0
+2024-08-13;August;8;Manhã;OP04;Receção;PLT01220;Zona B;Zona D;Jante;18.0;0
+2024-08-13;August;8;Manhã;OP04;Picking;PLT01221;Zona C;Zona B;Travão;14.0;0
+2024-08-13;August;8;Manhã;OP05;Armazenagem;PLT01222;Doca 2;Zona B;Amortecedor;10.4;0
+2024-08-14;August;8;Tarde;OP07;Transferência;PLT01223;Zona B;Doca 2;Chassis;11.8;0
+2024-08-14;August;8;Noite;OP05;Transferência;PLT01224;Doca 2;Zona B;Travão;20.9;0
+2024-08-14;August;8;Noite;OP03;Picking;PLT01225;Zona B;Zona D;Jante;11.2;0
+2024-08-14;August;8;Manhã;OP04;Receção;PLT01226;Zona A;Doca 2;Motor;25.2;0
+2024-08-14;August;8;Tarde;OP02;Armazenagem;PLT01227;Zona A;Zona D;Painel;13.6;0
+2024-08-14;August;8;Manhã;OP04;Armazenagem;PLT01228;Zona A;Doca 1;Chassis;12.0;0
+2024-08-14;August;8;Manhã;OP02;Armazenagem;PLT01229;Doca 2;Zona C;Caixa de Velocidades;21.4;0
+2024-08-14;August;8;Tarde;OP02;Picking;PLT01230;Doca 2;Doca 1;Jante;9.2;0
+2024-08-14;August;8;Tarde;OP02;Expedição;PLT01231;Zona B;Zona D;Jante;25.3;0
+2024-08-14;August;8;Tarde;OP07;Picking;PLT01232;Zona B;Zona D;Motor;7.6;0
+2024-08-14;August;8;Noite;OP03;Picking;PLT01233;Zona B;Doca 1;Caixa de Velocidades;9.0;0
+2024-08-14;August;8;Manhã;OP06;Expedição;PLT01234;Zona B;Doca 2;Amortecedor;11.0;0
+2024-08-15;August;8;Manhã;OP08;Transferência;PLT01235;Zona D;Doca 2;Painel;14.2;0
+2024-08-15;August;8;Tarde;OP04;Armazenagem;PLT01236;Zona A;Zona D;Amortecedor;13.3;0
+2024-08-15;August;8;Manhã;OP02;Receção;PLT01237;Zona B;Zona A;Chassis;29.7;0
+2024-08-15;August;8;Manhã;OP05;Picking;PLT01238;Zona D;Zona A;Amortecedor;9.8;0
+2024-08-15;August;8;Noite;OP03;Picking;PLT01239;Doca 1;Doca 2;Travão;16.9;0
+2024-08-16;August;8;Manhã;OP04;Transferência;PLT01240;Doca 2;Zona A;Travão;9.0;0
+2024-08-16;August;8;Noite;OP06;Armazenagem;PLT01241;Doca 2;Doca 1;Travão;23.8;0
+2024-08-17;August;8;Noite;OP08;Transferência;PLT01242;Doca 2;Doca 1;Chassis;18.7;0
+2024-08-17;August;8;Tarde;OP03;Picking;PLT01243;Zona A;Doca 1;Amortecedor;12.4;0
+2024-08-17;August;8;Tarde;OP02;Armazenagem;PLT01244;Doca 2;Zona B;Jante;19.6;0
+2024-08-17;August;8;Manhã;OP05;Armazenagem;PLT01245;Zona C;Zona D;Chassis;18.4;1
+2024-08-17;August;8;Noite;OP07;Armazenagem;PLT01246;Zona C;Doca 2;Jante;20.0;0
+2024-08-17;August;8;Tarde;OP08;Receção;PLT01247;Zona A;Doca 2;Amortecedor;15.2;0
+2024-08-17;August;8;Tarde;OP02;Receção;PLT01248;Doca 2;Zona B;Amortecedor;13.2;0
+2024-08-18;August;8;Manhã;OP07;Picking;PLT01249;Zona A;Doca 2;Caixa de Velocidades;13.7;0
+2024-08-18;August;8;Tarde;OP02;Transferência;PLT01250;Zona A;Zona C;Jante;13.8;0
+2024-08-18;August;8;Manhã;OP08;Armazenagem;PLT01251;Zona C;Zona D;Amortecedor;18.9;0
+2024-08-18;August;8;Noite;OP05;Receção;PLT01252;Zona D;Doca 1;Chassis;26.6;0
+2024-08-18;August;8;Noite;OP07;Receção;PLT01253;Doca 2;Zona B;Motor;17.9;0
+2024-08-18;August;8;Manhã;OP03;Armazenagem;PLT01254;Doca 2;Zona C;Motor;10.1;0
+2024-08-18;August;8;Manhã;OP08;Transferência;PLT01255;Zona C;Zona A;Amortecedor;14.5;0
+2024-08-18;August;8;Tarde;OP03;Armazenagem;PLT01256;Zona D;Doca 2;Travão;14.1;0
+2024-08-19;August;8;Tarde;OP03;Receção;PLT01257;Zona A;Zona B;Chassis;16.6;0
+2024-08-19;August;8;Noite;OP01;Expedição;PLT01258;Zona B;Zona A;Travão;22.3;0
+2024-08-19;August;8;Tarde;OP01;Picking;PLT01259;Zona C;Zona D;Amortecedor;6.2;0
+2024-08-19;August;8;Tarde;OP04;Picking;PLT01260;Doca 2;Doca 1;Chassis;10.7;0
+2024-08-20;August;8;Manhã;OP05;Transferência;PLT01261;Zona B;Doca 1;Chassis;10.0;0
+2024-08-20;August;8;Manhã;OP03;Armazenagem;PLT01262;Doca 1;Zona B;Chassis;18.9;0
+2024-08-20;August;8;Tarde;OP01;Armazenagem;PLT01263;Zona B;Zona C;Amortecedor;12.5;1
+2024-08-20;August;8;Manhã;OP02;Expedição;PLT01264;Zona D;Doca 1;Caixa de Velocidades;18.0;0
+2024-08-20;August;8;Noite;OP04;Armazenagem;PLT01265;Zona D;Doca 1;Motor;10.3;0
+2024-08-20;August;8;Noite;OP01;Armazenagem;PLT01266;Zona C;Zona D;Painel;11.2;0
+2024-08-20;August;8;Noite;OP07;Armazenagem;PLT01267;Zona A;Zona C;Motor;16.3;1
+2024-08-20;August;8;Noite;OP06;Armazenagem;PLT01268;Zona D;Zona C;Caixa de Velocidades;17.7;0
+2024-08-20;August;8;Manhã;OP05;Transferência;PLT01269;Zona C;Zona D;Painel;13.6;0
+2024-08-20;August;8;Noite;OP01;Picking;PLT01270;Zona B;Zona D;Painel;9.8;0
+2024-08-20;August;8;Tarde;OP06;Armazenagem;PLT01271;Zona C;Zona B;Caixa de Velocidades;17.6;0
+2024-08-20;August;8;Manhã;OP03;Picking;PLT01272;Doca 1;Zona A;Motor;13.2;0
+2024-08-20;August;8;Noite;OP04;Armazenagem;PLT01273;Zona D;Zona A;Motor;22.4;0
+2024-08-21;August;8;Noite;OP06;Armazenagem;PLT01274;Zona D;Zona B;Caixa de Velocidades;10.7;0
+2024-08-21;August;8;Manhã;OP03;Armazenagem;PLT01275;Doca 1;Zona C;Jante;14.7;0
+2024-08-21;August;8;Noite;OP06;Expedição;PLT01276;Zona D;Zona A;Amortecedor;14.7;1
+2024-08-21;August;8;Tarde;OP01;Armazenagem;PLT01277;Zona C;Zona B;Painel;11.6;0
+2024-08-21;August;8;Noite;OP01;Expedição;PLT01278;Doca 2;Zona B;Travão;32.1;0
+2024-08-21;August;8;Tarde;OP02;Armazenagem;PLT01279;Doca 1;Zona D;Caixa de Velocidades;10.3;0
+2024-08-22;August;8;Tarde;OP05;Armazenagem;PLT01280;Zona A;Zona C;Caixa de Velocidades;15.0;0
+2024-08-22;August;8;Noite;OP01;Expedição;PLT01281;Doca 1;Zona D;Caixa de Velocidades;24.8;0
+2024-08-22;August;8;Noite;OP05;Armazenagem;PLT01282;Zona B;Zona D;Travão;21.2;0
+2024-08-22;August;8;Manhã;OP03;Armazenagem;PLT01283;Doca 1;Zona B;Painel;15.8;1
+2024-08-23;August;8;Manhã;OP05;Transferência;PLT01284;Zona C;Zona A;Travão;7.1;0
+2024-08-23;August;8;Manhã;OP02;Receção;PLT01285;Zona C;Doca 2;Painel;19.1;0
+2024-08-23;August;8;Noite;OP05;Expedição;PLT01286;Zona D;Doca 2;Painel;22.9;0
+2024-08-23;August;8;Manhã;OP01;Expedição;PLT01287;Zona B;Zona D;Chassis;11.9;0
+2024-08-23;August;8;Manhã;OP02;Expedição;PLT01288;Doca 2;Zona D;Travão;16.3;0
+2024-08-23;August;8;Noite;OP04;Expedição;PLT01289;Zona B;Zona D;Painel;13.3;0
+2024-08-24;August;8;Noite;OP07;Armazenagem;PLT01290;Zona B;Doca 1;Painel;11.3;0
+2024-08-24;August;8;Tarde;OP02;Picking;PLT01291;Zona D;Zona B;Jante;9.1;0
+2024-08-24;August;8;Manhã;OP08;Transferência;PLT01292;Zona B;Zona D;Motor;8.5;0
+2024-08-24;August;8;Manhã;OP07;Picking;PLT01293;Zona B;Zona A;Chassis;10.6;0
+2024-08-24;August;8;Manhã;OP08;Transferência;PLT01294;Zona D;Zona A;Travão;14.6;0
+2024-08-24;August;8;Noite;OP01;Picking;PLT01295;Zona D;Doca 1;Motor;15.2;0
+2024-08-24;August;8;Manhã;OP01;Receção;PLT01296;Zona A;Zona D;Chassis;16.6;0
+2024-08-24;August;8;Noite;OP01;Expedição;PLT01297;Zona A;Zona B;Caixa de Velocidades;15.9;0
+2024-08-24;August;8;Tarde;OP02;Armazenagem;PLT01298;Zona D;Doca 2;Amortecedor;9.8;0
+2024-08-25;August;8;Tarde;OP06;Picking;PLT01299;Zona B;Zona A;Caixa de Velocidades;11.2;0
+2024-08-25;August;8;Noite;OP02;Receção;PLT01300;Zona A;Zona B;Caixa de Velocidades;31.9;0
+2024-08-25;August;8;Noite;OP07;Receção;PLT01301;Zona B;Zona A;Chassis;15.9;0
+2024-08-25;August;8;Manhã;OP06;Picking;PLT01302;Zona B;Doca 1;Travão;13.8;0
+2024-08-25;August;8;Manhã;OP08;Armazenagem;PLT01303;Zona A;Zona C;Motor;9.1;0
+2024-08-26;August;8;Tarde;OP06;Receção;PLT01304;Zona C;Zona A;Painel;23.3;0
+2024-08-26;August;8;Manhã;OP01;Picking;PLT01305;Zona B;Doca 1;Caixa de Velocidades;11.8;0
+2024-08-26;August;8;Manhã;OP07;Armazenagem;PLT01306;Doca 2;Zona C;Caixa de Velocidades;19.9;0
+2024-08-26;August;8;Tarde;OP02;Armazenagem;PLT01307;Zona D;Zona C;Painel;17.8;0
+2024-08-26;August;8;Noite;OP02;Expedição;PLT01308;Zona B;Zona C;Painel;28.5;0
+2024-08-27;August;8;Tarde;OP08;Expedição;PLT01309;Zona A;Doca 2;Amortecedor;16.1;0
+2024-08-27;August;8;Tarde;OP03;Receção;PLT01310;Zona B;Zona C;Jante;28.7;0
+2024-08-27;August;8;Tarde;OP08;Picking;PLT01311;Doca 2;Zona D;Caixa de Velocidades;6.3;0
+2024-08-27;August;8;Tarde;OP03;Expedição;PLT01312;Doca 2;Zona B;Amortecedor;25.3;0
+2024-08-27;August;8;Tarde;OP08;Picking;PLT01313;Zona B;Doca 1;Motor;10.4;0
+2024-08-28;August;8;Tarde;OP04;Expedição;PLT01314;Zona B;Zona D;Motor;24.0;0
+2024-08-28;August;8;Manhã;OP06;Picking;PLT01315;Zona B;Zona A;Motor;9.6;0
+2024-08-28;August;8;Tarde;OP03;Armazenagem;PLT01316;Zona B;Doca 2;Amortecedor;16.9;0
+2024-08-28;August;8;Manhã;OP01;Expedição;PLT01317;Zona A;Zona C;Amortecedor;19.2;0
+2024-08-28;August;8;Noite;OP07;Armazenagem;PLT01318;Doca 2;Zona A;Travão;21.7;0
+2024-08-28;August;8;Tarde;OP03;Receção;PLT01319;Zona C;Zona B;Motor;14.2;0
+2024-08-28;August;8;Manhã;OP07;Receção;PLT01320;Zona B;Doca 1;Travão;13.8;0
+2024-08-28;August;8;Noite;OP05;Picking;PLT01321;Doca 2;Zona C;Amortecedor;9.3;0
+2024-08-28;August;8;Noite;OP01;Armazenagem;PLT01322;Zona B;Zona A;Travão;12.6;1
+2024-08-28;August;8;Manhã;OP03;Receção;PLT01323;Zona D;Doca 1;Caixa de Velocidades;29.9;0
+2024-08-29;August;8;Tarde;OP05;Expedição;PLT01324;Zona D;Zona B;Painel;14.1;0
+2024-08-29;August;8;Noite;OP07;Transferência;PLT01325;Zona B;Zona C;Amortecedor;21.3;0
+2024-08-29;August;8;Manhã;OP07;Armazenagem;PLT01326;Doca 2;Doca 1;Caixa de Velocidades;12.8;0
+2024-08-30;August;8;Noite;OP08;Picking;PLT01327;Doca 2;Zona D;Jante;8.6;0
+2024-08-30;August;8;Manhã;OP06;Picking;PLT01328;Zona B;Zona D;Motor;12.5;0
+2024-08-30;August;8;Tarde;OP06;Receção;PLT01329;Zona C;Zona B;Caixa de Velocidades;25.6;0
+2024-08-30;August;8;Manhã;OP01;Expedição;PLT01330;Zona C;Zona B;Caixa de Velocidades;18.7;0
+2024-08-30;August;8;Manhã;OP04;Armazenagem;PLT01331;Doca 1;Doca 2;Motor;15.7;0
+2024-08-30;August;8;Tarde;OP01;Receção;PLT01332;Zona A;Zona D;Motor;26.8;0
+2024-08-30;August;8;Tarde;OP07;Picking;PLT01333;Zona C;Doca 1;Travão;7.6;0
+2024-08-31;August;8;Manhã;OP02;Armazenagem;PLT01334;Doca 2;Doca 1;Motor;21.6;0
+2024-08-31;August;8;Manhã;OP01;Picking;PLT01335;Zona D;Doca 1;Caixa de Velocidades;14.2;0
+2024-08-31;August;8;Manhã;OP05;Armazenagem;PLT01336;Doca 2;Zona D;Motor;17.0;0
+2024-08-31;August;8;Manhã;OP04;Expedição;PLT01337;Doca 2;Zona B;Jante;13.8;0
+2024-08-31;August;8;Noite;OP06;Picking;PLT01338;Zona B;Zona D;Painel;13.9;0
+2024-08-31;August;8;Tarde;OP01;Expedição;PLT01339;Doca 2;Zona D;Chassis;11.7;0
+2024-09-01;September;9;Noite;OP02;Transferência;PLT01340;Doca 1;Zona D;Motor;8.8;0
+2024-09-01;September;9;Manhã;OP05;Picking;PLT01341;Zona A;Doca 1;Motor;7.9;0
+2024-09-01;September;9;Manhã;OP05;Armazenagem;PLT01342;Zona C;Doca 2;Painel;14.5;0
+2024-09-02;September;9;Manhã;OP03;Expedição;PLT01343;Zona D;Zona C;Amortecedor;24.8;0
+2024-09-02;September;9;Tarde;OP03;Transferência;PLT01344;Doca 1;Zona D;Motor;15.0;0
+2024-09-03;September;9;Tarde;OP07;Picking;PLT01345;Doca 1;Zona B;Amortecedor;12.1;0
+2024-09-03;September;9;Noite;OP06;Armazenagem;PLT01346;Doca 2;Zona D;Caixa de Velocidades;16.8;0
+2024-09-03;September;9;Noite;OP01;Picking;PLT01347;Doca 2;Zona A;Travão;10.4;0
+2024-09-03;September;9;Noite;OP01;Armazenagem;PLT01348;Zona A;Zona D;Amortecedor;16.0;0
+2024-09-04;September;9;Tarde;OP02;Armazenagem;PLT01349;Zona D;Zona A;Painel;21.4;0
+2024-09-04;September;9;Noite;OP08;Receção;PLT01350;Zona B;Zona A;Amortecedor;16.1;0
+2024-09-04;September;9;Manhã;OP07;Armazenagem;PLT01351;Zona C;Zona D;Caixa de Velocidades;19.8;0
+2024-09-04;September;9;Noite;OP08;Receção;PLT01352;Zona D;Zona A;Caixa de Velocidades;28.9;0
+2024-09-04;September;9;Tarde;OP03;Picking;PLT01353;Zona C;Doca 2;Motor;9.5;0
+2024-09-05;September;9;Tarde;OP01;Transferência;PLT01354;Zona C;Doca 1;Amortecedor;15.0;0
+2024-09-05;September;9;Manhã;OP01;Transferência;PLT01355;Doca 2;Zona D;Painel;12.4;0
+2024-09-05;September;9;Manhã;OP02;Receção;PLT01356;Zona C;Doca 1;Motor;29.9;0
+2024-09-05;September;9;Noite;OP08;Expedição;PLT01357;Doca 1;Zona B;Travão;30.4;0
+2024-09-05;September;9;Manhã;OP01;Receção;PLT01358;Zona D;Zona C;Jante;21.0;0
+2024-09-05;September;9;Manhã;OP06;Transferência;PLT01359;Zona D;Doca 1;Caixa de Velocidades;10.0;0
+2024-09-05;September;9;Manhã;OP07;Armazenagem;PLT01360;Doca 2;Doca 1;Amortecedor;16.2;0
+2024-09-05;September;9;Noite;OP04;Receção;PLT01361;Doca 2;Doca 1;Caixa de Velocidades;36.8;0
+2024-09-06;September;9;Noite;OP06;Receção;PLT01362;Zona D;Zona B;Amortecedor;20.1;0
+2024-09-06;September;9;Manhã;OP07;Armazenagem;PLT01363;Doca 2;Zona A;Amortecedor;16.6;0
+2024-09-06;September;9;Manhã;OP08;Picking;PLT01364;Doca 1;Zona A;Motor;11.2;0
+2024-09-06;September;9;Manhã;OP07;Picking;PLT01365;Zona B;Doca 2;Amortecedor;12.1;0
+2024-09-06;September;9;Manhã;OP04;Transferência;PLT01366;Doca 1;Zona A;Painel;8.4;0
+2024-09-07;September;9;Manhã;OP05;Expedição;PLT01367;Doca 1;Zona A;Travão;22.3;0
+2024-09-07;September;9;Tarde;OP07;Picking;PLT01368;Zona C;Doca 2;Amortecedor;13.6;0
+2024-09-07;September;9;Tarde;OP02;Transferência;PLT01369;Zona D;Doca 1;Painel;9.0;0
+2024-09-07;September;9;Noite;OP03;Picking;PLT01370;Zona D;Zona C;Jante;9.2;0
+2024-09-07;September;9;Noite;OP07;Picking;PLT01371;Doca 2;Doca 1;Jante;17.0;0
+2024-09-07;September;9;Manhã;OP02;Receção;PLT01372;Zona A;Doca 2;Amortecedor;16.2;0
+2024-09-08;September;9;Noite;OP02;Picking;PLT01373;Doca 1;Doca 2;Jante;15.7;1
+2024-09-08;September;9;Tarde;OP07;Armazenagem;PLT01374;Zona D;Doca 2;Amortecedor;14.9;0
+2024-09-08;September;9;Tarde;OP02;Armazenagem;PLT01375;Zona D;Doca 1;Jante;11.7;0
+2024-09-08;September;9;Noite;OP07;Receção;PLT01376;Zona C;Zona B;Caixa de Velocidades;35.8;0
+2024-09-08;September;9;Noite;OP05;Armazenagem;PLT01377;Zona D;Zona B;Motor;17.1;0
+2024-09-09;September;9;Tarde;OP01;Receção;PLT01378;Zona B;Zona D;Jante;22.8;0
+2024-09-09;September;9;Noite;OP06;Armazenagem;PLT01379;Doca 1;Zona D;Chassis;15.8;0
+2024-09-09;September;9;Tarde;OP04;Picking;PLT01380;Zona D;Zona A;Jante;10.8;0
+2024-09-09;September;9;Tarde;OP03;Transferência;PLT01381;Zona D;Zona B;Amortecedor;8.8;0
+2024-09-10;September;9;Noite;OP03;Picking;PLT01382;Zona A;Zona C;Caixa de Velocidades;10.8;0
+2024-09-10;September;9;Noite;OP07;Expedição;PLT01383;Doca 2;Zona C;Jante;31.8;0
+2024-09-10;September;9;Tarde;OP04;Receção;PLT01384;Zona A;Doca 1;Motor;17.7;0
+2024-09-10;September;9;Noite;OP03;Receção;PLT01385;Doca 2;Doca 1;Motor;30.7;0
+2024-09-11;September;9;Manhã;OP03;Transferência;PLT01386;Doca 2;Zona C;Chassis;10.6;0
+2024-09-11;September;9;Manhã;OP05;Armazenagem;PLT01387;Zona B;Doca 1;Jante;18.6;0
+2024-09-11;September;9;Manhã;OP05;Receção;PLT01388;Zona B;Zona A;Travão;15.2;0
+2024-09-12;September;9;Manhã;OP02;Picking;PLT01389;Doca 1;Zona A;Motor;14.1;0
+2024-09-12;September;9;Tarde;OP03;Receção;PLT01390;Zona D;Zona C;Jante;21.6;0
+2024-09-12;September;9;Manhã;OP08;Expedição;PLT01391;Zona D;Zona A;Amortecedor;14.4;0
+2024-09-13;September;9;Manhã;OP04;Picking;PLT01392;Zona D;Zona C;Travão;6.2;0
+2024-09-13;September;9;Manhã;OP03;Armazenagem;PLT01393;Zona B;Doca 2;Travão;10.6;0
+2024-09-13;September;9;Manhã;OP02;Transferência;PLT01394;Zona C;Doca 1;Caixa de Velocidades;12.7;0
+2024-09-13;September;9;Manhã;OP03;Picking;PLT01395;Zona C;Zona A;Chassis;8.6;0
+2024-09-13;September;9;Noite;OP01;Picking;PLT01396;Zona B;Zona C;Jante;15.5;0
+2024-09-14;September;9;Manhã;OP01;Armazenagem;PLT01397;Zona B;Zona A;Travão;14.1;0
+2024-09-14;September;9;Manhã;OP05;Armazenagem;PLT01398;Zona B;Zona A;Painel;11.7;0
+2024-09-14;September;9;Noite;OP05;Picking;PLT01399;Zona D;Doca 1;Caixa de Velocidades;13.2;0
+2024-09-14;September;9;Manhã;OP05;Armazenagem;PLT01400;Doca 2;Zona C;Amortecedor;17.7;0
+2024-09-14;September;9;Noite;OP05;Armazenagem;PLT01401;Zona B;Doca 1;Amortecedor;12.7;0
+2024-09-15;September;9;Tarde;OP05;Expedição;PLT01402;Doca 1;Zona A;Caixa de Velocidades;13.3;0
+2024-09-15;September;9;Manhã;OP06;Armazenagem;PLT01403;Doca 2;Zona A;Amortecedor;8.9;0
+2024-09-15;September;9;Manhã;OP05;Picking;PLT01404;Zona C;Doca 2;Jante;12.1;0
+2024-09-15;September;9;Noite;OP06;Armazenagem;PLT01405;Zona A;Zona C;Jante;20.6;0
+2024-09-15;September;9;Manhã;OP06;Armazenagem;PLT01406;Zona B;Zona D;Painel;14.7;0
+2024-09-16;September;9;Tarde;OP02;Receção;PLT01407;Doca 2;Zona A;Travão;29.3;0
+2024-09-16;September;9;Tarde;OP06;Expedição;PLT01408;Doca 1;Zona A;Amortecedor;23.8;0
+2024-09-16;September;9;Manhã;OP04;Receção;PLT01409;Zona C;Doca 2;Jante;24.2;0
+2024-09-16;September;9;Manhã;OP07;Picking;PLT01410;Zona D;Zona C;Jante;13.2;0
+2024-09-16;September;9;Manhã;OP01;Expedição;PLT01411;Zona D;Zona A;Painel;13.9;0
+2024-09-16;September;9;Manhã;OP08;Armazenagem;PLT01412;Zona C;Doca 2;Amortecedor;9.9;0
+2024-09-16;September;9;Manhã;OP05;Receção;PLT01413;Doca 1;Zona A;Amortecedor;17.9;0
+2024-09-16;September;9;Tarde;OP01;Expedição;PLT01414;Doca 1;Zona A;Painel;11.4;0
+2024-09-16;September;9;Manhã;OP08;Receção;PLT01415;Zona D;Zona C;Painel;23.1;0
+2024-09-16;September;9;Tarde;OP07;Receção;PLT01416;Zona C;Doca 1;Caixa de Velocidades;31.1;0
+2024-09-17;September;9;Tarde;OP08;Picking;PLT01417;Doca 2;Zona A;Jante;5.9;0
+2024-09-17;September;9;Noite;OP02;Receção;PLT01418;Zona A;Zona B;Chassis;18.0;0
+2024-09-17;September;9;Tarde;OP07;Armazenagem;PLT01419;Zona A;Zona C;Travão;14.4;0
+2024-09-17;September;9;Tarde;OP01;Transferência;PLT01420;Zona A;Zona D;Jante;17.3;0
+2024-09-17;September;9;Manhã;OP05;Receção;PLT01421;Zona C;Doca 2;Jante;18.9;0
+2024-09-17;September;9;Tarde;OP03;Transferência;PLT01422;Doca 1;Zona D;Motor;12.6;0
+2024-09-18;September;9;Manhã;OP07;Picking;PLT01423;Doca 2;Zona A;Caixa de Velocidades;6.0;0
+2024-09-18;September;9;Noite;OP08;Picking;PLT01424;Zona C;Zona D;Jante;8.3;0
+2024-09-18;September;9;Manhã;OP02;Armazenagem;PLT01425;Zona C;Zona A;Painel;21.4;0
+2024-09-18;September;9;Manhã;OP04;Picking;PLT01426;Zona A;Doca 1;Motor;14.1;0
+2024-09-19;September;9;Noite;OP04;Picking;PLT01427;Zona D;Zona B;Amortecedor;6.8;0
+2024-09-19;September;9;Manhã;OP06;Expedição;PLT01428;Zona C;Doca 1;Travão;26.2;0
+2024-09-19;September;9;Noite;OP02;Transferência;PLT01429;Zona B;Zona D;Amortecedor;16.8;0
+2024-09-20;September;9;Noite;OP04;Expedição;PLT01430;Zona B;Zona A;Painel;29.8;0
+2024-09-20;September;9;Noite;OP05;Transferência;PLT01431;Doca 1;Zona A;Chassis;14.4;0
+2024-09-20;September;9;Manhã;OP02;Armazenagem;PLT01432;Zona D;Zona B;Painel;15.2;1
+2024-09-21;September;9;Noite;OP08;Armazenagem;PLT01433;Zona A;Doca 2;Motor;17.8;0
+2024-09-21;September;9;Manhã;OP03;Armazenagem;PLT01434;Zona D;Doca 2;Painel;17.2;0
+2024-09-21;September;9;Tarde;OP06;Receção;PLT01435;Doca 2;Zona D;Travão;15.4;0
+2024-09-22;September;9;Manhã;OP05;Armazenagem;PLT01436;Zona B;Doca 2;Painel;8.8;0
+2024-09-22;September;9;Tarde;OP07;Receção;PLT01437;Zona A;Zona C;Motor;18.7;0
+2024-09-22;September;9;Manhã;OP01;Picking;PLT01438;Zona B;Zona A;Caixa de Velocidades;11.8;0
+2024-09-23;September;9;Manhã;OP07;Armazenagem;PLT01439;Zona A;Zona C;Travão;11.1;0
+2024-09-23;September;9;Noite;OP05;Picking;PLT01440;Zona B;Zona C;Painel;13.8;0
+2024-09-23;September;9;Noite;OP05;Expedição;PLT01441;Zona A;Zona C;Caixa de Velocidades;31.8;0
+2024-09-24;September;9;Noite;OP08;Expedição;PLT01442;Doca 2;Zona B;Chassis;14.5;0
+2024-09-24;September;9;Manhã;OP03;Armazenagem;PLT01443;Zona D;Zona B;Motor;17.3;0
+2024-09-24;September;9;Tarde;OP06;Receção;PLT01444;Zona C;Zona A;Chassis;21.4;0
+2024-09-24;September;9;Manhã;OP06;Transferência;PLT01445;Doca 1;Zona A;Amortecedor;16.5;0
+2024-09-25;September;9;Tarde;OP02;Receção;PLT01446;Zona A;Doca 2;Travão;16.1;0
+2024-09-25;September;9;Manhã;OP03;Expedição;PLT01447;Zona A;Zona B;Painel;21.9;0
+2024-09-25;September;9;Tarde;OP08;Picking;PLT01448;Zona C;Doca 2;Painel;13.0;0
+2024-09-26;September;9;Tarde;OP06;Picking;PLT01449;Zona C;Zona D;Travão;13.9;0
+2024-09-26;September;9;Noite;OP08;Receção;PLT01450;Doca 2;Doca 1;Travão;31.4;0
+2024-09-26;September;9;Manhã;OP07;Expedição;PLT01451;Doca 2;Zona B;Painel;18.7;0
+2024-09-26;September;9;Manhã;OP07;Armazenagem;PLT01452;Doca 2;Zona A;Chassis;16.6;0
+2024-09-26;September;9;Tarde;OP02;Transferência;PLT01453;Doca 2;Doca 1;Amortecedor;16.6;0
+2024-09-27;September;9;Noite;OP03;Armazenagem;PLT01454;Doca 2;Zona C;Painel;19.1;0
+2024-09-27;September;9;Tarde;OP05;Armazenagem;PLT01455;Zona A;Doca 2;Caixa de Velocidades;8.8;0
+2024-09-27;September;9;Noite;OP02;Picking;PLT01456;Zona D;Doca 2;Jante;16.6;0
+2024-09-27;September;9;Tarde;OP02;Transferência;PLT01457;Zona D;Zona B;Amortecedor;14.6;0
+2024-09-27;September;9;Noite;OP05;Picking;PLT01458;Doca 2;Zona B;Painel;13.9;0
+2024-09-28;September;9;Manhã;OP05;Receção;PLT01459;Zona A;Zona C;Painel;16.9;0
+2024-09-28;September;9;Manhã;OP01;Picking;PLT01460;Zona A;Doca 1;Painel;11.4;0
+2024-09-28;September;9;Manhã;OP01;Armazenagem;PLT01461;Zona C;Zona D;Jante;13.6;0
+2024-09-28;September;9;Noite;OP03;Transferência;PLT01462;Doca 2;Zona C;Chassis;17.0;0
+2024-09-28;September;9;Manhã;OP07;Picking;PLT01463;Zona A;Zona D;Chassis;6.5;1
+2024-09-28;September;9;Tarde;OP04;Expedição;PLT01464;Doca 2;Zona D;Amortecedor;21.4;0
+2024-09-28;September;9;Manhã;OP05;Transferência;PLT01465;Doca 1;Zona C;Chassis;18.0;0
+2024-09-28;September;9;Noite;OP06;Expedição;PLT01466;Zona B;Zona C;Painel;13.6;0
+2024-09-28;September;9;Noite;OP04;Armazenagem;PLT01467;Zona A;Zona D;Caixa de Velocidades;25.6;0
+2024-09-29;September;9;Tarde;OP03;Armazenagem;PLT01468;Zona D;Zona A;Chassis;13.8;0
+2024-09-29;September;9;Noite;OP06;Picking;PLT01469;Doca 2;Zona C;Amortecedor;15.9;0
+2024-09-29;September;9;Tarde;OP07;Transferência;PLT01470;Zona D;Zona A;Caixa de Velocidades;15.6;1
+2024-09-30;September;9;Tarde;OP02;Expedição;PLT01471;Doca 1;Zona C;Jante;19.9;0
+2024-09-30;September;9;Noite;OP06;Receção;PLT01472;Doca 1;Doca 2;Painel;32.7;1
+2024-09-30;September;9;Tarde;OP03;Picking;PLT01473;Zona A;Doca 1;Jante;13.3;0
+2024-09-30;September;9;Noite;OP08;Expedição;PLT01474;Zona A;Zona B;Painel;20.6;0
+2024-09-30;September;9;Noite;OP02;Armazenagem;PLT01475;Zona A;Zona D;Caixa de Velocidades;15.3;0
+2024-10-01;October;10;Tarde;OP01;Receção;PLT01476;Doca 1;Doca 2;Travão;25.8;0
+2024-10-01;October;10;Noite;OP04;Picking;PLT01477;Doca 1;Zona D;Chassis;15.3;0
+2024-10-01;October;10;Noite;OP03;Armazenagem;PLT01478;Zona C;Zona A;Jante;22.2;0
+2024-10-01;October;10;Noite;OP04;Receção;PLT01479;Zona A;Zona C;Caixa de Velocidades;34.1;0
+2024-10-01;October;10;Noite;OP02;Armazenagem;PLT01480;Zona A;Doca 1;Motor;17.0;0
+2024-10-01;October;10;Tarde;OP07;Receção;PLT01481;Zona A;Zona D;Amortecedor;28.8;0
+2024-10-02;October;10;Manhã;OP04;Expedição;PLT01482;Doca 1;Zona C;Jante;12.5;0
+2024-10-02;October;10;Tarde;OP02;Picking;PLT01483;Doca 2;Zona A;Chassis;10.4;0
+2024-10-02;October;10;Noite;OP04;Armazenagem;PLT01484;Doca 2;Doca 1;Chassis;10.2;0
+2024-10-02;October;10;Tarde;OP05;Picking;PLT01485;Doca 1;Zona D;Painel;8.5;0
+2024-10-02;October;10;Tarde;OP07;Picking;PLT01486;Zona A;Doca 1;Amortecedor;8.8;0
+2024-10-02;October;10;Manhã;OP01;Armazenagem;PLT01487;Zona A;Doca 2;Amortecedor;13.6;1
+2024-10-02;October;10;Tarde;OP01;Picking;PLT01488;Doca 2;Doca 1;Amortecedor;11.7;0
+2024-10-03;October;10;Tarde;OP03;Picking;PLT01489;Doca 2;Zona D;Painel;9.0;1
+2024-10-03;October;10;Manhã;OP06;Picking;PLT01490;Doca 1;Zona B;Painel;9.5;0
+2024-10-03;October;10;Noite;OP07;Picking;PLT01491;Zona B;Zona C;Painel;9.2;0
+2024-10-03;October;10;Noite;OP06;Picking;PLT01492;Zona B;Zona D;Jante;10.7;0
+2024-10-03;October;10;Tarde;OP07;Receção;PLT01493;Doca 2;Zona D;Amortecedor;17.1;0
+2024-10-03;October;10;Noite;OP03;Picking;PLT01494;Doca 1;Doca 2;Painel;7.5;0
+2024-10-03;October;10;Tarde;OP06;Picking;PLT01495;Zona D;Zona A;Motor;10.9;1
+2024-10-03;October;10;Noite;OP03;Armazenagem;PLT01496;Doca 2;Zona A;Amortecedor;20.7;0
+2024-10-03;October;10;Tarde;OP06;Expedição;PLT01497;Doca 2;Zona B;Motor;20.7;0
+2024-10-03;October;10;Manhã;OP07;Expedição;PLT01498;Zona D;Zona A;Motor;18.1;0
+2024-10-03;October;10;Manhã;OP01;Expedição;PLT01499;Zona A;Doca 1;Jante;16.8;0
+2024-10-04;October;10;Noite;OP01;Transferência;PLT01500;Zona C;Zona A;Travão;19.8;0
+2024-10-04;October;10;Manhã;OP04;Armazenagem;PLT01501;Zona D;Doca 1;Travão;15.3;0
+2024-10-04;October;10;Manhã;OP03;Picking;PLT01502;Doca 1;Zona B;Motor;9.8;0
+2024-10-04;October;10;Noite;OP02;Armazenagem;PLT01503;Zona B;Zona A;Painel;10.5;0
+2024-10-05;October;10;Noite;OP02;Armazenagem;PLT01504;Doca 2;Doca 1;Amortecedor;15.5;0
+2024-10-05;October;10;Manhã;OP08;Picking;PLT01505;Zona C;Doca 2;Caixa de Velocidades;8.9;0
+2024-10-05;October;10;Manhã;OP08;Picking;PLT01506;Zona D;Zona A;Caixa de Velocidades;9.1;0
+2024-10-05;October;10;Noite;OP05;Receção;PLT01507;Zona D;Zona B;Motor;28.9;0
+2024-10-06;October;10;Tarde;OP01;Armazenagem;PLT01508;Zona C;Zona D;Amortecedor;15.4;0
+2024-10-06;October;10;Manhã;OP03;Transferência;PLT01509;Zona A;Doca 2;Caixa de Velocidades;13.7;0
+2024-10-06;October;10;Noite;OP05;Armazenagem;PLT01510;Zona A;Doca 2;Travão;22.2;0
+2024-10-06;October;10;Noite;OP08;Transferência;PLT01511;Zona C;Zona A;Motor;19.1;0
+2024-10-06;October;10;Tarde;OP04;Armazenagem;PLT01512;Zona A;Zona C;Chassis;17.9;0
+2024-10-07;October;10;Noite;OP06;Transferência;PLT01513;Doca 2;Zona A;Chassis;21.0;0
+2024-10-07;October;10;Noite;OP01;Armazenagem;PLT01514;Zona A;Doca 1;Caixa de Velocidades;10.4;0
+2024-10-07;October;10;Manhã;OP08;Transferência;PLT01515;Zona C;Zona A;Motor;9.2;1
+2024-10-07;October;10;Noite;OP04;Picking;PLT01516;Zona D;Doca 1;Painel;6.8;0
+2024-10-08;October;10;Manhã;OP01;Transferência;PLT01517;Zona A;Zona C;Caixa de Velocidades;14.1;0
+2024-10-08;October;10;Tarde;OP01;Picking;PLT01518;Zona A;Doca 1;Jante;13.5;0
+2024-10-08;October;10;Manhã;OP07;Expedição;PLT01519;Doca 1;Zona B;Motor;14.5;0
+2024-10-08;October;10;Noite;OP06;Armazenagem;PLT01520;Zona C;Doca 1;Motor;24.8;0
+2024-10-08;October;10;Manhã;OP01;Armazenagem;PLT01521;Doca 2;Doca 1;Caixa de Velocidades;9.2;0
+2024-10-09;October;10;Manhã;OP04;Expedição;PLT01522;Zona A;Zona B;Chassis;25.9;0
+2024-10-09;October;10;Tarde;OP01;Armazenagem;PLT01523;Doca 1;Zona B;Painel;13.0;0
+2024-10-09;October;10;Tarde;OP08;Picking;PLT01524;Doca 2;Zona A;Motor;6.5;0
+2024-10-09;October;10;Noite;OP04;Picking;PLT01525;Doca 2;Zona C;Jante;11.9;0
+2024-10-09;October;10;Noite;OP05;Transferência;PLT01526;Doca 1;Zona C;Jante;11.8;0
+2024-10-09;October;10;Noite;OP05;Armazenagem;PLT01527;Doca 1;Doca 2;Motor;14.6;1
+2024-10-09;October;10;Tarde;OP08;Armazenagem;PLT01528;Zona B;Zona C;Jante;12.5;0
+2024-10-09;October;10;Manhã;OP05;Expedição;PLT01529;Zona B;Zona A;Painel;23.7;0
+2024-10-09;October;10;Manhã;OP01;Transferência;PLT01530;Doca 2;Zona D;Travão;12.9;0
+2024-10-10;October;10;Manhã;OP01;Picking;PLT01531;Zona A;Zona D;Painel;8.3;0
+2024-10-10;October;10;Tarde;OP02;Receção;PLT01532;Doca 1;Zona D;Amortecedor;24.7;1
+2024-10-10;October;10;Tarde;OP07;Picking;PLT01533;Zona B;Zona C;Amortecedor;11.9;0
+2024-10-10;October;10;Tarde;OP01;Picking;PLT01534;Zona A;Doca 2;Jante;8.0;0
+2024-10-10;October;10;Manhã;OP06;Transferência;PLT01535;Zona C;Doca 2;Chassis;11.5;0
+2024-10-10;October;10;Tarde;OP07;Expedição;PLT01536;Doca 2;Zona A;Jante;12.5;0
+2024-10-10;October;10;Tarde;OP05;Expedição;PLT01537;Doca 1;Zona D;Amortecedor;13.5;0
+2024-10-10;October;10;Noite;OP05;Armazenagem;PLT01538;Zona D;Doca 1;Travão;20.9;0
+2024-10-10;October;10;Manhã;OP03;Transferência;PLT01539;Zona C;Zona D;Motor;9.0;0
+2024-10-10;October;10;Noite;OP05;Armazenagem;PLT01540;Zona D;Zona A;Caixa de Velocidades;18.4;0
+2024-10-11;October;10;Tarde;OP05;Expedição;PLT01541;Doca 1;Zona A;Motor;22.2;0
+2024-10-11;October;10;Noite;OP06;Expedição;PLT01542;Zona B;Doca 1;Amortecedor;14.7;1
+2024-10-11;October;10;Manhã;OP08;Receção;PLT01543;Zona C;Doca 1;Travão;23.8;0
+2024-10-11;October;10;Manhã;OP07;Receção;PLT01544;Zona A;Zona D;Caixa de Velocidades;17.7;0
+2024-10-11;October;10;Manhã;OP08;Armazenagem;PLT01545;Zona C;Zona D;Jante;21.1;0
+2024-10-12;October;10;Manhã;OP03;Receção;PLT01546;Doca 1;Zona A;Chassis;22.2;0
+2024-10-12;October;10;Manhã;OP03;Picking;PLT01547;Zona D;Doca 2;Painel;12.7;0
+2024-10-12;October;10;Noite;OP04;Receção;PLT01548;Doca 2;Zona C;Painel;28.2;1
+2024-10-12;October;10;Tarde;OP01;Picking;PLT01549;Zona C;Zona A;Motor;6.0;0
+2024-10-12;October;10;Manhã;OP02;Armazenagem;PLT01550;Zona C;Doca 2;Painel;16.8;0
+2024-10-12;October;10;Noite;OP07;Receção;PLT01551;Zona D;Zona C;Chassis;37.7;1
+2024-10-13;October;10;Noite;OP06;Armazenagem;PLT01552;Zona D;Zona C;Amortecedor;19.6;0
+2024-10-13;October;10;Tarde;OP01;Armazenagem;PLT01553;Zona A;Zona D;Chassis;19.2;0
+2024-10-13;October;10;Manhã;OP02;Picking;PLT01554;Zona C;Doca 2;Travão;13.4;0
+2024-10-13;October;10;Noite;OP06;Transferência;PLT01555;Zona D;Doca 2;Motor;11.4;0
+2024-10-14;October;10;Manhã;OP07;Expedição;PLT01556;Doca 2;Zona A;Motor;14.0;0
+2024-10-14;October;10;Manhã;OP07;Picking;PLT01557;Zona A;Doca 2;Jante;11.0;0
+2024-10-14;October;10;Tarde;OP08;Armazenagem;PLT01558;Zona B;Doca 2;Painel;13.8;0
+2024-10-14;October;10;Tarde;OP04;Expedição;PLT01559;Zona C;Zona B;Amortecedor;24.4;0
+2024-10-14;October;10;Manhã;OP04;Picking;PLT01560;Zona D;Zona C;Motor;13.5;0
+2024-10-14;October;10;Noite;OP02;Transferência;PLT01561;Doca 2;Zona D;Caixa de Velocidades;13.1;0
+2024-10-14;October;10;Tarde;OP04;Picking;PLT01562;Zona B;Doca 2;Chassis;7.7;0
+2024-10-15;October;10;Tarde;OP03;Picking;PLT01563;Zona C;Zona D;Painel;12.5;0
+2024-10-15;October;10;Tarde;OP07;Picking;PLT01564;Zona B;Doca 2;Amortecedor;8.0;0
+2024-10-15;October;10;Manhã;OP03;Expedição;PLT01565;Zona A;Zona C;Motor;24.1;0
+2024-10-15;October;10;Noite;OP08;Expedição;PLT01566;Zona B;Zona A;Jante;21.0;0
+2024-10-15;October;10;Noite;OP03;Transferência;PLT01567;Zona B;Doca 2;Jante;17.2;0
+2024-10-16;October;10;Tarde;OP07;Armazenagem;PLT01568;Zona D;Doca 2;Chassis;9.7;0
+2024-10-16;October;10;Manhã;OP06;Expedição;PLT01569;Zona C;Doca 2;Caixa de Velocidades;20.8;0
+2024-10-16;October;10;Noite;OP01;Receção;PLT01570;Zona C;Doca 1;Amortecedor;25.9;0
+2024-10-16;October;10;Noite;OP07;Armazenagem;PLT01571;Zona D;Zona B;Travão;19.4;0
+2024-10-16;October;10;Noite;OP02;Armazenagem;PLT01572;Zona A;Doca 2;Caixa de Velocidades;12.7;0
+2024-10-16;October;10;Noite;OP08;Armazenagem;PLT01573;Zona D;Zona B;Caixa de Velocidades;21.8;0
+2024-10-16;October;10;Tarde;OP02;Armazenagem;PLT01574;Zona D;Zona C;Motor;19.8;0
+2024-10-17;October;10;Noite;OP07;Armazenagem;PLT01575;Zona D;Zona C;Jante;13.5;0
+2024-10-17;October;10;Manhã;OP01;Expedição;PLT01576;Doca 2;Zona B;Amortecedor;12.1;0
+2024-10-17;October;10;Noite;OP06;Receção;PLT01577;Zona C;Zona B;Motor;15.7;0
+2024-10-18;October;10;Tarde;OP08;Armazenagem;PLT01578;Zona B;Zona D;Painel;16.9;0
+2024-10-18;October;10;Manhã;OP04;Picking;PLT01579;Zona B;Zona A;Chassis;10.9;0
+2024-10-18;October;10;Noite;OP03;Receção;PLT01580;Zona A;Doca 2;Caixa de Velocidades;28.1;0
+2024-10-18;October;10;Manhã;OP08;Expedição;PLT01581;Zona A;Zona D;Chassis;14.3;0
+2024-10-18;October;10;Noite;OP07;Expedição;PLT01582;Doca 1;Zona B;Jante;20.3;0
+2024-10-19;October;10;Manhã;OP02;Picking;PLT01583;Zona D;Doca 1;Painel;10.8;0
+2024-10-19;October;10;Manhã;OP05;Expedição;PLT01584;Zona A;Zona D;Jante;18.7;0
+2024-10-19;October;10;Manhã;OP02;Armazenagem;PLT01585;Doca 1;Zona C;Painel;21.4;0
+2024-10-19;October;10;Noite;OP02;Expedição;PLT01586;Zona C;Zona A;Amortecedor;15.3;0
+2024-10-19;October;10;Noite;OP06;Armazenagem;PLT01587;Doca 1;Zona A;Travão;21.1;0
+2024-10-20;October;10;Manhã;OP03;Picking;PLT01588;Zona B;Zona C;Painel;9.2;0
+2024-10-20;October;10;Tarde;OP03;Expedição;PLT01589;Zona C;Zona B;Chassis;17.6;0
+2024-10-20;October;10;Manhã;OP04;Receção;PLT01590;Zona A;Doca 1;Caixa de Velocidades;26.8;0
+2024-10-21;October;10;Noite;OP03;Receção;PLT01591;Doca 2;Zona C;Caixa de Velocidades;31.6;0
+2024-10-21;October;10;Noite;OP04;Picking;PLT01592;Zona D;Doca 2;Travão;17.2;0
+2024-10-21;October;10;Tarde;OP04;Expedição;PLT01593;Doca 2;Zona D;Amortecedor;12.6;0
+2024-10-21;October;10;Tarde;OP06;Picking;PLT01594;Zona C;Zona A;Chassis;6.5;0
+2024-10-21;October;10;Tarde;OP07;Transferência;PLT01595;Zona C;Zona B;Travão;15.0;0
+2024-10-21;October;10;Manhã;OP08;Transferência;PLT01596;Doca 2;Zona A;Painel;13.4;0
+2024-10-22;October;10;Noite;OP03;Expedição;PLT01597;Zona D;Doca 1;Caixa de Velocidades;18.0;0
+2024-10-22;October;10;Manhã;OP01;Armazenagem;PLT01598;Doca 1;Zona B;Jante;9.4;0
+2024-10-22;October;10;Manhã;OP06;Armazenagem;PLT01599;Zona C;Doca 1;Amortecedor;9.5;0
+2024-10-22;October;10;Tarde;OP07;Armazenagem;PLT01600;Zona A;Zona D;Amortecedor;20.2;0
+2024-10-22;October;10;Tarde;OP01;Armazenagem;PLT01601;Zona D;Zona B;Caixa de Velocidades;10.9;0
+2024-10-22;October;10;Noite;OP04;Expedição;PLT01602;Zona A;Doca 2;Caixa de Velocidades;19.0;0
+2024-10-23;October;10;Noite;OP01;Transferência;PLT01603;Zona A;Doca 1;Motor;11.4;0
+2024-10-23;October;10;Tarde;OP06;Expedição;PLT01604;Doca 1;Zona A;Travão;16.4;0
+2024-10-23;October;10;Manhã;OP06;Picking;PLT01605;Zona B;Doca 2;Amortecedor;6.2;0
+2024-10-23;October;10;Manhã;OP05;Expedição;PLT01606;Zona C;Zona D;Amortecedor;19.1;0
+2024-10-23;October;10;Noite;OP04;Transferência;PLT01607;Zona A;Zona B;Jante;9.3;0
+2024-10-23;October;10;Manhã;OP07;Expedição;PLT01608;Zona A;Zona C;Painel;23.7;0
+2024-10-23;October;10;Manhã;OP04;Receção;PLT01609;Doca 2;Zona A;Jante;17.2;0
+2024-10-24;October;10;Noite;OP07;Receção;PLT01610;Doca 2;Zona C;Jante;28.0;0
+2024-10-24;October;10;Manhã;OP07;Receção;PLT01611;Doca 2;Doca 1;Caixa de Velocidades;30.0;0
+2024-10-24;October;10;Manhã;OP07;Armazenagem;PLT01612;Doca 1;Zona C;Jante;17.0;0
+2024-10-25;October;10;Noite;OP01;Armazenagem;PLT01613;Zona D;Zona B;Motor;18.5;0
+2024-10-25;October;10;Noite;OP08;Armazenagem;PLT01614;Zona D;Zona A;Chassis;15.2;0
+2024-10-25;October;10;Noite;OP05;Picking;PLT01615;Doca 2;Doca 1;Caixa de Velocidades;10.2;0
+2024-10-25;October;10;Manhã;OP08;Expedição;PLT01616;Zona C;Doca 2;Travão;21.5;0
+2024-10-25;October;10;Manhã;OP01;Armazenagem;PLT01617;Zona B;Doca 1;Painel;21.5;0
+2024-10-26;October;10;Manhã;OP05;Armazenagem;PLT01618;Doca 2;Zona A;Motor;17.1;0
+2024-10-26;October;10;Manhã;OP08;Picking;PLT01619;Zona A;Zona C;Amortecedor;10.5;0
+2024-10-26;October;10;Tarde;OP04;Receção;PLT01620;Zona D;Zona C;Amortecedor;27.1;0
+2024-10-26;October;10;Tarde;OP03;Receção;PLT01621;Doca 2;Doca 1;Caixa de Velocidades;21.8;0
+2024-10-26;October;10;Manhã;OP05;Picking;PLT01622;Doca 1;Zona D;Caixa de Velocidades;6.1;0
+2024-10-26;October;10;Noite;OP04;Armazenagem;PLT01623;Doca 2;Zona D;Caixa de Velocidades;19.0;0
+2024-10-27;October;10;Noite;OP02;Transferência;PLT01624;Zona D;Zona A;Amortecedor;21.0;0
+2024-10-27;October;10;Manhã;OP03;Picking;PLT01625;Zona A;Zona C;Chassis;7.1;0
+2024-10-27;October;10;Manhã;OP01;Expedição;PLT01626;Zona D;Zona B;Travão;21.9;0
+2024-10-27;October;10;Tarde;OP03;Expedição;PLT01627;Doca 1;Zona D;Amortecedor;13.8;1
+2024-10-27;October;10;Manhã;OP07;Transferência;PLT01628;Doca 2;Zona C;Caixa de Velocidades;12.9;0
+2024-10-27;October;10;Tarde;OP03;Receção;PLT01629;Doca 1;Zona B;Jante;14.5;0
+2024-10-28;October;10;Noite;OP06;Picking;PLT01630;Zona C;Doca 1;Amortecedor;11.5;0
+2024-10-28;October;10;Tarde;OP03;Armazenagem;PLT01631;Doca 2;Zona D;Motor;18.4;0
+2024-10-28;October;10;Manhã;OP03;Picking;PLT01632;Zona A;Zona D;Travão;8.7;0
+2024-10-28;October;10;Noite;OP02;Picking;PLT01633;Zona C;Zona A;Motor;13.7;0
+2024-10-28;October;10;Noite;OP03;Receção;PLT01634;Doca 2;Doca 1;Chassis;34.0;0
+2024-10-28;October;10;Manhã;OP04;Armazenagem;PLT01635;Zona D;Doca 2;Travão;20.6;0
+2024-10-28;October;10;Noite;OP07;Transferência;PLT01636;Doca 1;Doca 2;Travão;11.5;0
+2024-10-28;October;10;Manhã;OP03;Receção;PLT01637;Zona B;Zona D;Chassis;20.5;0
+2024-10-29;October;10;Manhã;OP03;Expedição;PLT01638;Doca 1;Zona D;Painel;13.0;0
+2024-10-29;October;10;Noite;OP05;Transferência;PLT01639;Doca 2;Doca 1;Travão;21.5;0
+2024-10-29;October;10;Manhã;OP03;Receção;PLT01640;Zona B;Zona C;Motor;31.0;0
+2024-10-30;October;10;Noite;OP03;Receção;PLT01641;Zona D;Zona A;Painel;27.9;0
+2024-10-30;October;10;Manhã;OP03;Picking;PLT01642;Zona D;Doca 1;Travão;13.0;0
+2024-10-30;October;10;Tarde;OP02;Armazenagem;PLT01643;Zona D;Doca 1;Jante;15.3;0
+2024-10-30;October;10;Tarde;OP06;Armazenagem;PLT01644;Doca 1;Zona C;Caixa de Velocidades;16.6;0
+2024-10-30;October;10;Noite;OP04;Transferência;PLT01645;Doca 2;Zona C;Travão;9.6;0
+2024-10-31;October;10;Tarde;OP08;Picking;PLT01646;Zona C;Zona A;Caixa de Velocidades;12.2;0
+2024-10-31;October;10;Noite;OP06;Armazenagem;PLT01647;Zona C;Doca 1;Jante;12.1;0
+2024-10-31;October;10;Noite;OP07;Armazenagem;PLT01648;Doca 1;Zona B;Amortecedor;23.2;0
+2024-10-31;October;10;Noite;OP01;Armazenagem;PLT01649;Zona C;Doca 2;Chassis;22.5;1
+2024-10-31;October;10;Tarde;OP06;Receção;PLT01650;Zona C;Zona D;Caixa de Velocidades;26.6;0
+2024-10-31;October;10;Noite;OP05;Receção;PLT01651;Zona C;Doca 1;Amortecedor;16.0;1
+2024-10-31;October;10;Noite;OP05;Armazenagem;PLT01652;Zona A;Doca 2;Jante;14.9;1
+2024-11-01;November;11;Noite;OP08;Transferência;PLT01653;Doca 2;Zona D;Amortecedor;11.9;0
+2024-11-01;November;11;Noite;OP02;Receção;PLT01654;Zona A;Doca 2;Travão;23.7;0
+2024-11-01;November;11;Noite;OP03;Expedição;PLT01655;Zona B;Zona A;Amortecedor;14.3;0
+2024-11-01;November;11;Manhã;OP01;Picking;PLT01656;Doca 2;Zona A;Painel;13.8;0
+2024-11-01;November;11;Noite;OP05;Transferência;PLT01657;Zona B;Doca 2;Travão;15.7;1
+2024-11-01;November;11;Noite;OP06;Expedição;PLT01658;Zona B;Doca 2;Travão;18.6;0
+2024-11-01;November;11;Noite;OP01;Transferência;PLT01659;Zona D;Doca 1;Jante;13.6;0
+2024-11-01;November;11;Manhã;OP02;Armazenagem;PLT01660;Doca 1;Zona B;Travão;14.3;0
+2024-11-01;November;11;Manhã;OP08;Receção;PLT01661;Doca 1;Zona B;Travão;24.5;0
+2024-11-01;November;11;Manhã;OP01;Armazenagem;PLT01662;Doca 1;Zona C;Motor;15.2;0
+2024-11-01;November;11;Noite;OP02;Picking;PLT01663;Zona D;Zona A;Motor;16.4;0
+2024-11-02;November;11;Manhã;OP02;Armazenagem;PLT01664;Doca 1;Zona A;Jante;15.0;0
+2024-11-02;November;11;Manhã;OP04;Picking;PLT01665;Zona D;Zona A;Travão;14.3;0
+2024-11-02;November;11;Tarde;OP04;Expedição;PLT01666;Doca 2;Zona B;Painel;24.5;0
+2024-11-02;November;11;Noite;OP05;Armazenagem;PLT01667;Zona B;Doca 2;Painel;13.4;0
+2024-11-02;November;11;Manhã;OP05;Expedição;PLT01668;Zona B;Zona D;Painel;25.9;0
+2024-11-03;November;11;Tarde;OP02;Picking;PLT01669;Doca 1;Zona C;Painel;6.6;0
+2024-11-03;November;11;Noite;OP08;Expedição;PLT01670;Doca 2;Zona B;Motor;28.8;0
+2024-11-04;November;11;Noite;OP07;Armazenagem;PLT01671;Doca 1;Zona B;Travão;16.1;0
+2024-11-04;November;11;Noite;OP05;Armazenagem;PLT01672;Doca 2;Doca 1;Caixa de Velocidades;24.0;0
+2024-11-04;November;11;Tarde;OP02;Picking;PLT01673;Zona B;Zona D;Chassis;13.2;0
+2024-11-04;November;11;Manhã;OP02;Picking;PLT01674;Doca 2;Zona B;Amortecedor;12.7;0
+2024-11-05;November;11;Noite;OP06;Armazenagem;PLT01675;Zona D;Doca 2;Motor;22.6;0
+2024-11-05;November;11;Manhã;OP06;Expedição;PLT01676;Zona A;Zona C;Amortecedor;15.5;0
+2024-11-05;November;11;Tarde;OP02;Armazenagem;PLT01677;Zona C;Zona D;Chassis;9.5;0
+2024-11-05;November;11;Manhã;OP01;Picking;PLT01678;Doca 1;Zona D;Caixa de Velocidades;9.1;0
+2024-11-05;November;11;Tarde;OP07;Picking;PLT01679;Zona B;Zona D;Travão;7.1;0
+2024-11-05;November;11;Tarde;OP08;Picking;PLT01680;Zona C;Zona A;Chassis;11.7;0
+2024-11-06;November;11;Noite;OP02;Picking;PLT01681;Zona C;Doca 2;Amortecedor;10.4;0
+2024-11-06;November;11;Manhã;OP03;Transferência;PLT01682;Doca 1;Doca 2;Chassis;17.7;0
+2024-11-06;November;11;Noite;OP03;Receção;PLT01683;Zona C;Zona A;Motor;30.3;0
+2024-11-06;November;11;Manhã;OP06;Picking;PLT01684;Zona B;Doca 1;Motor;12.8;0
+2024-11-06;November;11;Manhã;OP03;Armazenagem;PLT01685;Zona A;Zona C;Chassis;10.1;0
+2024-11-06;November;11;Tarde;OP02;Expedição;PLT01686;Zona B;Doca 2;Jante;24.7;0
+2024-11-06;November;11;Manhã;OP08;Armazenagem;PLT01687;Zona A;Doca 1;Caixa de Velocidades;20.6;0
+2024-11-06;November;11;Noite;OP04;Transferência;PLT01688;Doca 2;Zona D;Jante;14.8;0
+2024-11-06;November;11;Manhã;OP02;Armazenagem;PLT01689;Zona C;Zona B;Amortecedor;16.4;0
+2024-11-07;November;11;Tarde;OP07;Picking;PLT01690;Doca 1;Zona A;Painel;12.3;0
+2024-11-07;November;11;Noite;OP01;Armazenagem;PLT01691;Doca 1;Zona B;Jante;12.8;0
+2024-11-07;November;11;Tarde;OP06;Picking;PLT01692;Zona A;Doca 2;Caixa de Velocidades;10.0;0
+2024-11-07;November;11;Manhã;OP04;Receção;PLT01693;Zona B;Zona A;Chassis;20.5;0
+2024-11-07;November;11;Manhã;OP06;Armazenagem;PLT01694;Zona B;Doca 1;Chassis;10.3;0
+2024-11-07;November;11;Tarde;OP08;Receção;PLT01695;Zona D;Zona B;Chassis;19.9;0
+2024-11-08;November;11;Noite;OP02;Picking;PLT01696;Zona A;Zona D;Travão;7.4;0
+2024-11-08;November;11;Noite;OP07;Expedição;PLT01697;Zona A;Zona C;Painel;13.1;0
+2024-11-08;November;11;Noite;OP07;Picking;PLT01698;Zona A;Doca 1;Travão;8.1;0
+2024-11-08;November;11;Tarde;OP07;Expedição;PLT01699;Zona C;Doca 1;Painel;26.4;0
+2024-11-08;November;11;Manhã;OP08;Picking;PLT01700;Zona D;Zona C;Jante;10.4;0
+2024-11-08;November;11;Tarde;OP02;Expedição;PLT01701;Zona D;Doca 2;Jante;26.4;0
+2024-11-08;November;11;Noite;OP02;Armazenagem;PLT01702;Zona C;Doca 2;Painel;16.9;0
+2024-11-09;November;11;Noite;OP08;Picking;PLT01703;Zona D;Zona C;Motor;10.0;0
+2024-11-09;November;11;Tarde;OP08;Armazenagem;PLT01704;Doca 1;Zona C;Painel;15.1;0
+2024-11-10;November;11;Noite;OP05;Expedição;PLT01705;Zona A;Doca 2;Painel;21.3;0
+2024-11-10;November;11;Tarde;OP07;Receção;PLT01706;Zona C;Zona D;Travão;14.7;1
+2024-11-10;November;11;Manhã;OP06;Expedição;PLT01707;Doca 1;Zona D;Chassis;21.1;0
+2024-11-11;November;11;Noite;OP02;Receção;PLT01708;Zona B;Doca 1;Amortecedor;20.3;0
+2024-11-11;November;11;Tarde;OP08;Picking;PLT01709;Zona B;Doca 2;Caixa de Velocidades;11.1;0
+2024-11-11;November;11;Manhã;OP06;Armazenagem;PLT01710;Zona B;Doca 2;Travão;17.0;0
+2024-11-11;November;11;Manhã;OP07;Picking;PLT01711;Doca 2;Zona A;Painel;6.9;0
+2024-11-12;November;11;Noite;OP05;Picking;PLT01712;Zona A;Zona C;Travão;7.4;0
+2024-11-12;November;11;Noite;OP02;Expedição;PLT01713;Zona D;Zona A;Jante;28.1;0
+2024-11-12;November;11;Tarde;OP05;Picking;PLT01714;Doca 1;Zona B;Travão;9.6;0
+2024-11-12;November;11;Tarde;OP08;Armazenagem;PLT01715;Zona D;Zona C;Travão;9.2;0
+2024-11-12;November;11;Manhã;OP05;Picking;PLT01716;Zona A;Doca 2;Amortecedor;14.4;0
+2024-11-12;November;11;Noite;OP05;Armazenagem;PLT01717;Zona D;Zona B;Motor;11.0;0
+2024-11-13;November;11;Noite;OP03;Armazenagem;PLT01718;Zona D;Doca 2;Jante;21.1;0
+2024-11-13;November;11;Tarde;OP02;Armazenagem;PLT01719;Zona A;Zona D;Chassis;21.4;0
+2024-11-13;November;11;Tarde;OP08;Picking;PLT01720;Doca 2;Doca 1;Painel;7.7;0
+2024-11-13;November;11;Tarde;OP01;Armazenagem;PLT01721;Zona C;Zona D;Jante;10.3;0
+2024-11-13;November;11;Tarde;OP08;Armazenagem;PLT01722;Doca 2;Zona B;Travão;10.0;0
+2024-11-13;November;11;Tarde;OP01;Picking;PLT01723;Doca 1;Zona A;Travão;8.3;0
+2024-11-13;November;11;Tarde;OP02;Armazenagem;PLT01724;Doca 1;Zona C;Painel;9.7;0
+2024-11-14;November;11;Tarde;OP08;Picking;PLT01725;Zona A;Zona C;Caixa de Velocidades;11.7;0
+2024-11-14;November;11;Noite;OP06;Picking;PLT01726;Zona D;Zona A;Jante;7.4;0
+2024-11-14;November;11;Noite;OP08;Transferência;PLT01727;Zona D;Doca 2;Chassis;15.1;0
+2024-11-14;November;11;Manhã;OP02;Armazenagem;PLT01728;Zona B;Zona A;Caixa de Velocidades;21.6;0
+2024-11-14;November;11;Manhã;OP07;Picking;PLT01729;Zona C;Zona B;Amortecedor;12.8;0
+2024-11-15;November;11;Tarde;OP06;Expedição;PLT01730;Doca 2;Zona A;Travão;20.7;0
+2024-11-15;November;11;Noite;OP06;Picking;PLT01731;Doca 1;Zona D;Chassis;10.0;0
+2024-11-15;November;11;Tarde;OP08;Armazenagem;PLT01732;Zona D;Zona B;Jante;16.6;0
+2024-11-15;November;11;Tarde;OP01;Picking;PLT01733;Zona C;Doca 1;Travão;10.2;0
+2024-11-15;November;11;Manhã;OP07;Picking;PLT01734;Zona D;Doca 1;Amortecedor;9.3;0
+2024-11-16;November;11;Manhã;OP04;Receção;PLT01735;Doca 1;Doca 2;Motor;15.2;0
+2024-11-16;November;11;Noite;OP07;Transferência;PLT01736;Zona C;Doca 2;Chassis;20.1;0
+2024-11-16;November;11;Noite;OP08;Picking;PLT01737;Zona C;Zona A;Travão;11.5;0
+2024-11-16;November;11;Noite;OP07;Picking;PLT01738;Zona B;Zona C;Amortecedor;8.8;0
+2024-11-16;November;11;Manhã;OP03;Picking;PLT01739;Doca 2;Zona B;Painel;8.8;0
+2024-11-16;November;11;Manhã;OP01;Armazenagem;PLT01740;Zona D;Doca 1;Chassis;13.9;0
+2024-11-17;November;11;Tarde;OP04;Expedição;PLT01741;Zona D;Doca 2;Travão;24.2;0
+2024-11-17;November;11;Noite;OP06;Expedição;PLT01742;Zona B;Zona C;Amortecedor;27.1;0
+2024-11-17;November;11;Manhã;OP01;Expedição;PLT01743;Doca 2;Zona D;Jante;23.2;0
+2024-11-17;November;11;Tarde;OP07;Receção;PLT01744;Zona D;Zona C;Travão;12.8;0
+2024-11-17;November;11;Noite;OP01;Picking;PLT01745;Doca 2;Zona A;Painel;11.1;0
+2024-11-17;November;11;Noite;OP01;Armazenagem;PLT01746;Doca 2;Doca 1;Travão;17.7;0
+2024-11-17;November;11;Tarde;OP02;Receção;PLT01747;Zona C;Doca 2;Jante;13.0;0
+2024-11-18;November;11;Noite;OP03;Armazenagem;PLT01748;Doca 2;Zona C;Chassis;14.2;0
+2024-11-18;November;11;Tarde;OP04;Armazenagem;PLT01749;Zona C;Zona A;Amortecedor;18.4;0
+2024-11-18;November;11;Tarde;OP04;Expedição;PLT01750;Zona C;Zona D;Travão;12.8;0
+2024-11-19;November;11;Tarde;OP05;Picking;PLT01751;Doca 1;Zona A;Jante;10.3;0
+2024-11-19;November;11;Noite;OP05;Receção;PLT01752;Zona C;Doca 2;Painel;20.2;0
+2024-11-19;November;11;Tarde;OP03;Picking;PLT01753;Zona C;Doca 1;Travão;5.7;0
+2024-11-19;November;11;Tarde;OP03;Expedição;PLT01754;Doca 2;Zona B;Chassis;14.5;0
+2024-11-20;November;11;Tarde;OP05;Picking;PLT01755;Zona A;Zona C;Caixa de Velocidades;14.2;0
+2024-11-20;November;11;Noite;OP01;Armazenagem;PLT01756;Doca 2;Doca 1;Travão;22.8;0
+2024-11-20;November;11;Noite;OP07;Picking;PLT01757;Zona B;Zona D;Travão;16.9;0
+2024-11-20;November;11;Noite;OP06;Picking;PLT01758;Zona D;Doca 1;Travão;11.9;0
+2024-11-20;November;11;Noite;OP08;Armazenagem;PLT01759;Zona D;Zona A;Travão;11.8;0
+2024-11-20;November;11;Tarde;OP04;Armazenagem;PLT01760;Zona B;Zona C;Painel;15.6;0
+2024-11-20;November;11;Noite;OP02;Picking;PLT01761;Zona C;Doca 1;Amortecedor;11.5;0
+2024-11-21;November;11;Noite;OP01;Expedição;PLT01762;Doca 1;Zona B;Travão;29.3;0
+2024-11-21;November;11;Noite;OP01;Armazenagem;PLT01763;Zona A;Zona D;Caixa de Velocidades;11.6;1
+2024-11-21;November;11;Noite;OP02;Transferência;PLT01764;Zona A;Doca 1;Caixa de Velocidades;14.8;0
+2024-11-21;November;11;Manhã;OP05;Expedição;PLT01765;Zona B;Zona C;Chassis;13.0;0
+2024-11-21;November;11;Tarde;OP03;Receção;PLT01766;Doca 1;Zona C;Caixa de Velocidades;19.0;0
+2024-11-21;November;11;Noite;OP04;Expedição;PLT01767;Zona A;Zona C;Caixa de Velocidades;27.2;0
+2024-11-21;November;11;Manhã;OP04;Armazenagem;PLT01768;Doca 1;Zona D;Amortecedor;14.7;0
+2024-11-22;November;11;Manhã;OP06;Expedição;PLT01769;Zona A;Zona C;Amortecedor;16.7;0
+2024-11-22;November;11;Manhã;OP08;Armazenagem;PLT01770;Doca 1;Doca 2;Chassis;13.6;0
+2024-11-22;November;11;Tarde;OP01;Picking;PLT01771;Zona A;Doca 1;Jante;9.6;0
+2024-11-22;November;11;Noite;OP08;Transferência;PLT01772;Zona C;Doca 1;Caixa de Velocidades;18.8;0
+2024-11-22;November;11;Noite;OP03;Armazenagem;PLT01773;Zona D;Doca 2;Painel;24.2;0
+2024-11-23;November;11;Tarde;OP05;Expedição;PLT01774;Zona B;Zona D;Painel;26.3;0
+2024-11-23;November;11;Noite;OP05;Picking;PLT01775;Zona A;Zona C;Amortecedor;15.0;1
+2024-11-23;November;11;Noite;OP08;Picking;PLT01776;Zona B;Zona A;Jante;10.1;0
+2024-11-23;November;11;Tarde;OP02;Transferência;PLT01777;Zona D;Zona C;Travão;14.6;0
+2024-11-23;November;11;Manhã;OP04;Expedição;PLT01778;Zona B;Zona C;Painel;17.7;0
+2024-11-23;November;11;Tarde;OP08;Receção;PLT01779;Zona C;Doca 2;Chassis;17.6;0
+2024-11-24;November;11;Manhã;OP06;Armazenagem;PLT01780;Zona D;Zona B;Jante;19.5;0
+2024-11-24;November;11;Noite;OP03;Armazenagem;PLT01781;Doca 1;Zona D;Travão;10.7;0
+2024-11-24;November;11;Tarde;OP05;Armazenagem;PLT01782;Zona C;Doca 1;Jante;20.3;0
+2024-11-24;November;11;Tarde;OP03;Armazenagem;PLT01783;Doca 2;Zona C;Jante;14.5;0
+2024-11-25;November;11;Tarde;OP05;Picking;PLT01784;Zona D;Doca 1;Motor;11.2;0
+2024-11-25;November;11;Tarde;OP01;Transferência;PLT01785;Zona C;Zona B;Amortecedor;14.3;0
+2024-11-25;November;11;Manhã;OP04;Armazenagem;PLT01786;Doca 2;Zona C;Painel;20.2;0
+2024-11-25;November;11;Manhã;OP06;Picking;PLT01787;Zona D;Zona C;Caixa de Velocidades;11.2;0
+2024-11-25;November;11;Manhã;OP04;Picking;PLT01788;Zona D;Zona C;Motor;11.0;0
+2024-11-25;November;11;Manhã;OP06;Expedição;PLT01789;Doca 2;Doca 1;Amortecedor;11.6;0
+2024-11-26;November;11;Manhã;OP07;Picking;PLT01790;Doca 2;Zona D;Chassis;10.2;0
+2024-11-26;November;11;Noite;OP07;Receção;PLT01791;Zona A;Zona D;Painel;18.7;0
+2024-11-26;November;11;Tarde;OP05;Receção;PLT01792;Zona B;Zona A;Painel;27.2;0
+2024-11-26;November;11;Noite;OP07;Expedição;PLT01793;Zona B;Doca 2;Painel;22.7;0
+2024-11-26;November;11;Noite;OP02;Picking;PLT01794;Zona C;Doca 2;Caixa de Velocidades;13.9;0
+2024-11-26;November;11;Tarde;OP05;Picking;PLT01795;Zona B;Zona A;Jante;6.0;0
+2024-11-26;November;11;Noite;OP06;Transferência;PLT01796;Zona C;Doca 1;Travão;9.5;0
+2024-11-26;November;11;Manhã;OP06;Picking;PLT01797;Zona D;Zona C;Painel;11.9;0
+2024-11-26;November;11;Noite;OP05;Armazenagem;PLT01798;Doca 2;Zona A;Chassis;11.2;0
+2024-11-27;November;11;Tarde;OP07;Armazenagem;PLT01799;Zona D;Zona A;Jante;9.3;0
+2024-11-27;November;11;Noite;OP06;Receção;PLT01800;Zona D;Zona A;Caixa de Velocidades;15.4;0
+2024-11-27;November;11;Tarde;OP08;Armazenagem;PLT01801;Zona C;Zona A;Travão;21.0;0
+2024-11-27;November;11;Manhã;OP02;Picking;PLT01802;Doca 1;Zona A;Caixa de Velocidades;12.1;0
+2024-11-27;November;11;Noite;OP04;Expedição;PLT01803;Doca 2;Zona D;Jante;19.6;0
+2024-11-27;November;11;Tarde;OP03;Picking;PLT01804;Zona A;Zona C;Travão;8.2;0
+2024-11-28;November;11;Tarde;OP07;Expedição;PLT01805;Zona D;Doca 2;Painel;16.3;1
+2024-11-28;November;11;Tarde;OP01;Receção;PLT01806;Zona C;Doca 1;Chassis;27.9;0
+2024-11-28;November;11;Manhã;OP06;Picking;PLT01807;Doca 2;Zona B;Jante;11.4;0
+2024-11-28;November;11;Tarde;OP03;Armazenagem;PLT01808;Zona B;Zona C;Painel;10.8;0
+2024-11-28;November;11;Manhã;OP01;Expedição;PLT01809;Doca 1;Zona C;Motor;13.4;0
+2024-11-28;November;11;Tarde;OP04;Picking;PLT01810;Zona B;Zona D;Chassis;6.5;0
+2024-11-29;November;11;Tarde;OP04;Transferência;PLT01811;Zona B;Zona D;Motor;14.3;0
+2024-11-29;November;11;Tarde;OP02;Expedição;PLT01812;Zona D;Zona A;Amortecedor;23.1;0
+2024-11-29;November;11;Noite;OP04;Armazenagem;PLT01813;Zona D;Doca 1;Amortecedor;14.3;0
+2024-11-29;November;11;Tarde;OP02;Receção;PLT01814;Zona B;Doca 2;Caixa de Velocidades;13.0;0
+2024-11-29;November;11;Manhã;OP03;Expedição;PLT01815;Zona A;Doca 1;Travão;11.9;0
+2024-11-29;November;11;Noite;OP06;Picking;PLT01816;Zona B;Zona A;Jante;16.9;0
+2024-11-29;November;11;Tarde;OP05;Picking;PLT01817;Zona D;Zona A;Motor;8.2;0
+2024-11-30;November;11;Tarde;OP07;Transferência;PLT01818;Zona A;Zona D;Painel;15.5;0
+2024-11-30;November;11;Manhã;OP07;Transferência;PLT01819;Doca 2;Zona C;Chassis;13.9;0
+2024-12-01;December;12;Manhã;OP07;Expedição;PLT01820;Zona A;Zona D;Travão;16.8;0
+2024-12-01;December;12;Tarde;OP01;Receção;PLT01821;Zona B;Zona C;Caixa de Velocidades;16.7;1
+2024-12-01;December;12;Noite;OP03;Receção;PLT01822;Zona D;Zona A;Motor;18.0;0
+2024-12-01;December;12;Manhã;OP05;Armazenagem;PLT01823;Zona D;Zona B;Amortecedor;16.5;0
+2024-12-01;December;12;Noite;OP03;Expedição;PLT01824;Doca 2;Zona B;Painel;27.9;0
+2024-12-01;December;12;Manhã;OP03;Receção;PLT01825;Zona B;Zona D;Amortecedor;25.3;0
+2024-12-01;December;12;Tarde;OP06;Receção;PLT01826;Zona A;Zona D;Motor;23.1;0
+2024-12-01;December;12;Manhã;OP03;Transferência;PLT01827;Zona A;Doca 2;Amortecedor;7.5;0
+2024-12-02;December;12;Noite;OP03;Armazenagem;PLT01828;Zona A;Zona D;Chassis;25.4;0
+2024-12-02;December;12;Manhã;OP02;Transferência;PLT01829;Zona D;Doca 1;Jante;15.8;0
+2024-12-02;December;12;Tarde;OP03;Expedição;PLT01830;Doca 2;Zona A;Painel;15.3;0
+2024-12-02;December;12;Tarde;OP03;Armazenagem;PLT01831;Doca 1;Zona C;Caixa de Velocidades;21.3;0
+2024-12-02;December;12;Manhã;OP08;Picking;PLT01832;Doca 1;Zona B;Chassis;10.9;0
+2024-12-02;December;12;Manhã;OP03;Armazenagem;PLT01833;Zona A;Zona B;Travão;16.1;0
+2024-12-03;December;12;Noite;OP02;Armazenagem;PLT01834;Zona C;Zona B;Travão;21.9;0
+2024-12-03;December;12;Tarde;OP08;Picking;PLT01835;Doca 1;Doca 2;Caixa de Velocidades;12.7;0
+2024-12-03;December;12;Tarde;OP03;Armazenagem;PLT01836;Zona C;Zona B;Caixa de Velocidades;17.1;0
+2024-12-03;December;12;Manhã;OP07;Picking;PLT01837;Zona B;Zona C;Motor;6.7;0
+2024-12-03;December;12;Manhã;OP04;Armazenagem;PLT01838;Zona C;Zona A;Caixa de Velocidades;12.9;0
+2024-12-03;December;12;Tarde;OP04;Picking;PLT01839;Doca 1;Zona D;Amortecedor;13.8;0
+2024-12-03;December;12;Tarde;OP05;Picking;PLT01840;Zona A;Zona D;Travão;7.6;0
+2024-12-03;December;12;Tarde;OP06;Transferência;PLT01841;Zona B;Zona D;Painel;11.1;0
+2024-12-04;December;12;Tarde;OP08;Picking;PLT01842;Doca 2;Zona C;Jante;9.4;0
+2024-12-04;December;12;Manhã;OP06;Picking;PLT01843;Zona A;Doca 2;Chassis;9.5;0
+2024-12-04;December;12;Tarde;OP02;Receção;PLT01844;Doca 2;Zona C;Chassis;24.7;0
+2024-12-04;December;12;Tarde;OP08;Picking;PLT01845;Zona A;Doca 2;Chassis;13.9;0
+2024-12-04;December;12;Noite;OP04;Receção;PLT01846;Doca 2;Zona B;Jante;20.8;1
+2024-12-04;December;12;Noite;OP06;Picking;PLT01847;Zona B;Doca 2;Jante;8.0;0
+2024-12-04;December;12;Manhã;OP06;Picking;PLT01848;Doca 2;Doca 1;Chassis;7.3;0
+2024-12-04;December;12;Manhã;OP03;Picking;PLT01849;Doca 1;Zona B;Jante;13.4;0
+2024-12-05;December;12;Noite;OP03;Picking;PLT01850;Doca 1;Zona D;Jante;13.5;0
+2024-12-05;December;12;Manhã;OP07;Armazenagem;PLT01851;Doca 1;Zona D;Amortecedor;12.2;0
+2024-12-05;December;12;Manhã;OP05;Receção;PLT01852;Zona C;Doca 2;Travão;28.8;0
+2024-12-05;December;12;Noite;OP02;Receção;PLT01853;Zona D;Zona B;Chassis;35.6;0
+2024-12-05;December;12;Manhã;OP04;Armazenagem;PLT01854;Zona B;Doca 1;Amortecedor;19.6;0
+2024-12-05;December;12;Manhã;OP06;Receção;PLT01855;Zona C;Zona B;Amortecedor;30.8;0
+2024-12-05;December;12;Noite;OP03;Armazenagem;PLT01856;Zona B;Zona D;Jante;14.1;0
+2024-12-05;December;12;Noite;OP02;Picking;PLT01857;Doca 1;Zona A;Jante;14.7;0
+2024-12-05;December;12;Tarde;OP04;Picking;PLT01858;Zona C;Zona A;Caixa de Velocidades;9.7;0
+2024-12-05;December;12;Tarde;OP03;Receção;PLT01859;Doca 2;Zona C;Painel;29.3;0
+2024-12-06;December;12;Manhã;OP07;Expedição;PLT01860;Zona C;Zona A;Travão;22.5;0
+2024-12-06;December;12;Noite;OP03;Expedição;PLT01861;Doca 2;Zona D;Jante;28.0;0
+2024-12-06;December;12;Noite;OP02;Receção;PLT01862;Doca 2;Doca 1;Caixa de Velocidades;30.7;0
+2024-12-06;December;12;Manhã;OP08;Expedição;PLT01863;Zona D;Doca 1;Motor;13.4;0
+2024-12-07;December;12;Tarde;OP05;Transferência;PLT01864;Doca 2;Doca 1;Painel;13.0;0
+2024-12-07;December;12;Tarde;OP06;Receção;PLT01865;Zona A;Doca 1;Chassis;32.1;0
+2024-12-07;December;12;Manhã;OP07;Picking;PLT01866;Zona A;Doca 1;Caixa de Velocidades;13.8;0
+2024-12-07;December;12;Noite;OP07;Picking;PLT01867;Doca 2;Zona D;Motor;7.2;0
+2024-12-07;December;12;Noite;OP02;Picking;PLT01868;Zona A;Zona C;Painel;8.5;0
+2024-12-07;December;12;Noite;OP07;Expedição;PLT01869;Doca 2;Zona A;Painel;15.2;0
+2024-12-08;December;12;Tarde;OP08;Picking;PLT01870;Doca 1;Zona A;Amortecedor;12.0;0
+2024-12-08;December;12;Noite;OP07;Picking;PLT01871;Zona A;Zona C;Caixa de Velocidades;15.4;0
+2024-12-08;December;12;Noite;OP06;Receção;PLT01872;Zona D;Zona A;Travão;20.2;0
+2024-12-08;December;12;Tarde;OP06;Expedição;PLT01873;Zona C;Zona D;Chassis;18.8;0
+2024-12-08;December;12;Manhã;OP06;Picking;PLT01874;Doca 2;Zona C;Jante;13.0;0
+2024-12-08;December;12;Manhã;OP06;Expedição;PLT01875;Zona C;Zona B;Jante;22.6;0
+2024-12-08;December;12;Manhã;OP06;Armazenagem;PLT01876;Doca 1;Zona B;Painel;15.6;0
+2024-12-09;December;12;Manhã;OP02;Picking;PLT01877;Zona C;Doca 2;Amortecedor;10.8;0
+2024-12-09;December;12;Tarde;OP04;Armazenagem;PLT01878;Doca 2;Zona D;Painel;15.1;0
+2024-12-09;December;12;Tarde;OP06;Expedição;PLT01879;Zona B;Zona D;Motor;15.4;0
+2024-12-09;December;12;Noite;OP05;Transferência;PLT01880;Doca 2;Doca 1;Painel;15.9;0
+2024-12-09;December;12;Noite;OP03;Armazenagem;PLT01881;Doca 2;Zona A;Chassis;21.0;0
+2024-12-09;December;12;Noite;OP07;Expedição;PLT01882;Zona B;Zona D;Caixa de Velocidades;29.9;0
+2024-12-09;December;12;Manhã;OP07;Receção;PLT01883;Doca 2;Zona C;Caixa de Velocidades;25.2;0
+2024-12-09;December;12;Manhã;OP06;Transferência;PLT01884;Zona D;Zona A;Chassis;15.4;0
+2024-12-09;December;12;Noite;OP05;Receção;PLT01885;Zona B;Zona C;Chassis;18.9;0
+2024-12-10;December;12;Tarde;OP04;Receção;PLT01886;Zona C;Zona B;Motor;21.7;0
+2024-12-10;December;12;Tarde;OP08;Picking;PLT01887;Doca 1;Doca 2;Chassis;5.7;0
+2024-12-10;December;12;Noite;OP07;Picking;PLT01888;Zona D;Zona C;Travão;9.3;0
+2024-12-10;December;12;Tarde;OP05;Picking;PLT01889;Zona C;Zona B;Painel;12.0;0
+2024-12-10;December;12;Manhã;OP03;Armazenagem;PLT01890;Doca 2;Zona B;Jante;21.5;0
+2024-12-11;December;12;Manhã;OP02;Transferência;PLT01891;Doca 1;Zona D;Caixa de Velocidades;8.1;0
+2024-12-11;December;12;Noite;OP04;Expedição;PLT01892;Doca 2;Doca 1;Jante;20.5;0
+2024-12-11;December;12;Tarde;OP05;Picking;PLT01893;Zona A;Doca 1;Caixa de Velocidades;12.6;0
+2024-12-11;December;12;Noite;OP07;Receção;PLT01894;Zona B;Zona A;Caixa de Velocidades;20.0;0
+2024-12-11;December;12;Noite;OP01;Expedição;PLT01895;Zona D;Zona B;Motor;23.6;0
+2024-12-11;December;12;Manhã;OP05;Picking;PLT01896;Doca 2;Zona A;Travão;12.1;0
+2024-12-11;December;12;Tarde;OP03;Transferência;PLT01897;Zona B;Doca 1;Painel;13.8;0
+2024-12-11;December;12;Noite;OP05;Armazenagem;PLT01898;Doca 1;Doca 2;Amortecedor;13.1;0
+2024-12-12;December;12;Noite;OP06;Expedição;PLT01899;Doca 1;Zona A;Travão;19.6;0
+2024-12-12;December;12;Noite;OP02;Expedição;PLT01900;Zona A;Doca 2;Motor;28.1;0
+2024-12-12;December;12;Noite;OP03;Expedição;PLT01901;Zona B;Doca 2;Jante;23.6;0
+2024-12-12;December;12;Manhã;OP03;Receção;PLT01902;Zona D;Zona A;Painel;12.7;0
+2024-12-12;December;12;Tarde;OP07;Expedição;PLT01903;Zona D;Doca 1;Chassis;23.1;0
+2024-12-12;December;12;Manhã;OP02;Armazenagem;PLT01904;Zona B;Doca 1;Painel;8.9;0
+2024-12-13;December;12;Manhã;OP05;Picking;PLT01905;Zona B;Zona D;Travão;12.2;0
+2024-12-13;December;12;Tarde;OP08;Expedição;PLT01906;Doca 1;Zona C;Motor;13.8;0
+2024-12-13;December;12;Manhã;OP01;Picking;PLT01907;Zona A;Zona C;Motor;14.0;0
+2024-12-13;December;12;Noite;OP01;Receção;PLT01908;Zona D;Zona C;Motor;23.9;0
+2024-12-13;December;12;Noite;OP06;Expedição;PLT01909;Zona B;Zona C;Travão;19.1;0
+2024-12-13;December;12;Manhã;OP04;Transferência;PLT01910;Zona A;Zona C;Caixa de Velocidades;8.6;0
+2024-12-13;December;12;Manhã;OP08;Expedição;PLT01911;Zona B;Doca 2;Chassis;15.5;0
+2024-12-13;December;12;Tarde;OP01;Picking;PLT01912;Doca 1;Zona A;Jante;13.3;0
+2024-12-14;December;12;Tarde;OP02;Armazenagem;PLT01913;Zona B;Doca 2;Caixa de Velocidades;21.6;0
+2024-12-14;December;12;Manhã;OP08;Armazenagem;PLT01914;Zona B;Doca 2;Painel;13.3;0
+2024-12-14;December;12;Noite;OP07;Expedição;PLT01915;Zona A;Doca 2;Motor;21.5;0
+2024-12-14;December;12;Tarde;OP03;Armazenagem;PLT01916;Zona D;Zona B;Jante;17.9;0
+2024-12-15;December;12;Tarde;OP01;Transferência;PLT01917;Zona D;Doca 2;Motor;16.7;0
+2024-12-15;December;12;Manhã;OP06;Transferência;PLT01918;Doca 1;Doca 2;Travão;13.5;0
+2024-12-15;December;12;Tarde;OP04;Armazenagem;PLT01919;Zona B;Doca 1;Jante;13.6;0
+2024-12-15;December;12;Noite;OP07;Picking;PLT01920;Zona D;Zona A;Amortecedor;11.1;1
+2024-12-15;December;12;Manhã;OP06;Picking;PLT01921;Doca 1;Zona D;Painel;11.7;0
+2024-12-16;December;12;Tarde;OP01;Picking;PLT01922;Zona A;Zona C;Motor;5.6;0
+2024-12-16;December;12;Noite;OP03;Picking;PLT01923;Doca 2;Zona A;Caixa de Velocidades;13.3;1
+2024-12-16;December;12;Tarde;OP07;Armazenagem;PLT01924;Doca 1;Zona A;Jante;13.1;0
+2024-12-16;December;12;Tarde;OP03;Picking;PLT01925;Doca 2;Zona A;Chassis;12.6;0
+2024-12-17;December;12;Manhã;OP04;Expedição;PLT01926;Zona A;Zona C;Amortecedor;12.0;0
+2024-12-17;December;12;Noite;OP01;Receção;PLT01927;Zona D;Zona B;Travão;29.1;0
+2024-12-17;December;12;Tarde;OP01;Transferência;PLT01928;Doca 2;Zona C;Chassis;12.3;0
+2024-12-17;December;12;Manhã;OP06;Transferência;PLT01929;Zona D;Zona A;Chassis;14.1;0
+2024-12-17;December;12;Manhã;OP05;Expedição;PLT01930;Zona D;Doca 2;Travão;11.6;0
+2024-12-17;December;12;Noite;OP05;Armazenagem;PLT01931;Doca 2;Zona C;Amortecedor;19.3;0
+2024-12-17;December;12;Tarde;OP07;Armazenagem;PLT01932;Zona B;Doca 1;Painel;15.8;0
+2024-12-17;December;12;Noite;OP07;Receção;PLT01933;Zona D;Zona B;Travão;28.4;0
+2024-12-18;December;12;Manhã;OP02;Receção;PLT01934;Zona D;Zona A;Chassis;24.5;0
+2024-12-18;December;12;Manhã;OP05;Transferência;PLT01935;Doca 2;Zona D;Painel;14.4;0
+2024-12-18;December;12;Tarde;OP05;Receção;PLT01936;Zona A;Doca 1;Jante;28.5;0
+2024-12-18;December;12;Manhã;OP02;Picking;PLT01937;Zona D;Zona B;Chassis;8.0;0
+2024-12-19;December;12;Manhã;OP08;Picking;PLT01938;Zona A;Zona C;Motor;12.9;0
+2024-12-19;December;12;Manhã;OP02;Expedição;PLT01939;Zona A;Zona C;Amortecedor;18.7;0
+2024-12-19;December;12;Tarde;OP03;Picking;PLT01940;Zona A;Doca 2;Jante;6.3;0
+2024-12-19;December;12;Manhã;OP06;Receção;PLT01941;Zona A;Zona C;Painel;13.8;0
+2024-12-19;December;12;Tarde;OP03;Armazenagem;PLT01942;Zona B;Zona A;Amortecedor;12.8;0
+2024-12-19;December;12;Tarde;OP02;Armazenagem;PLT01943;Doca 2;Zona B;Painel;18.8;0
+2024-12-19;December;12;Tarde;OP01;Expedição;PLT01944;Zona A;Zona C;Caixa de Velocidades;22.2;0
+2024-12-19;December;12;Noite;OP03;Receção;PLT01945;Zona C;Zona A;Motor;33.9;0
+2024-12-20;December;12;Tarde;OP01;Picking;PLT01946;Zona B;Zona D;Painel;10.2;1
+2024-12-20;December;12;Manhã;OP04;Receção;PLT01947;Zona A;Doca 2;Motor;21.3;0
+2024-12-20;December;12;Noite;OP02;Expedição;PLT01948;Doca 2;Zona A;Caixa de Velocidades;15.5;0
+2024-12-21;December;12;Manhã;OP08;Transferência;PLT01949;Doca 2;Zona D;Painel;10.6;0
+2024-12-21;December;12;Tarde;OP08;Transferência;PLT01950;Zona B;Doca 1;Caixa de Velocidades;11.8;0
+2024-12-21;December;12;Noite;OP08;Picking;PLT01951;Zona B;Doca 1;Caixa de Velocidades;7.7;0
+2024-12-21;December;12;Manhã;OP03;Armazenagem;PLT01952;Doca 2;Zona B;Amortecedor;11.3;0
+2024-12-22;December;12;Manhã;OP06;Expedição;PLT01953;Zona D;Zona C;Chassis;20.4;0
+2024-12-22;December;12;Tarde;OP04;Transferência;PLT01954;Zona B;Zona D;Chassis;15.1;0
+2024-12-22;December;12;Tarde;OP07;Picking;PLT01955;Zona D;Doca 1;Amortecedor;14.4;0
+2024-12-22;December;12;Tarde;OP06;Picking;PLT01956;Zona B;Doca 2;Chassis;13.8;0
+2024-12-22;December;12;Noite;OP04;Picking;PLT01957;Doca 2;Doca 1;Painel;13.5;0
+2024-12-22;December;12;Noite;OP07;Armazenagem;PLT01958;Zona C;Zona B;Amortecedor;16.8;0
+2024-12-22;December;12;Manhã;OP08;Armazenagem;PLT01959;Doca 1;Zona D;Motor;16.8;0
+2024-12-22;December;12;Tarde;OP03;Picking;PLT01960;Doca 1;Zona D;Chassis;12.5;0
+2024-12-23;December;12;Manhã;OP04;Armazenagem;PLT01961;Doca 2;Zona B;Painel;10.0;0
+2024-12-23;December;12;Noite;OP03;Picking;PLT01962;Doca 1;Zona B;Chassis;11.0;0
+2024-12-23;December;12;Tarde;OP04;Expedição;PLT01963;Zona B;Doca 1;Painel;24.4;0
+2024-12-23;December;12;Noite;OP01;Picking;PLT01964;Zona A;Zona B;Motor;10.8;1
+2024-12-23;December;12;Manhã;OP06;Expedição;PLT01965;Zona C;Zona D;Chassis;19.9;0
+2024-12-24;December;12;Manhã;OP05;Expedição;PLT01966;Zona C;Doca 2;Painel;20.2;0
+2024-12-24;December;12;Tarde;OP08;Armazenagem;PLT01967;Zona B;Zona D;Painel;10.8;0
+2024-12-24;December;12;Noite;OP03;Transferência;PLT01968;Zona B;Zona C;Amortecedor;13.2;0
+2024-12-24;December;12;Noite;OP07;Armazenagem;PLT01969;Doca 1;Zona D;Travão;15.4;0
+2024-12-25;December;12;Noite;OP04;Transferência;PLT01970;Doca 2;Zona B;Amortecedor;8.7;0
+2024-12-25;December;12;Manhã;OP03;Expedição;PLT01971;Zona D;Doca 1;Amortecedor;10.9;0
+2024-12-25;December;12;Manhã;OP06;Transferência;PLT01972;Doca 1;Doca 2;Chassis;16.1;0
+2024-12-25;December;12;Manhã;OP08;Transferência;PLT01973;Doca 1;Zona C;Painel;10.0;0
+2024-12-25;December;12;Tarde;OP02;Armazenagem;PLT01974;Doca 1;Zona C;Travão;15.2;0
+2024-12-25;December;12;Manhã;OP02;Transferência;PLT01975;Doca 2;Zona B;Travão;10.3;0
+2024-12-25;December;12;Noite;OP02;Armazenagem;PLT01976;Zona D;Zona A;Caixa de Velocidades;25.0;0
+2024-12-25;December;12;Tarde;OP03;Armazenagem;PLT01977;Zona C;Zona B;Caixa de Velocidades;11.8;0
+2024-12-25;December;12;Noite;OP01;Picking;PLT01978;Zona B;Zona A;Travão;11.3;0
+2024-12-26;December;12;Tarde;OP05;Picking;PLT01979;Zona D;Zona C;Motor;13.3;0
+2024-12-26;December;12;Noite;OP08;Picking;PLT01980;Zona C;Doca 2;Motor;15.6;0
+2024-12-26;December;12;Noite;OP01;Expedição;PLT01981;Zona A;Zona D;Amortecedor;16.3;0
+2024-12-26;December;12;Tarde;OP07;Armazenagem;PLT01982;Doca 2;Zona C;Travão;19.0;0
+2024-12-27;December;12;Tarde;OP07;Picking;PLT01983;Zona C;Zona B;Painel;9.6;0
+2024-12-27;December;12;Noite;OP04;Picking;PLT01984;Zona C;Zona A;Amortecedor;11.8;0
+2024-12-27;December;12;Manhã;OP06;Expedição;PLT01985;Zona A;Zona B;Jante;12.7;0
+2024-12-27;December;12;Manhã;OP04;Receção;PLT01986;Zona C;Zona A;Chassis;14.2;0
+2024-12-27;December;12;Manhã;OP02;Expedição;PLT01987;Zona A;Zona B;Travão;22.5;0
+2024-12-27;December;12;Noite;OP02;Armazenagem;PLT01988;Doca 2;Zona D;Travão;17.9;0
+2024-12-28;December;12;Noite;OP02;Picking;PLT01989;Zona A;Zona C;Chassis;11.3;0
+2024-12-28;December;12;Manhã;OP03;Receção;PLT01990;Zona A;Zona B;Amortecedor;27.0;0
+2024-12-28;December;12;Manhã;OP04;Receção;PLT01991;Zona A;Doca 1;Painel;27.8;0
+2024-12-28;December;12;Manhã;OP08;Expedição;PLT01992;Doca 2;Zona D;Caixa de Velocidades;13.1;0
+2024-12-28;December;12;Tarde;OP05;Expedição;PLT01993;Doca 1;Zona A;Amortecedor;20.6;0
+2024-12-28;December;12;Manhã;OP02;Armazenagem;PLT01994;Zona B;Zona D;Chassis;10.2;0
+2024-12-29;December;12;Noite;OP04;Picking;PLT01995;Doca 2;Zona A;Chassis;14.7;0
+2024-12-29;December;12;Tarde;OP04;Armazenagem;PLT01996;Doca 2;Doca 1;Painel;17.1;0
+2024-12-30;December;12;Noite;OP05;Armazenagem;PLT01997;Zona C;Zona D;Travão;25.2;0
+2024-12-30;December;12;Manhã;OP05;Armazenagem;PLT01998;Zona B;Zona A;Motor;9.3;0
+2024-12-30;December;12;Tarde;OP01;Picking;PLT01999;Zona D;Zona A;Travão;6.1;0
+2024-12-30;December;12;Noite;OP08;Receção;PLT02000;Doca 2;Zona A;Painel;21.8;0
